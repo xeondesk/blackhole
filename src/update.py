@@ -496,7 +496,7 @@ def flush_dns_cache() -> None:
                 if service in restarted_services:
                     continue
 
-                service_file = str(Path(system_dir) / service)
+                service_file = path_join_robust(system_dir, service)
 
                 if os.path.isfile(service_file):
                     if (
