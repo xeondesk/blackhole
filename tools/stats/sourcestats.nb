@@ -56,7 +56,7 @@ Cell[BoxData[{
      RowBox[{
       RowBox[{"SetDirectory", "[", 
        RowBox[{
-        RowBox[{"NotebookDirectory", "[", "]"}], "<>", "folder"}], "]"}], ";",
+        RowBox[{"NotebookDirectory", "[", "]"}], "<>", "\"\<../../\>\"", "<>", "folder"}], "]"}], ";",
        "\[IndentingNewLine]", 
       RowBox[{"data", "=", 
        RowBox[{"Import", "[", "\"\<stats.out\>\"", "]"}]}], ";", 
