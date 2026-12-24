@@ -5,7 +5,11 @@ blacklist
 whitelist
 blackhole-*
 /web.config
-/__pycache__
+__pycache__/
+/htmlcov/
+.pytest_cache/
+.coverage
 /node_modules/
 /package-lock.json
 .venv
+/output/

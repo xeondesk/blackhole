@@ -97,8 +97,8 @@ command. Set extensions to your preference.
 
 ```sh
 docker run --pull always --rm -it -v /etc/blackhole:/etc/blackhole \
-ghcr.io/khulnasoft/blackhole:latest updateBlackholeFile.py --auto \
---replace --extensions gambling porn
+ghcr.io/khulnasoft/blackhole:latest \
+python -m src.cli generate --auto --replace --extensions gambling porn
 ```
 
 If you want to add custom blackhole or a whitelist, create either or both files as
@@ -125,13 +125,13 @@ requirements, and a copy of the latest version of this repository.
 Build the Docker container from the root of this repo like this:
 
 ```sh
-docker build --no-cache . -t bossnet-blackhole
+docker build --no-cache . -t khulnasoft-blackhole
 ```
 
 Then run your command as such:
 
 ```sh
-docker run --rm -it bossnet-blackhole updateBlackholeFile.py
+docker run --rm -it khulnasoft-blackhole python -m src.cli generate
 ```
 
 > This will create the blackhole file, and remove it with the container when done,
@@ -161,18 +161,30 @@ Spin up a free remote [Google Colab](https://colab.research.google.com/drive/1tY
 To **run unit tests**, in the top-level directory, run:
 
 ```sh
-python3 testUpdateBlackholeFile.py
+python3 -m unittest discover -s tests
 ```
 
-The `updateBlackholeFile.py` script will generate a unified blackhole file based on the
+The generator (`src/update.py`) will generate a unified blackhole file based on the
 sources in the local `data/` subfolder. The script will prompt you whether it
 should fetch updated versions (from locations defined by the `update.json` text
 file in each source's folder). Otherwise, it will use the `blackhole` file that's
 already there.
 
+The canonical CLI entry point is `python3 -m src.cli generate`:
+
 ```sh
-python3 updateBlackholeFile.py [--auto] [--replace] [--ip nnn.nnn.nnn.nnn] [--extensions ext1 ext2 ext3]
+python3 -m src.cli generate [--auto] [--replace] [--ip nnn.nnn.nnn.nnn] [--extensions ext1 ext2 ext3]
 ```
+
+The compatibility wrapper remains supported and forwards the same options:
+
+```sh
+python3 script/updateBlackholeFile.py [--auto] [--replace] [--ip nnn.nnn.nnn.nnn] [--extensions ext1 ext2 ext3]
+```
+
+To regenerate the readme files from `readmeData.json`, run
+`python3 -m src.cli readme` (or the compatibility wrapper
+`python3 script/updateReadme.py`).
 
 #### Command line options
 
@@ -449,10 +461,10 @@ recommended solutions from third parties.
 
 Windows has issues with larger blackhole files. Recent changes in security within
 Windows 10 denies access to changing services via other tools except registry
-hacks. Use the `disable-dnscache-service-win.cmd` file to make proper changes to
+hacks. Use the `script/disable-dnscache-service-win.bat` file to make proper changes to
 the Windows registry. You will need to reboot your device once that's done. See
 the
-[the comments within the `cmd` file](https://github.com/khulnasoft/blackhole/blob/master/disable-dnscache-service-win.bat)
+[the comments within the batch file](https://github.com/khulnasoft/blackhole/blob/master/script/disable-dnscache-service-win.bat)
 for more details.
 
 ## Reloading blackhole file

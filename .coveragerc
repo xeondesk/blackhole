@@ -1,0 +1,6 @@
+[run]
+source = src
+
+[report]
+show_missing = True
+fail_under = 90

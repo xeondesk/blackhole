@@ -14,6 +14,28 @@ permissions:
   contents: read
 
 jobs:
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Clone repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run lint
+        run: python -m flake8 src script tests
+
   test:
     name: Python ${{ matrix.python }} on ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
@@ -21,15 +43,17 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python:
-          - '3.8'
-          - '3.9'
-          - '3.10'
-          - '3.11'
-          - '3.12'
-        os:
-          - ubuntu-latest
         include:
+          - os: ubuntu-24.04
+            python: '3.8'
+          - os: ubuntu-24.04
+            python: '3.9'
+          - os: ubuntu-latest
+            python: '3.10'
+          - os: ubuntu-latest
+            python: '3.11'
+          - os: ubuntu-latest
+            python: '3.12'
           - os: macos-latest
             python: '3.8'
           - os: macos-latest
@@ -59,11 +83,77 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r requirements.txt
 
-      - name: Run lint
-        run: flake8
+      - name: Run unit and offline integration tests
+        run: python -m unittest discover -s tests
+
+  coverage:
+    name: Coverage
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Clone repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run tests with coverage
+        run: |
+          python -m coverage run -m unittest discover -s tests
+          python -m coverage report
+
+  generation-smoke:
+    name: Offline generation smoke test
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Clone repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Generate from local repository data without network
+        run: |
+          python script/updateBlackholeFile.py --auto --noupdate --skipstaticblackhole --nogendata --output "$RUNNER_TEMP/blackhole-smoke" --extensions social
+          test -s "$RUNNER_TEMP/blackhole-smoke/blackhole"
+          grep -q "0.0.0.0" "$RUNNER_TEMP/blackhole-smoke/blackhole"
+
+  live-generation-smoke:
+    name: Live source update smoke test
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Clone repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
 
       - name: Run makeBlackhole.py
-        run: python makeBlackhole.py
-
-      - name: Run tests
-        run: python testUpdateBlackholeFile.py
+        run: python script/makeBlackhole.py

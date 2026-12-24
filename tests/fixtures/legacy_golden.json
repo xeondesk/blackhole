@@ -1,0 +1,471 @@
+{
+  "compress": {
+    "args": [
+      "--compress",
+      "--extensions",
+      "social"
+    ],
+    "hostname": null,
+    "output": "# Title: khulnasoft/blackhole with the social extension\n#\n# This blackhole file is a merged collection of blackhole from reputable sources,\n# with a dash of crowd sourcing via GitHub\n#\n# Date: <normalized>\n# Extensions added to this file: social\n# Number of unique domains: 10\n#\n# Fetch the latest version of this file: https://raw.githubusercontent.com/khulnasoft/blackhole/master/out/blackhole\n# Project home page: https://github.com/khulnasoft/blackhole\n# Project releases: https://github.com/khulnasoft/blackhole/releases\n#\n# ===============================================================\n\n127.0.0.1 localhost\n127.0.0.1 localhost.localdomain\n127.0.0.1 local\n255.255.255.255 broadcasthost\n::1 localhost\n::1 ip6-localhost\n::1 ip6-loopback\nfe80::1%lo0 localhost\nff00::0 ip6-localnet\nff00::0 ip6-mcastprefix\nff02::1 ip6-allnodes\nff02::2 ip6-allrouters\nff02::3 ip6-allblackhole\n0.0.0.0 0.0.0.0\n\n# custom preamble\n0.0.0.0 preamble.example.com\n\n0.0.0.0 duplicate.example.com tracker.example.com alpha.example.com beta.example.com gamma.example.com blacklisted.example.com social.example.com social2.example.com socialtracker.example.com\n0.0.0.0 custom.example.com",
+    "platform": "Darwin",
+    "readme_data": {
+      "base": {
+        "entries": 0,
+        "location": "",
+        "no_unified_blackhole": false,
+        "sourcesdata": []
+      },
+      "social": {
+        "entries": 10,
+        "location": "out/",
+        "no_unified_blackhole": false,
+        "sourcesdata": [
+          {
+            "description": "First test source",
+            "frequency": "frequently",
+            "homeurl": "https://one.example",
+            "issues": "https://one.example/issues",
+            "license": "MIT",
+            "name": "Source One",
+            "url": "https://one.example/hosts"
+          },
+          {
+            "description": "Second test source",
+            "frequency": "occasionally",
+            "homeurl": "https://two.example",
+            "issues": "https://two.example/issues",
+            "license": "MIT",
+            "name": "Source Two",
+            "url": "https://two.example/hosts"
+          },
+          {
+            "description": "Social test source",
+            "frequency": "occasionally",
+            "homeurl": "https://social.example",
+            "issues": "https://social.example/issues",
+            "license": "MIT",
+            "name": "Social Extension",
+            "url": "https://social.example/hosts"
+          }
+        ]
+      },
+      "windows": {
+        "entries": 1,
+        "location": "windows/path/",
+        "no_unified_blackhole": false,
+        "sourcesdata": []
+      }
+    }
+  },
+  "custom_ip": {
+    "args": [
+      "--ip",
+      "127.0.0.1",
+      "--extensions",
+      "social"
+    ],
+    "hostname": null,
+    "output": "# Title: khulnasoft/blackhole with the social extension\n#\n# This blackhole file is a merged collection of blackhole from reputable sources,\n# with a dash of crowd sourcing via GitHub\n#\n# Date: <normalized>\n# Extensions added to this file: social\n# Number of unique domains: 10\n#\n# Fetch the latest version of this file: https://raw.githubusercontent.com/khulnasoft/blackhole/master/out/blackhole\n# Project home page: https://github.com/khulnasoft/blackhole\n# Project releases: https://github.com/khulnasoft/blackhole/releases\n#\n# ===============================================================\n\n127.0.0.1 localhost\n127.0.0.1 localhost.localdomain\n127.0.0.1 local\n255.255.255.255 broadcasthost\n::1 localhost\n::1 ip6-localhost\n::1 ip6-loopback\nfe80::1%lo0 localhost\nff00::0 ip6-localnet\nff00::0 ip6-mcastprefix\nff02::1 ip6-allnodes\nff02::2 ip6-allrouters\nff02::3 ip6-allblackhole\n0.0.0.0 0.0.0.0\n\n# custom preamble\n0.0.0.0 preamble.example.com\n# Start one\n\n# Header comment\n127.0.0.1 duplicate.example.com\n127.0.0.1 tracker.example.com  # tracking comment\n127.0.0.1 alpha.example.com\n127.0.0.1 beta.example.com  # beta comment\n\n# End one\n\n# Start two\n\n# Source two\n127.0.0.1 gamma.example.com\n127.0.0.1 blacklisted.example.com\n\n# End two\n\n127.0.0.1 social.example.com\n127.0.0.1 social2.example.com  # social comment\n127.0.0.1 socialtracker.example.com\n# custom blacklist\n127.0.0.1 custom.example.com  # from blacklist\n",
+    "platform": "Darwin",
+    "readme_data": {
+      "base": {
+        "entries": 0,
+        "location": "",
+        "no_unified_blackhole": false,
+        "sourcesdata": []
+      },
+      "social": {
+        "entries": 10,
+        "location": "out/",
+        "no_unified_blackhole": false,
+        "sourcesdata": [
+          {
+            "description": "First test source",
+            "frequency": "frequently",
+            "homeurl": "https://one.example",
+            "issues": "https://one.example/issues",
+            "license": "MIT",
+            "name": "Source One",
+            "url": "https://one.example/hosts"
+          },
+          {
+            "description": "Second test source",
+            "frequency": "occasionally",
+            "homeurl": "https://two.example",
+            "issues": "https://two.example/issues",
+            "license": "MIT",
+            "name": "Source Two",
+            "url": "https://two.example/hosts"
+          },
+          {
+            "description": "Social test source",
+            "frequency": "occasionally",
+            "homeurl": "https://social.example",
+            "issues": "https://social.example/issues",
+            "license": "MIT",
+            "name": "Social Extension",
+            "url": "https://social.example/hosts"
+          }
+        ]
+      },
+      "windows": {
+        "entries": 1,
+        "location": "windows/path/",
+        "no_unified_blackhole": false,
+        "sourcesdata": []
+      }
+    }
+  },
+  "default": {
+    "args": [],
+    "hostname": null,
+    "output": "# Title: khulnasoft/blackhole\n#\n# This blackhole file is a merged collection of blackhole from reputable sources,\n# with a dash of crowd sourcing via GitHub\n#\n# Date: <normalized>\n# Number of unique domains: 7\n#\n# Fetch the latest version of this file: https://raw.githubusercontent.com/khulnasoft/blackhole/master/out/blackhole\n# Project home page: https://github.com/khulnasoft/blackhole\n# Project releases: https://github.com/khulnasoft/blackhole/releases\n#\n# ===============================================================\n\n127.0.0.1 localhost\n127.0.0.1 localhost.localdomain\n127.0.0.1 local\n255.255.255.255 broadcasthost\n::1 localhost\n::1 ip6-localhost\n::1 ip6-loopback\nfe80::1%lo0 localhost\nff00::0 ip6-localnet\nff00::0 ip6-mcastprefix\nff02::1 ip6-allnodes\nff02::2 ip6-allrouters\nff02::3 ip6-allblackhole\n0.0.0.0 0.0.0.0\n\n# custom preamble\n0.0.0.0 preamble.example.com\n# Start one\n\n# Header comment\n0.0.0.0 duplicate.example.com\n0.0.0.0 tracker.example.com  # tracking comment\n0.0.0.0 alpha.example.com\n0.0.0.0 beta.example.com  # beta comment\n\n# End one\n\n# Start two\n\n# Source two\n0.0.0.0 gamma.example.com\n0.0.0.0 blacklisted.example.com\n\n# End two\n\n# custom blacklist\n0.0.0.0 custom.example.com  # from blacklist\n",
+    "platform": "Darwin",
+    "readme_data": {
+      "base": {
+        "entries": 7,
+        "location": "out/",
+        "no_unified_blackhole": false,
+        "sourcesdata": [
+          {
+            "description": "First test source",
+            "frequency": "frequently",
+            "homeurl": "https://one.example",
+            "issues": "https://one.example/issues",
+            "license": "MIT",
+            "name": "Source One",
+            "url": "https://one.example/hosts"
+          },
+          {
+            "description": "Second test source",
+            "frequency": "occasionally",
+            "homeurl": "https://two.example",
+            "issues": "https://two.example/issues",
+            "license": "MIT",
+            "name": "Source Two",
+            "url": "https://two.example/hosts"
+          }
+        ]
+      },
+      "windows": {
+        "entries": 1,
+        "location": "windows/path/",
+        "no_unified_blackhole": false,
+        "sourcesdata": []
+      }
+    }
+  },
+  "extensions": {
+    "args": [
+      "--extensions",
+      "social",
+      "gambling"
+    ],
+    "hostname": null,
+    "output": "# Title: khulnasoft/blackhole with the gambling and social extensions\n#\n# This blackhole file is a merged collection of blackhole from reputable sources,\n# with a dash of crowd sourcing via GitHub\n#\n# Date: <normalized>\n# Extensions added to this file: gambling, social\n# Number of unique domains: 11\n#\n# Fetch the latest version of this file: https://raw.githubusercontent.com/khulnasoft/blackhole/master/out/blackhole\n# Project home page: https://github.com/khulnasoft/blackhole\n# Project releases: https://github.com/khulnasoft/blackhole/releases\n#\n# ===============================================================\n\n127.0.0.1 localhost\n127.0.0.1 localhost.localdomain\n127.0.0.1 local\n255.255.255.255 broadcasthost\n::1 localhost\n::1 ip6-localhost\n::1 ip6-loopback\nfe80::1%lo0 localhost\nff00::0 ip6-localnet\nff00::0 ip6-mcastprefix\nff02::1 ip6-allnodes\nff02::2 ip6-allrouters\nff02::3 ip6-allblackhole\n0.0.0.0 0.0.0.0\n\n# custom preamble\n0.0.0.0 preamble.example.com\n# Start one\n\n# Header comment\n0.0.0.0 duplicate.example.com\n0.0.0.0 tracker.example.com  # tracking comment\n0.0.0.0 alpha.example.com\n0.0.0.0 beta.example.com  # beta comment\n\n# End one\n\n# Start two\n\n# Source two\n0.0.0.0 gamma.example.com\n0.0.0.0 blacklisted.example.com\n\n# End two\n\n0.0.0.0 gambling.example.com\n0.0.0.0 social.example.com\n0.0.0.0 social2.example.com  # social comment\n0.0.0.0 socialtracker.example.com\n# custom blacklist\n0.0.0.0 custom.example.com  # from blacklist\n",
+    "platform": "Darwin",
+    "readme_data": {
+      "base": {
+        "entries": 0,
+        "location": "",
+        "no_unified_blackhole": false,
+        "sourcesdata": []
+      },
+      "gambling-social": {
+        "entries": 11,
+        "location": "out/",
+        "no_unified_blackhole": false,
+        "sourcesdata": [
+          {
+            "description": "First test source",
+            "frequency": "frequently",
+            "homeurl": "https://one.example",
+            "issues": "https://one.example/issues",
+            "license": "MIT",
+            "name": "Source One",
+            "url": "https://one.example/hosts"
+          },
+          {
+            "description": "Second test source",
+            "frequency": "occasionally",
+            "homeurl": "https://two.example",
+            "issues": "https://two.example/issues",
+            "license": "MIT",
+            "name": "Source Two",
+            "url": "https://two.example/hosts"
+          },
+          {
+            "description": "Gambling test source",
+            "frequency": "occasionally",
+            "homeurl": "https://gambling.example",
+            "issues": "https://gambling.example/issues",
+            "license": "MIT",
+            "name": "Gambling Extension",
+            "url": "https://gambling.example/hosts"
+          },
+          {
+            "description": "Social test source",
+            "frequency": "occasionally",
+            "homeurl": "https://social.example",
+            "issues": "https://social.example/issues",
+            "license": "MIT",
+            "name": "Social Extension",
+            "url": "https://social.example/hosts"
+          }
+        ]
+      },
+      "windows": {
+        "entries": 1,
+        "location": "windows/path/",
+        "no_unified_blackhole": false,
+        "sourcesdata": []
+      }
+    }
+  },
+  "extensions_nounified": {
+    "args": [
+      "--extensions",
+      "social",
+      "gambling",
+      "--nounifiedblackhole"
+    ],
+    "hostname": null,
+    "output": "# Title: khulnasoft/blackhole extensions gambling and social \n#\n# This blackhole file is a merged collection of blackhole from reputable sources,\n# with a dash of crowd sourcing via GitHub\n#\n# Date: <normalized>\n# The unified blackhole file was not used while generating this file.\n# Extensions used to generate this file: gambling, social\n# Number of unique domains: 5\n#\n# Fetch the latest version of this file: https://raw.githubusercontent.com/khulnasoft/blackhole/master/out/blackhole\n# Project home page: https://github.com/khulnasoft/blackhole\n# Project releases: https://github.com/khulnasoft/blackhole/releases\n#\n# ===============================================================\n\n127.0.0.1 localhost\n127.0.0.1 localhost.localdomain\n127.0.0.1 local\n255.255.255.255 broadcasthost\n::1 localhost\n::1 ip6-localhost\n::1 ip6-loopback\nfe80::1%lo0 localhost\nff00::0 ip6-localnet\nff00::0 ip6-mcastprefix\nff02::1 ip6-allnodes\nff02::2 ip6-allrouters\nff02::3 ip6-allblackhole\n0.0.0.0 0.0.0.0\n\n# custom preamble\n0.0.0.0 preamble.example.com\n0.0.0.0 gambling.example.com\n0.0.0.0 social.example.com\n0.0.0.0 social2.example.com  # social comment\n0.0.0.0 socialtracker.example.com\n# custom blacklist\n0.0.0.0 custom.example.com  # from blacklist\n",
+    "platform": "Darwin",
+    "readme_data": {
+      "base": {
+        "entries": 0,
+        "location": "",
+        "no_unified_blackhole": false,
+        "sourcesdata": []
+      },
+      "gambling-social-only": {
+        "entries": 5,
+        "location": "out/",
+        "no_unified_blackhole": true,
+        "sourcesdata": [
+          {
+            "description": "Gambling test source",
+            "frequency": "occasionally",
+            "homeurl": "https://gambling.example",
+            "issues": "https://gambling.example/issues",
+            "license": "MIT",
+            "name": "Gambling Extension",
+            "url": "https://gambling.example/hosts"
+          },
+          {
+            "description": "Social test source",
+            "frequency": "occasionally",
+            "homeurl": "https://social.example",
+            "issues": "https://social.example/issues",
+            "license": "MIT",
+            "name": "Social Extension",
+            "url": "https://social.example/hosts"
+          }
+        ]
+      },
+      "windows": {
+        "entries": 1,
+        "location": "windows/path/",
+        "no_unified_blackhole": false,
+        "sourcesdata": []
+      }
+    }
+  },
+  "keepdomaincomments": {
+    "args": [
+      "--keepdomaincomments",
+      "--extensions",
+      "social"
+    ],
+    "hostname": null,
+    "output": "# Title: khulnasoft/blackhole with the social extension\n#\n# This blackhole file is a merged collection of blackhole from reputable sources,\n# with a dash of crowd sourcing via GitHub\n#\n# Date: <normalized>\n# Extensions added to this file: social\n# Number of unique domains: 10\n#\n# Fetch the latest version of this file: https://raw.githubusercontent.com/khulnasoft/blackhole/master/out/blackhole\n# Project home page: https://github.com/khulnasoft/blackhole\n# Project releases: https://github.com/khulnasoft/blackhole/releases\n#\n# ===============================================================\n\n127.0.0.1 localhost\n127.0.0.1 localhost.localdomain\n127.0.0.1 local\n255.255.255.255 broadcasthost\n::1 localhost\n::1 ip6-localhost\n::1 ip6-loopback\nfe80::1%lo0 localhost\nff00::0 ip6-localnet\nff00::0 ip6-mcastprefix\nff02::1 ip6-allnodes\nff02::2 ip6-allrouters\nff02::3 ip6-allblackhole\n0.0.0.0 0.0.0.0\n\n# custom preamble\n0.0.0.0 preamble.example.com\n# Start one\n\n# Header comment\n0.0.0.0 duplicate.example.com\n0.0.0.0 tracker.example.com\n0.0.0.0 alpha.example.com\n0.0.0.0 beta.example.com\n\n# End one\n\n# Start two\n\n# Source two\n0.0.0.0 gamma.example.com\n0.0.0.0 blacklisted.example.com\n\n# End two\n\n0.0.0.0 social.example.com\n0.0.0.0 social2.example.com\n0.0.0.0 socialtracker.example.com\n# custom blacklist\n0.0.0.0 custom.example.com\n",
+    "platform": "Darwin",
+    "readme_data": {
+      "base": {
+        "entries": 0,
+        "location": "",
+        "no_unified_blackhole": false,
+        "sourcesdata": []
+      },
+      "social": {
+        "entries": 10,
+        "location": "out/",
+        "no_unified_blackhole": false,
+        "sourcesdata": [
+          {
+            "description": "First test source",
+            "frequency": "frequently",
+            "homeurl": "https://one.example",
+            "issues": "https://one.example/issues",
+            "license": "MIT",
+            "name": "Source One",
+            "url": "https://one.example/hosts"
+          },
+          {
+            "description": "Second test source",
+            "frequency": "occasionally",
+            "homeurl": "https://two.example",
+            "issues": "https://two.example/issues",
+            "license": "MIT",
+            "name": "Source Two",
+            "url": "https://two.example/hosts"
+          },
+          {
+            "description": "Social test source",
+            "frequency": "occasionally",
+            "homeurl": "https://social.example",
+            "issues": "https://social.example/issues",
+            "license": "MIT",
+            "name": "Social Extension",
+            "url": "https://social.example/hosts"
+          }
+        ]
+      },
+      "windows": {
+        "entries": 1,
+        "location": "windows/path/",
+        "no_unified_blackhole": false,
+        "sourcesdata": []
+      }
+    }
+  },
+  "minimise": {
+    "args": [
+      "--minimise",
+      "--extensions",
+      "social"
+    ],
+    "hostname": null,
+    "output": "# Title: khulnasoft/blackhole with the social extension\n#\n# This blackhole file is a merged collection of blackhole from reputable sources,\n# with a dash of crowd sourcing via GitHub\n#\n# Date: <normalized>\n# Extensions added to this file: social\n# Number of unique domains: 10\n#\n# Fetch the latest version of this file: https://raw.githubusercontent.com/khulnasoft/blackhole/master/out/blackhole\n# Project home page: https://github.com/khulnasoft/blackhole\n# Project releases: https://github.com/khulnasoft/blackhole/releases\n#\n# ===============================================================\n\n127.0.0.1 localhost\n127.0.0.1 localhost.localdomain\n127.0.0.1 local\n255.255.255.255 broadcasthost\n::1 localhost\n::1 ip6-localhost\n::1 ip6-loopback\nfe80::1%lo0 localhost\nff00::0 ip6-localnet\nff00::0 ip6-mcastprefix\nff02::1 ip6-allnodes\nff02::2 ip6-allrouters\nff02::3 ip6-allblackhole\n0.0.0.0 0.0.0.0\n\n# custom preamble\n0.0.0.0 preamble.example.com\n\n0.0.0.0 duplicate.example.com\n0.0.0.0 tracker.example.com\n0.0.0.0 alpha.example.com\n0.0.0.0 beta.example.com\n0.0.0.0 gamma.example.com\n0.0.0.0 blacklisted.example.com\n0.0.0.0 social.example.com\n0.0.0.0 social2.example.com\n0.0.0.0 socialtracker.example.com\n0.0.0.0 custom.example.com\n",
+    "platform": "Darwin",
+    "readme_data": {
+      "base": {
+        "entries": 0,
+        "location": "",
+        "no_unified_blackhole": false,
+        "sourcesdata": []
+      },
+      "social": {
+        "entries": 10,
+        "location": "out/",
+        "no_unified_blackhole": false,
+        "sourcesdata": [
+          {
+            "description": "First test source",
+            "frequency": "frequently",
+            "homeurl": "https://one.example",
+            "issues": "https://one.example/issues",
+            "license": "MIT",
+            "name": "Source One",
+            "url": "https://one.example/hosts"
+          },
+          {
+            "description": "Second test source",
+            "frequency": "occasionally",
+            "homeurl": "https://two.example",
+            "issues": "https://two.example/issues",
+            "license": "MIT",
+            "name": "Source Two",
+            "url": "https://two.example/hosts"
+          },
+          {
+            "description": "Social test source",
+            "frequency": "occasionally",
+            "homeurl": "https://social.example",
+            "issues": "https://social.example/issues",
+            "license": "MIT",
+            "name": "Social Extension",
+            "url": "https://social.example/hosts"
+          }
+        ]
+      },
+      "windows": {
+        "entries": 1,
+        "location": "windows/path/",
+        "no_unified_blackhole": false,
+        "sourcesdata": []
+      }
+    }
+  },
+  "skip_static_blackhole": {
+    "args": [
+      "--skipstaticblackhole"
+    ],
+    "hostname": null,
+    "output": "# Title: khulnasoft/blackhole\n#\n# This blackhole file is a merged collection of blackhole from reputable sources,\n# with a dash of crowd sourcing via GitHub\n#\n# Date: <normalized>\n# Number of unique domains: 7\n#\n# Fetch the latest version of this file: https://raw.githubusercontent.com/khulnasoft/blackhole/master/out/blackhole\n# Project home page: https://github.com/khulnasoft/blackhole\n# Project releases: https://github.com/khulnasoft/blackhole/releases\n#\n# ===============================================================\n\n# custom preamble\n0.0.0.0 preamble.example.com\n# Start one\n\n# Header comment\n0.0.0.0 duplicate.example.com\n0.0.0.0 tracker.example.com  # tracking comment\n0.0.0.0 alpha.example.com\n0.0.0.0 beta.example.com  # beta comment\n\n# End one\n\n# Start two\n\n# Source two\n0.0.0.0 gamma.example.com\n0.0.0.0 blacklisted.example.com\n\n# End two\n\n# custom blacklist\n0.0.0.0 custom.example.com  # from blacklist\n",
+    "platform": "Darwin",
+    "readme_data": {
+      "base": {
+        "entries": 7,
+        "location": "out/",
+        "no_unified_blackhole": false,
+        "sourcesdata": [
+          {
+            "description": "First test source",
+            "frequency": "frequently",
+            "homeurl": "https://one.example",
+            "issues": "https://one.example/issues",
+            "license": "MIT",
+            "name": "Source One",
+            "url": "https://one.example/hosts"
+          },
+          {
+            "description": "Second test source",
+            "frequency": "occasionally",
+            "homeurl": "https://two.example",
+            "issues": "https://two.example/issues",
+            "license": "MIT",
+            "name": "Source Two",
+            "url": "https://two.example/hosts"
+          }
+        ]
+      },
+      "windows": {
+        "entries": 1,
+        "location": "windows/path/",
+        "no_unified_blackhole": false,
+        "sourcesdata": []
+      }
+    }
+  },
+  "static_linux": {
+    "args": [],
+    "hostname": "test-hostname",
+    "output": "# Title: khulnasoft/blackhole\n#\n# This blackhole file is a merged collection of blackhole from reputable sources,\n# with a dash of crowd sourcing via GitHub\n#\n# Date: <normalized>\n# Number of unique domains: 7\n#\n# Fetch the latest version of this file: https://raw.githubusercontent.com/khulnasoft/blackhole/master/out/blackhole\n# Project home page: https://github.com/khulnasoft/blackhole\n# Project releases: https://github.com/khulnasoft/blackhole/releases\n#\n# ===============================================================\n\n127.0.0.1 localhost\n127.0.0.1 localhost.localdomain\n127.0.0.1 local\n255.255.255.255 broadcasthost\n::1 localhost\n::1 ip6-localhost\n::1 ip6-loopback\nfe80::1%lo0 localhost\nff00::0 ip6-localnet\nff00::0 ip6-mcastprefix\nff02::1 ip6-allnodes\nff02::2 ip6-allrouters\nff02::3 ip6-allblackhole\n0.0.0.0 0.0.0.0\n127.0.1.1 test-hostname\n127.0.0.53 test-hostname\n\n# custom preamble\n0.0.0.0 preamble.example.com\n# Start one\n\n# Header comment\n0.0.0.0 duplicate.example.com\n0.0.0.0 tracker.example.com  # tracking comment\n0.0.0.0 alpha.example.com\n0.0.0.0 beta.example.com  # beta comment\n\n# End one\n\n# Start two\n\n# Source two\n0.0.0.0 gamma.example.com\n0.0.0.0 blacklisted.example.com\n\n# End two\n\n# custom blacklist\n0.0.0.0 custom.example.com  # from blacklist\n",
+    "platform": "Linux",
+    "readme_data": {
+      "base": {
+        "entries": 7,
+        "location": "out/",
+        "no_unified_blackhole": false,
+        "sourcesdata": [
+          {
+            "description": "First test source",
+            "frequency": "frequently",
+            "homeurl": "https://one.example",
+            "issues": "https://one.example/issues",
+            "license": "MIT",
+            "name": "Source One",
+            "url": "https://one.example/hosts"
+          },
+          {
+            "description": "Second test source",
+            "frequency": "occasionally",
+            "homeurl": "https://two.example",
+            "issues": "https://two.example/issues",
+            "license": "MIT",
+            "name": "Source Two",
+            "url": "https://two.example/hosts"
+          }
+        ]
+      },
+      "windows": {
+        "entries": 1,
+        "location": "windows/path/",
+        "no_unified_blackhole": false,
+        "sourcesdata": []
+      }
+    }
+  }
+}
