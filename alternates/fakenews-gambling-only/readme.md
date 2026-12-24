@@ -30,10 +30,10 @@ files are provided.
 
 ![Aggregator](https://raw.githubusercontent.com/khulnasoft/blackhole/master/aggregator.png)
 
-- Last updated: **October 25 2024**.
+- Last updated: **December 24 2026**.
 - Here's the
   [raw blackhole file Limited to the extensions: fakenews, gambling](https://raw.githubusercontent.com/khulnasoft/blackhole/master/alternates/fakenews-gambling-only/blackhole)
-  containing 10,322 entries.
+  containing 8,947 entries.
 
 ![Size history](stats.png)
 
@@ -50,37 +50,37 @@ with GitHub download links.
 | Host file recipe | Readme | Raw blackhole | Unique domains | Non GitHub mirror |
 | ---------------- | :----: | :-----------: | :------------: | :---------------: |
 
-Unified blackhole = **(adware + malware)** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/blackhole) | 158,694 | [link](http://sbc.io/blackhole/blackhole)
-Unified blackhole **+ fakenews** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews/blackhole) | 128,566 | [link](http://sbc.io/blackhole/alternates/fakenews/blackhole)
-**fakenews** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-only/blackhole) | 2,194 | [link](http://sbc.io/blackhole/alternates/fakenews-only/blackhole)
-Unified blackhole **+ gambling** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/gambling/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/gambling/blackhole) | 134,490 | [link](http://sbc.io/blackhole/alternates/gambling/blackhole)
-**gambling** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/gambling-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/gambling-only/blackhole) | 8,128 | [link](http://sbc.io/blackhole/alternates/gambling-only/blackhole)
-Unified blackhole **+ porn** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/porn/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/porn/blackhole) | 185,895 | [link](http://sbc.io/blackhole/alternates/porn/blackhole)
-**porn** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/porn-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/porn-only/blackhole) | 60,098 | [link](http://sbc.io/blackhole/alternates/porn-only/blackhole)
-Unified blackhole **+ social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/social/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/social/blackhole) | 129,565 | [link](http://sbc.io/blackhole/alternates/social/blackhole)
-**social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/social-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/social-only/blackhole) | 3,222 | [link](http://sbc.io/blackhole/alternates/social-only/blackhole)
-Unified blackhole **+ fakenews + gambling** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-gambling/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-gambling/blackhole) | 136,684 | [link](http://sbc.io/blackhole/alternates/fakenews-gambling/blackhole)
-**fakenews + gambling** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-gambling-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-gambling-only/blackhole) | 10,322 | [link](http://sbc.io/blackhole/alternates/fakenews-gambling-only/blackhole)
-Unified blackhole **+ fakenews + porn** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-porn/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-porn/blackhole) | 188,089 | [link](http://sbc.io/blackhole/alternates/fakenews-porn/blackhole)
-**fakenews + porn** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-porn-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-porn-only/blackhole) | 62,292 | [link](http://sbc.io/blackhole/alternates/fakenews-porn-only/blackhole)
-Unified blackhole **+ fakenews + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-social/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-social/blackhole) | 131,759 | [link](http://sbc.io/blackhole/alternates/fakenews-social/blackhole)
-**fakenews + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-social-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-social-only/blackhole) | 5,416 | [link](http://sbc.io/blackhole/alternates/fakenews-social-only/blackhole)
-Unified blackhole **+ gambling + porn** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/gambling-porn/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/gambling-porn/blackhole) | 194,013 | [link](http://sbc.io/blackhole/alternates/gambling-porn/blackhole)
-**gambling + porn** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/gambling-porn-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/gambling-porn-only/blackhole) | 68,226 | [link](http://sbc.io/blackhole/alternates/gambling-porn-only/blackhole)
-Unified blackhole **+ gambling + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/gambling-social/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/gambling-social/blackhole) | 137,683 | [link](http://sbc.io/blackhole/alternates/gambling-social/blackhole)
-**gambling + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/gambling-social-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/gambling-social-only/blackhole) | 11,350 | [link](http://sbc.io/blackhole/alternates/gambling-social-only/blackhole)
-Unified blackhole **+ porn + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/porn-social/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/porn-social/blackhole) | 189,087 | [link](http://sbc.io/blackhole/alternates/porn-social/blackhole)
-**porn + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/porn-social-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/porn-social-only/blackhole) | 63,319 | [link](http://sbc.io/blackhole/alternates/porn-social-only/blackhole)
-Unified blackhole **+ fakenews + gambling + porn** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-gambling-porn/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-gambling-porn/blackhole) | 196,207 | [link](http://sbc.io/blackhole/alternates/fakenews-gambling-porn/blackhole)
-**fakenews + gambling + porn** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-gambling-porn-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-gambling-porn-only/blackhole) | 70,420 | [link](http://sbc.io/blackhole/alternates/fakenews-gambling-porn-only/blackhole)
-Unified blackhole **+ fakenews + gambling + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-gambling-social/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-gambling-social/blackhole) | 139,877 | [link](http://sbc.io/blackhole/alternates/fakenews-gambling-social/blackhole)
-**fakenews + gambling + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-gambling-social-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-gambling-social-only/blackhole) | 13,544 | [link](http://sbc.io/blackhole/alternates/fakenews-gambling-social-only/blackhole)
-Unified blackhole **+ fakenews + porn + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-porn-social/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-porn-social/blackhole) | 191,281 | [link](http://sbc.io/blackhole/alternates/fakenews-porn-social/blackhole)
-**fakenews + porn + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-porn-social-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-porn-social-only/blackhole) | 65,513 | [link](http://sbc.io/blackhole/alternates/fakenews-porn-social-only/blackhole)
-Unified blackhole **+ gambling + porn + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/gambling-porn-social/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/gambling-porn-social/blackhole) | 197,205 | [link](http://sbc.io/blackhole/alternates/gambling-porn-social/blackhole)
-**gambling + porn + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/gambling-porn-social-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/gambling-porn-social-only/blackhole) | 71,447 | [link](http://sbc.io/blackhole/alternates/gambling-porn-social-only/blackhole)
-Unified blackhole **+ fakenews + gambling + porn + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-gambling-porn-social/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-gambling-porn-social/blackhole) | 199,399 | [link](http://sbc.io/blackhole/alternates/fakenews-gambling-porn-social/blackhole)
-**fakenews + gambling + porn + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-gambling-porn-social-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-gambling-porn-social-only/blackhole) | 73,641 | [link](http://sbc.io/blackhole/alternates/fakenews-gambling-porn-social-only/blackhole)
+Unified blackhole = **(adware + malware)** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/blackhole) | 141,313 | [link](http://opensource.khulnasoft.com/blackhole/blackhole)
+Unified blackhole **+ fakenews** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews/blackhole) | 143,507 | [link](http://opensource.khulnasoft.com/blackhole/alternates/fakenews/blackhole)
+**fakenews** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-only/blackhole) | 2,194 | [link](http://opensource.khulnasoft.com/blackhole/alternates/fakenews-only/blackhole)
+Unified blackhole **+ gambling** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/gambling/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/gambling/blackhole) | 148,054 | [link](http://opensource.khulnasoft.com/blackhole/alternates/gambling/blackhole)
+**gambling** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/gambling-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/gambling-only/blackhole) | 6,753 | [link](http://opensource.khulnasoft.com/blackhole/alternates/gambling-only/blackhole)
+Unified blackhole **+ porn** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/porn/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/porn/blackhole) | 204,269 | [link](http://opensource.khulnasoft.com/blackhole/alternates/porn/blackhole)
+**porn** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/porn-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/porn-only/blackhole) | 63,584 | [link](http://opensource.khulnasoft.com/blackhole/alternates/porn-only/blackhole)
+Unified blackhole **+ social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/social/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/social/blackhole) | 145,082 | [link](http://opensource.khulnasoft.com/blackhole/alternates/social/blackhole)
+**social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/social-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/social-only/blackhole) | 3,813 | [link](http://opensource.khulnasoft.com/blackhole/alternates/social-only/blackhole)
+Unified blackhole **+ fakenews + gambling** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-gambling/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-gambling/blackhole) | 150,248 | [link](http://opensource.khulnasoft.com/blackhole/alternates/fakenews-gambling/blackhole)
+**fakenews + gambling** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-gambling-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-gambling-only/blackhole) | 8,947 | [link](http://opensource.khulnasoft.com/blackhole/alternates/fakenews-gambling-only/blackhole)
+Unified blackhole **+ fakenews + porn** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-porn/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-porn/blackhole) | 206,463 | [link](http://opensource.khulnasoft.com/blackhole/alternates/fakenews-porn/blackhole)
+**fakenews + porn** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-porn-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-porn-only/blackhole) | 65,778 | [link](http://opensource.khulnasoft.com/blackhole/alternates/fakenews-porn-only/blackhole)
+Unified blackhole **+ fakenews + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-social/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-social/blackhole) | 147,276 | [link](http://opensource.khulnasoft.com/blackhole/alternates/fakenews-social/blackhole)
+**fakenews + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-social-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-social-only/blackhole) | 6,007 | [link](http://opensource.khulnasoft.com/blackhole/alternates/fakenews-social-only/blackhole)
+Unified blackhole **+ gambling + porn** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/gambling-porn/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/gambling-porn/blackhole) | 211,010 | [link](http://opensource.khulnasoft.com/blackhole/alternates/gambling-porn/blackhole)
+**gambling + porn** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/gambling-porn-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/gambling-porn-only/blackhole) | 70,337 | [link](http://opensource.khulnasoft.com/blackhole/alternates/gambling-porn-only/blackhole)
+Unified blackhole **+ gambling + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/gambling-social/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/gambling-social/blackhole) | 151,823 | [link](http://opensource.khulnasoft.com/blackhole/alternates/gambling-social/blackhole)
+**gambling + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/gambling-social-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/gambling-social-only/blackhole) | 10,566 | [link](http://opensource.khulnasoft.com/blackhole/alternates/gambling-social-only/blackhole)
+Unified blackhole **+ porn + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/porn-social/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/porn-social/blackhole) | 208,036 | [link](http://opensource.khulnasoft.com/blackhole/alternates/porn-social/blackhole)
+**porn + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/porn-social-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/porn-social-only/blackhole) | 67,395 | [link](http://opensource.khulnasoft.com/blackhole/alternates/porn-social-only/blackhole)
+Unified blackhole **+ fakenews + gambling + porn** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-gambling-porn/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-gambling-porn/blackhole) | 213,204 | [link](http://opensource.khulnasoft.com/blackhole/alternates/fakenews-gambling-porn/blackhole)
+**fakenews + gambling + porn** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-gambling-porn-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-gambling-porn-only/blackhole) | 72,531 | [link](http://opensource.khulnasoft.com/blackhole/alternates/fakenews-gambling-porn-only/blackhole)
+Unified blackhole **+ fakenews + gambling + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-gambling-social/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-gambling-social/blackhole) | 154,017 | [link](http://opensource.khulnasoft.com/blackhole/alternates/fakenews-gambling-social/blackhole)
+**fakenews + gambling + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-gambling-social-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-gambling-social-only/blackhole) | 12,760 | [link](http://opensource.khulnasoft.com/blackhole/alternates/fakenews-gambling-social-only/blackhole)
+Unified blackhole **+ fakenews + porn + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-porn-social/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-porn-social/blackhole) | 210,230 | [link](http://opensource.khulnasoft.com/blackhole/alternates/fakenews-porn-social/blackhole)
+**fakenews + porn + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-porn-social-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-porn-social-only/blackhole) | 69,589 | [link](http://opensource.khulnasoft.com/blackhole/alternates/fakenews-porn-social-only/blackhole)
+Unified blackhole **+ gambling + porn + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/gambling-porn-social/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/gambling-porn-social/blackhole) | 214,777 | [link](http://opensource.khulnasoft.com/blackhole/alternates/gambling-porn-social/blackhole)
+**gambling + porn + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/gambling-porn-social-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/gambling-porn-social-only/blackhole) | 74,148 | [link](http://opensource.khulnasoft.com/blackhole/alternates/gambling-porn-social-only/blackhole)
+Unified blackhole **+ fakenews + gambling + porn + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-gambling-porn-social/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-gambling-porn-social/blackhole) | 216,971 | [link](http://opensource.khulnasoft.com/blackhole/alternates/fakenews-gambling-porn-social/blackhole)
+**fakenews + gambling + porn + social** | [Readme](https://github.com/KhulnaSoft/blackhole/blob/master/alternates/fakenews-gambling-porn-social-only/readme.md) | [link](https://raw.githubusercontent.com/KhulnaSoft/blackhole/master/alternates/fakenews-gambling-porn-social-only/blackhole) | 76,342 | [link](http://opensource.khulnasoft.com/blackhole/alternates/fakenews-gambling-porn-social-only/blackhole)
 
 
 **Expectation**: These unified blackhole files should serve all devices, regardless
@@ -95,8 +95,8 @@ included:
 | ---------------- | :-------: | :-----------: | :-----: | :----: | ----------- |
 
 Fake News |[link](https://github.com/marktron/fakenews) | [raw](https://raw.githubusercontent.com/marktron/fakenews/master/fakenews) | MIT | [issues](https://github.com/marktron/fakenews/issues)| An in-progress collection of fake news outlets.
-BigDargon's gambling domain blocking hosts file |[link](https://github.com/bigdargon/hostsVN/) | [raw](https://raw.githubusercontent.com/bigdargon/hostsVN/master/extensions/gambling/hosts-VN) | MIT | [issues](https://github.com/bigdargon/hostsVN/issues)| Extension from the project hostsVN
 Sinfonietta's gambling blocking hosts file |[link](https://github.com/Sinfonietta/hostfiles) | [raw](https://raw.githubusercontent.com/Sinfonietta/hostfiles/master/gambling-hosts) | MIT | [issues](https://github.com/Sinfonietta/hostfiles/issues)| A collection of category-specific host files.
+BigDargon's gambling domain blocking hosts file |[link](https://github.com/bigdargon/hostsVN/) | [raw](https://raw.githubusercontent.com/bigdargon/hostsVN/master/extensions/gambling/hosts-VN) | MIT | [issues](https://github.com/bigdargon/hostsVN/issues)| Extension from the project hostsVN
 
 
 ## Extensions
@@ -131,8 +131,8 @@ command. Set extensions to your preference.
 
 ```sh
 docker run --pull always --rm -it -v /etc/blackhole:/etc/blackhole \
-ghcr.io/khulnasoft/blackhole:latest updateBlackholeFile.py --auto \
---replace --extensions gambling porn
+ghcr.io/khulnasoft/blackhole:latest \
+python -m src.cli generate --auto --replace --extensions gambling porn
 ```
 
 If you want to add custom blackhole or a whitelist, create either or both files as
@@ -165,7 +165,7 @@ docker build --no-cache . -t khulnasoft-blackhole
 Then run your command as such:
 
 ```sh
-docker run --rm -it khulnasoft-blackhole updateBlackholeFile.py
+docker run --rm -it khulnasoft-blackhole python -m src.cli generate
 ```
 
 > This will create the blackhole file, and remove it with the container when done,
@@ -195,18 +195,30 @@ Spin up a free remote [Google Colab](https://colab.research.google.com/drive/1tY
 To **run unit tests**, in the top-level directory, run:
 
 ```sh
-python3 testUpdateBlackholeFile.py
+python3 -m unittest discover -s tests
 ```
 
-The `updateBlackholeFile.py` script will generate a unified blackhole file based on the
+The generator (`src/update.py`) will generate a unified blackhole file based on the
 sources in the local `data/` subfolder. The script will prompt you whether it
 should fetch updated versions (from locations defined by the `update.json` text
 file in each source's folder). Otherwise, it will use the `blackhole` file that's
 already there.
 
+The canonical CLI entry point is `python3 -m src.cli generate`:
+
 ```sh
-python3 updateBlackholeFile.py [--auto] [--replace] [--ip nnn.nnn.nnn.nnn] [--extensions ext1 ext2 ext3]
+python3 -m src.cli generate [--auto] [--replace] [--ip nnn.nnn.nnn.nnn] [--extensions ext1 ext2 ext3]
 ```
+
+The compatibility wrapper remains supported and forwards the same options:
+
+```sh
+python3 script/updateBlackholeFile.py [--auto] [--replace] [--ip nnn.nnn.nnn.nnn] [--extensions ext1 ext2 ext3]
+```
+
+To regenerate the readme files from `readmeData.json`, run
+`python3 -m src.cli readme` (or the compatibility wrapper
+`python3 script/updateReadme.py`).
 
 #### Command line options
 
