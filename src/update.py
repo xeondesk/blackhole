@@ -207,14 +207,19 @@ def minimise_file(input_file, target_ip: str, output_file) -> None:
     )
 
 
-def write_opening_header(final_file, **header_params) -> None:
+def write_opening_header(
+    final_file,
+    *,
+    basedir_path: Optional[str] = None,
+    **header_params,
+) -> None:
     """Write the generated file header and preamble."""
 
     return output.write_opening_header(
         final_file,
         write_data_fn=write_data,
         maybe_copy_example_file_fn=maybe_copy_example_file,
-        basedir_path=BASEDIR_PATH,
+        basedir_path=basedir_path or BASEDIR_PATH,
         path_join_robust_fn=path_join_robust,
         **header_params,
     )
@@ -790,6 +795,104 @@ def build_parser() -> argparse.ArgumentParser:
     return add_generator_arguments(parser)
 
 
+def generate_blackhole(
+    settings: dict,
+    *,
+    exclusion_regexes: Optional[List[re.Pattern]] = None,
+    sources_data: Optional[List[dict]] = None,
+    update_readme: bool = True,
+) -> dict:
+    """
+    Generate a blackhole file from explicit settings.
+
+    This is the reusable, non-interactive generation core used by both the CLI
+    entry point and the web backend. All paths and options are supplied through
+    ``settings`` rather than ``sys.argv`` or module globals.
+    """
+
+    if exclusion_regexes is None:
+        exclusion_regexes = list(settings.get("exclusionregexes", []))
+    extensions = list(settings.get("extensions", []))
+    source_data_filename = settings["sourcedatafilename"]
+    no_unified_blackhole = settings["nounifiedblackhole"]
+
+    if sources_data is None:
+        sources_data = update_sources_data(
+            list(settings.get("sourcesdata", [])),
+            datapath=settings["datapath"],
+            extensions=extensions,
+            extensionspath=settings["extensionspath"],
+            sourcedatafilename=source_data_filename,
+            nounifiedblackhole=no_unified_blackhole,
+        )
+
+    merge_file = create_initial_file(
+        nounifiedblackhole=no_unified_blackhole,
+        settings=settings,
+    )
+    remove_old_blackhole_file(
+        settings["outputpath"], "blackhole", settings["backup"]
+    )
+    if settings["compress"]:
+        final_file = open(
+            str(Path(settings["outputpath"]) / "blackhole"), "w+b"
+        )
+        compressed_file = tempfile.NamedTemporaryFile()
+        remove_dups_and_excl(
+            merge_file, exclusion_regexes, compressed_file, settings=settings
+        )
+        compress_file(compressed_file, settings["targetip"], final_file)
+    elif settings["minimise"]:
+        final_file = open(
+            str(Path(settings["outputpath"]) / "blackhole"), "w+b"
+        )
+        minimised_file = tempfile.NamedTemporaryFile()
+        remove_dups_and_excl(
+            merge_file, exclusion_regexes, minimised_file, settings=settings
+        )
+        minimise_file(minimised_file, settings["targetip"], final_file)
+    else:
+        final_file = remove_dups_and_excl(
+            merge_file, exclusion_regexes, settings=settings
+        )
+
+    number_of_rules = settings["numberofrules"]
+    output_subfolder = settings["outputsubfolder"]
+    skip_static_blackhole = settings["skipstaticblackhole"]
+
+    write_opening_header(
+        final_file,
+        extensions=extensions,
+        numberofrules=number_of_rules,
+        outputsubfolder=output_subfolder,
+        skipstaticblackhole=skip_static_blackhole,
+        nounifiedblackhole=no_unified_blackhole,
+        basedir_path=settings.get("basedirpath"),
+    )
+    final_file.close()
+
+    if update_readme and not settings.get("nogendata", False):
+        update_readme_data(
+            settings["readmedatafilename"],
+            extensions=extensions,
+            numberofrules=number_of_rules,
+            outputsubfolder=output_subfolder,
+            sourcesdata=sources_data,
+            nounifiedblackhole=no_unified_blackhole,
+        )
+
+    return {
+        "path": path_join_robust(settings["outputpath"], "blackhole"),
+        "file": final_file,
+        "numberofrules": number_of_rules,
+        "extensions": extensions,
+        "sourcesdata": sources_data,
+        "outputsubfolder": output_subfolder,
+        "skipstaticblackhole": skip_static_blackhole,
+        "nounifiedblackhole": no_unified_blackhole,
+    }
+
+
 def main(argv: Optional[List[str]] = None) -> None:
     parser = build_parser()
 
@@ -847,59 +950,15 @@ def main(argv: Optional[List[str]] = None) -> None:
         nounifiedblackhole=no_unified_blackhole,
     )
 
-    merge_file = create_initial_file(
-        nounifiedblackhole=no_unified_blackhole,
-        settings=settings,
+    generation = generate_blackhole(
+        settings,
+        exclusion_regexes=exclusion_regexes,
+        sources_data=sources_data,
     )
-    remove_old_blackhole_file(
-        settings["outputpath"], "blackhole", settings["backup"]
-    )
-    if settings["compress"]:
-        final_file = open(
-            str(Path(settings["outputpath"]) / "blackhole"), "w+b"
-        )
-        compressed_file = tempfile.NamedTemporaryFile()
-        remove_dups_and_excl(
-            merge_file, exclusion_regexes, compressed_file, settings=settings
-        )
-        compress_file(compressed_file, settings["targetip"], final_file)
-    elif settings["minimise"]:
-        final_file = open(
-            str(Path(settings["outputpath"]) / "blackhole"), "w+b"
-        )
-        minimised_file = tempfile.NamedTemporaryFile()
-        remove_dups_and_excl(
-            merge_file, exclusion_regexes, minimised_file, settings=settings
-        )
-        minimise_file(minimised_file, settings["targetip"], final_file)
-    else:
-        final_file = remove_dups_and_excl(
-            merge_file, exclusion_regexes, settings=settings
-        )
-
-    number_of_rules = settings["numberofrules"]
-    output_subfolder = settings["outputsubfolder"]
-    skip_static_blackhole = settings["skipstaticblackhole"]
-
-    write_opening_header(
-        final_file,
-        extensions=extensions,
-        numberofrules=number_of_rules,
-        outputsubfolder=output_subfolder,
-        skipstaticblackhole=skip_static_blackhole,
-        nounifiedblackhole=no_unified_blackhole,
-    )
-    final_file.close()
-
-    if not settings["nogendata"]:
-        update_readme_data(
-            settings["readmedatafilename"],
-            extensions=extensions,
-            numberofrules=number_of_rules,
-            outputsubfolder=output_subfolder,
-            sourcesdata=sources_data,
-            nounifiedblackhole=no_unified_blackhole,
-        )
+    number_of_rules = generation["numberofrules"]
+    output_subfolder = generation["outputsubfolder"]
+    skip_static_blackhole = generation["skipstaticblackhole"]
+    final_file = generation["file"]
 
     print_success(
         "Success! The blackhole file has been saved in folder "
