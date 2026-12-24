@@ -19,10 +19,18 @@ from io import BytesIO, StringIO
 
 import requests
 
-import updateBlackholeFile
-from updateBlackholeFile import (
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from src import cli, readme, update  # noqa: E402
+
+# Existing tests patch the module as "update.*".
+sys.modules.setdefault("update", update)
+
+from update import (  # noqa: E402
     Colors,
     colorize,
+    compress_file,
+    create_initial_file,
     display_exclusion_options,
     domain_to_idna,
     exclude_domain,
@@ -33,6 +41,7 @@ from updateBlackholeFile import (
     is_valid_user_provided_domain_format,
     matches_exclusions,
     move_blackhole_file_into_place,
+    minimise_file,
     normalize_rule,
     path_join_robust,
     print_failure,
@@ -43,6 +52,7 @@ from updateBlackholeFile import (
     prompt_for_update,
     query_yes_no,
     recursive_glob,
+    remove_dups_and_excl,
     remove_old_blackhole_file,
     sort_sources,
     strip_rule,
@@ -100,8 +110,8 @@ class BaseMockDir(Base):
 # Project Settings
 class TestGetDefaults(Base):
     def test_get_defaults(self):
-        with self.mock_property("updateBlackholeFile.BASEDIR_PATH"):
-            updateBlackholeFile.BASEDIR_PATH = "foo"
+        with self.mock_property("update.BASEDIR_PATH"):
+            update.BASEDIR_PATH = "foo"
             actual = get_defaults()
             expected = {
                 "numberofrules": 0,
@@ -221,8 +231,8 @@ class TestPromptForUpdate(BaseStdout, BaseMockDir):
         blackhole_file = os.path.join(self.test_dir, "blackhole")
         blackhole_data = "This data should not be overwritten"
 
-        with self.mock_property("updateBlackholeFile.BASEDIR_PATH"):
-            updateBlackholeFile.BASEDIR_PATH = self.test_dir
+        with self.mock_property("update.BASEDIR_PATH"):
+            update.BASEDIR_PATH = self.test_dir
 
             with open(blackhole_file, "w") as f:
                 f.write(blackhole_data)
@@ -245,8 +255,8 @@ class TestPromptForUpdate(BaseStdout, BaseMockDir):
     def test_no_freshen_new_file(self):
         blackhole_file = os.path.join(self.test_dir, "blackhole")
 
-        with self.mock_property("updateBlackholeFile.BASEDIR_PATH"):
-            updateBlackholeFile.BASEDIR_PATH = self.test_dir
+        with self.mock_property("update.BASEDIR_PATH"):
+            update.BASEDIR_PATH = self.test_dir
 
             dir_count = self.dir_count
             prompt_for_update(freshen=False, update_auto=False)
@@ -267,8 +277,8 @@ class TestPromptForUpdate(BaseStdout, BaseMockDir):
         for exc in (IOError, OSError):
             mock_open.side_effect = exc("failed open")
 
-            with self.mock_property("updateBlackholeFile.BASEDIR_PATH"):
-                updateBlackholeFile.BASEDIR_PATH = self.test_dir
+            with self.mock_property("update.BASEDIR_PATH"):
+                update.BASEDIR_PATH = self.test_dir
                 prompt_for_update(freshen=False, update_auto=False)
 
                 output = sys.stdout.getvalue()
@@ -280,13 +290,13 @@ class TestPromptForUpdate(BaseStdout, BaseMockDir):
 
                 sys.stdout = StringIO()
 
-    @mock.patch("updateBlackholeFile.query_yes_no", return_value=False)
+    @mock.patch("update.query_yes_no", return_value=False)
     def test_freshen_no_update(self, _):
         blackhole_file = os.path.join(self.test_dir, "blackhole")
         blackhole_data = "This data should not be overwritten"
 
-        with self.mock_property("updateBlackholeFile.BASEDIR_PATH"):
-            updateBlackholeFile.BASEDIR_PATH = self.test_dir
+        with self.mock_property("update.BASEDIR_PATH"):
+            update.BASEDIR_PATH = self.test_dir
 
             with open(blackhole_file, "w") as f:
                 f.write(blackhole_data)
@@ -308,13 +318,13 @@ class TestPromptForUpdate(BaseStdout, BaseMockDir):
                 contents = f.read()
                 self.assertEqual(contents, blackhole_data)
 
-    @mock.patch("updateBlackholeFile.query_yes_no", return_value=True)
+    @mock.patch("update.query_yes_no", return_value=True)
     def test_freshen_update(self, _):
         blackhole_file = os.path.join(self.test_dir, "blackhole")
         blackhole_data = "This data should not be overwritten"
 
-        with self.mock_property("updateBlackholeFile.BASEDIR_PATH"):
-            updateBlackholeFile.BASEDIR_PATH = self.test_dir
+        with self.mock_property("update.BASEDIR_PATH"):
+            update.BASEDIR_PATH = self.test_dir
 
             with open(blackhole_file, "w") as f:
                 f.write(blackhole_data)
@@ -343,7 +353,7 @@ class TestPromptForUpdate(BaseStdout, BaseMockDir):
 
 
 class TestPromptForExclusions(BaseStdout):
-    @mock.patch("updateBlackholeFile.query_yes_no", return_value=False)
+    @mock.patch("update.query_yes_no", return_value=False)
     def testSkipPrompt(self, mock_query):
         gather_exclusions = prompt_for_exclusions(skip_prompt=True)
         self.assertFalse(gather_exclusions)
@@ -353,7 +363,7 @@ class TestPromptForExclusions(BaseStdout):
 
         mock_query.assert_not_called()
 
-    @mock.patch("updateBlackholeFile.query_yes_no", return_value=False)
+    @mock.patch("update.query_yes_no", return_value=False)
     def testNoSkipPromptNoDisplay(self, mock_query):
         gather_exclusions = prompt_for_exclusions(skip_prompt=False)
         self.assertFalse(gather_exclusions)
@@ -364,7 +374,7 @@ class TestPromptForExclusions(BaseStdout):
 
         self.assert_called_once(mock_query)
 
-    @mock.patch("updateBlackholeFile.query_yes_no", return_value=True)
+    @mock.patch("update.query_yes_no", return_value=True)
     def testNoSkipPromptDisplay(self, mock_query):
         gather_exclusions = prompt_for_exclusions(skip_prompt=False)
         self.assertTrue(gather_exclusions)
@@ -376,8 +386,8 @@ class TestPromptForExclusions(BaseStdout):
 
 
 class TestPromptForFlushDnsCache(Base):
-    @mock.patch("updateBlackholeFile.flush_dns_cache", return_value=0)
-    @mock.patch("updateBlackholeFile.query_yes_no", return_value=False)
+    @mock.patch("update.flush_dns_cache", return_value=0)
+    @mock.patch("update.query_yes_no", return_value=False)
     def testFlushCache(self, mock_query, mock_flush):
         for prompt_flush in (False, True):
             prompt_for_flush_dns_cache(flush_cache=True, prompt_flush=prompt_flush)
@@ -388,24 +398,24 @@ class TestPromptForFlushDnsCache(Base):
             mock_query.reset_mock()
             mock_flush.reset_mock()
 
-    @mock.patch("updateBlackholeFile.flush_dns_cache", return_value=0)
-    @mock.patch("updateBlackholeFile.query_yes_no", return_value=False)
+    @mock.patch("update.flush_dns_cache", return_value=0)
+    @mock.patch("update.query_yes_no", return_value=False)
     def testNoFlushCacheNoPrompt(self, mock_query, mock_flush):
         prompt_for_flush_dns_cache(flush_cache=False, prompt_flush=False)
 
         mock_query.assert_not_called()
         mock_flush.assert_not_called()
 
-    @mock.patch("updateBlackholeFile.flush_dns_cache", return_value=0)
-    @mock.patch("updateBlackholeFile.query_yes_no", return_value=False)
+    @mock.patch("update.flush_dns_cache", return_value=0)
+    @mock.patch("update.query_yes_no", return_value=False)
     def testNoFlushCachePromptNoFlush(self, mock_query, mock_flush):
         prompt_for_flush_dns_cache(flush_cache=False, prompt_flush=True)
 
         self.assert_called_once(mock_query)
         mock_flush.assert_not_called()
 
-    @mock.patch("updateBlackholeFile.flush_dns_cache", return_value=0)
-    @mock.patch("updateBlackholeFile.query_yes_no", return_value=True)
+    @mock.patch("update.flush_dns_cache", return_value=0)
+    @mock.patch("update.query_yes_no", return_value=True)
     def testNoFlushCachePromptFlush(self, mock_query, mock_flush):
         prompt_for_flush_dns_cache(flush_cache=False, prompt_flush=True)
 
@@ -421,8 +431,8 @@ class TestPromptForMove(Base):
     def prompt_for_move(self, **move_params):
         return prompt_for_move(self.final_file, **move_params)
 
-    @mock.patch("updateBlackholeFile.move_blackhole_file_into_place", return_value=0)
-    @mock.patch("updateBlackholeFile.query_yes_no", return_value=False)
+    @mock.patch("update.move_blackhole_file_into_place", return_value=0)
+    @mock.patch("update.query_yes_no", return_value=False)
     def testSkipStaticBlackhole(self, mock_query, mock_move):
         for replace in (False, True):
             for auto in (False, True):
@@ -437,8 +447,8 @@ class TestPromptForMove(Base):
                 mock_query.reset_mock()
                 mock_move.reset_mock()
 
-    @mock.patch("updateBlackholeFile.move_blackhole_file_into_place", return_value=0)
-    @mock.patch("updateBlackholeFile.query_yes_no", return_value=False)
+    @mock.patch("update.move_blackhole_file_into_place", return_value=0)
+    @mock.patch("update.query_yes_no", return_value=False)
     def testReplaceNoSkipStaticBlackhole(self, mock_query, mock_move):
         for auto in (False, True):
             move_file = self.prompt_for_move(
@@ -452,8 +462,8 @@ class TestPromptForMove(Base):
             mock_query.reset_mock()
             mock_move.reset_mock()
 
-    @mock.patch("updateBlackholeFile.move_blackhole_file_into_place", return_value=0)
-    @mock.patch("updateBlackholeFile.query_yes_no", return_value=False)
+    @mock.patch("update.move_blackhole_file_into_place", return_value=0)
+    @mock.patch("update.query_yes_no", return_value=False)
     def testAutoNoSkipStaticBlackhole(self, mock_query, mock_move):
         for replace in (False, True):
             move_file = self.prompt_for_move(
@@ -467,8 +477,8 @@ class TestPromptForMove(Base):
             mock_query.reset_mock()
             mock_move.reset_mock()
 
-    @mock.patch("updateBlackholeFile.move_blackhole_file_into_place", return_value=0)
-    @mock.patch("updateBlackholeFile.query_yes_no", return_value=False)
+    @mock.patch("update.move_blackhole_file_into_place", return_value=0)
+    @mock.patch("update.query_yes_no", return_value=False)
     def testPromptNoMove(self, mock_query, mock_move):
         move_file = self.prompt_for_move(
             replace=False, auto=False, skipstaticblackhole=False
@@ -478,8 +488,8 @@ class TestPromptForMove(Base):
         self.assert_called_once(mock_query)
         mock_move.assert_not_called()
 
-    @mock.patch("updateBlackholeFile.move_blackhole_file_into_place", return_value=0)
-    @mock.patch("updateBlackholeFile.query_yes_no", return_value=True)
+    @mock.patch("update.move_blackhole_file_into_place", return_value=0)
+    @mock.patch("update.query_yes_no", return_value=True)
     def testPromptMove(self, mock_query, mock_move):
         move_file = self.prompt_for_move(
             replace=False, auto=False, skipstaticblackhole=False
@@ -495,9 +505,9 @@ class TestPromptForMove(Base):
 
 # Exclusion Logic
 class TestDisplayExclusionsOptions(Base):
-    @mock.patch("updateBlackholeFile.query_yes_no", return_value=0)
-    @mock.patch("updateBlackholeFile.exclude_domain", return_value=None)
-    @mock.patch("updateBlackholeFile.gather_custom_exclusions", return_value=None)
+    @mock.patch("update.query_yes_no", return_value=0)
+    @mock.patch("update.exclude_domain", return_value=None)
+    @mock.patch("update.gather_custom_exclusions", return_value=None)
     def test_no_exclusions(self, mock_gather, mock_exclude, _):
         common_exclusions = []
         display_exclusion_options(common_exclusions, "foo", [])
@@ -505,9 +515,9 @@ class TestDisplayExclusionsOptions(Base):
         mock_gather.assert_not_called()
         mock_exclude.assert_not_called()
 
-    @mock.patch("updateBlackholeFile.query_yes_no", side_effect=[1, 1, 0])
-    @mock.patch("updateBlackholeFile.exclude_domain", return_value=None)
-    @mock.patch("updateBlackholeFile.gather_custom_exclusions", return_value=None)
+    @mock.patch("update.query_yes_no", side_effect=[1, 1, 0])
+    @mock.patch("update.exclude_domain", return_value=None)
+    @mock.patch("update.gather_custom_exclusions", return_value=None)
     def test_only_common_exclusions(self, mock_gather, mock_exclude, _):
         common_exclusions = ["foo", "bar"]
         display_exclusion_options(common_exclusions, "foo", [])
@@ -517,9 +527,9 @@ class TestDisplayExclusionsOptions(Base):
         exclude_calls = [mock.call("foo", "foo", []), mock.call("bar", "foo", None)]
         mock_exclude.assert_has_calls(exclude_calls)
 
-    @mock.patch("updateBlackholeFile.query_yes_no", side_effect=[0, 0, 1])
-    @mock.patch("updateBlackholeFile.exclude_domain", return_value=None)
-    @mock.patch("updateBlackholeFile.gather_custom_exclusions", return_value=None)
+    @mock.patch("update.query_yes_no", side_effect=[0, 0, 1])
+    @mock.patch("update.exclude_domain", return_value=None)
+    @mock.patch("update.gather_custom_exclusions", return_value=None)
     def test_gather_exclusions(self, mock_gather, mock_exclude, _):
         common_exclusions = ["foo", "bar"]
         display_exclusion_options(common_exclusions, "foo", [])
@@ -527,9 +537,9 @@ class TestDisplayExclusionsOptions(Base):
         mock_exclude.assert_not_called()
         self.assert_called_once(mock_gather)
 
-    @mock.patch("updateBlackholeFile.query_yes_no", side_effect=[1, 0, 1])
-    @mock.patch("updateBlackholeFile.exclude_domain", return_value=None)
-    @mock.patch("updateBlackholeFile.gather_custom_exclusions", return_value=None)
+    @mock.patch("update.query_yes_no", side_effect=[1, 0, 1])
+    @mock.patch("update.exclude_domain", return_value=None)
+    @mock.patch("update.gather_custom_exclusions", return_value=None)
     def test_mixture_gather_exclusions(self, mock_gather, mock_exclude, _):
         common_exclusions = ["foo", "bar"]
         display_exclusion_options(common_exclusions, "foo", [])
@@ -542,9 +552,9 @@ class TestGatherCustomExclusions(BaseStdout):
 
     # Can only test in the invalid domain case
     # because of the settings global variable.
-    @mock.patch("updateBlackholeFile.input", side_effect=["foo", "no"])
+    @mock.patch("update.input", side_effect=["foo", "no"])
     @mock.patch(
-        "updateBlackholeFile.is_valid_user_provided_domain_format", return_value=False
+        "update.is_valid_user_provided_domain_format", return_value=False
     )
     def test_basic(self, *_):
         gather_custom_exclusions("foo", [])
@@ -553,9 +563,9 @@ class TestGatherCustomExclusions(BaseStdout):
         output = sys.stdout.getvalue()
         self.assertIn(expected, output)
 
-    @mock.patch("updateBlackholeFile.input", side_effect=["foo", "yes", "bar", "no"])
+    @mock.patch("update.input", side_effect=["foo", "yes", "bar", "no"])
     @mock.patch(
-        "updateBlackholeFile.is_valid_user_provided_domain_format", return_value=False
+        "update.is_valid_user_provided_domain_format", return_value=False
     )
     def test_multiple(self, *_):
         gather_custom_exclusions("foo", [])
@@ -687,8 +697,8 @@ class TestUpdateSourcesData(Base):
             sources_data[:], extensions=extensions, **self.update_kwargs
         )
 
-    @mock.patch("updateBlackholeFile.recursive_glob", return_value=[])
-    @mock.patch("updateBlackholeFile.path_join_robust", return_value="dirpath")
+    @mock.patch("update.recursive_glob", return_value=[])
+    @mock.patch("update.path_join_robust", return_value="dirpath")
     @mock.patch("builtins.open", return_value=mock.Mock())
     def test_no_update(self, mock_open, mock_join_robust, _):
         extensions = []
@@ -711,12 +721,12 @@ class TestUpdateSourcesData(Base):
         mock_open.assert_not_called()
 
     @mock.patch(
-        "updateBlackholeFile.recursive_glob",
+        "update.recursive_glob",
         side_effect=[[], ["update1.txt", "update2.txt"]],
     )
     @mock.patch("json.load", return_value={"mock_source": "mock_source.ext"})
     @mock.patch("builtins.open", return_value=mock.Mock())
-    @mock.patch("updateBlackholeFile.path_join_robust", return_value="dirpath")
+    @mock.patch("update.path_join_robust", return_value="dirpath")
     def test_update_only_extensions(self, mock_join_robust, *_):
         extensions = [".json"]
         sources_data = [{"source": "source1.txt"}, {"source": "source2.txt"}]
@@ -727,7 +737,7 @@ class TestUpdateSourcesData(Base):
         self.assert_called_once(mock_join_robust)
 
     @mock.patch(
-        "updateBlackholeFile.recursive_glob",
+        "update.recursive_glob",
         side_effect=[["update1.txt", "update2.txt"], ["update3.txt", "update4.txt"]],
     )
     @mock.patch(
@@ -740,7 +750,7 @@ class TestUpdateSourcesData(Base):
         ],
     )
     @mock.patch("builtins.open", return_value=mock.Mock())
-    @mock.patch("updateBlackholeFile.path_join_robust", return_value="dirpath")
+    @mock.patch("update.path_join_robust", return_value="dirpath")
     def test_update_both_pathways(self, mock_join_robust, *_):
         extensions = [".json"]
         sources_data = [{"source": "source1.txt"}, {"source": "source2.txt"}]
@@ -764,16 +774,16 @@ class TestUpdateAllSources(BaseStdout):
         self.host_filename = "blackhole.txt"
 
     @mock.patch("builtins.open")
-    @mock.patch("updateBlackholeFile.recursive_glob", return_value=[])
+    @mock.patch("update.recursive_glob", return_value=[])
     def test_no_sources(self, _, mock_open):
         update_all_sources(self.source_data_filename, self.host_filename)
         mock_open.assert_not_called()
 
     @mock.patch("builtins.open", return_value=mock.Mock())
     @mock.patch("json.load", return_value={"url": "example.com"})
-    @mock.patch("updateBlackholeFile.recursive_glob", return_value=["foo"])
-    @mock.patch("updateBlackholeFile.write_data", return_value=0)
-    @mock.patch("updateBlackholeFile.get_file_by_url", return_value="file_data")
+    @mock.patch("update.recursive_glob", return_value=["foo"])
+    @mock.patch("update.write_data", return_value=0)
+    @mock.patch("update.get_file_by_url", return_value="file_data")
     def test_one_source(self, mock_get, mock_write, *_):
         update_all_sources(self.source_data_filename, self.host_filename)
         self.assert_called_once(mock_write)
@@ -786,9 +796,9 @@ class TestUpdateAllSources(BaseStdout):
 
     @mock.patch("builtins.open", return_value=mock.Mock())
     @mock.patch("json.load", return_value={"url": "example.com"})
-    @mock.patch("updateBlackholeFile.recursive_glob", return_value=["foo"])
-    @mock.patch("updateBlackholeFile.write_data", return_value=0)
-    @mock.patch("updateBlackholeFile.get_file_by_url", return_value=Exception("fail"))
+    @mock.patch("update.recursive_glob", return_value=["foo"])
+    @mock.patch("update.write_data", return_value=0)
+    @mock.patch("update.get_file_by_url", return_value=Exception("fail"))
     def test_source_fail(self, mock_get, mock_write, *_):
         update_all_sources(self.source_data_filename, self.host_filename)
         mock_write.assert_not_called()
@@ -806,10 +816,10 @@ class TestUpdateAllSources(BaseStdout):
     @mock.patch(
         "json.load", side_effect=[{"url": "example.com"}, {"url": "example2.com"}]
     )
-    @mock.patch("updateBlackholeFile.recursive_glob", return_value=["foo", "bar"])
-    @mock.patch("updateBlackholeFile.write_data", return_value=0)
+    @mock.patch("update.recursive_glob", return_value=["foo", "bar"])
+    @mock.patch("update.write_data", return_value=0)
     @mock.patch(
-        "updateBlackholeFile.get_file_by_url",
+        "update.get_file_by_url",
         side_effect=[Exception("fail"), "file_data"],
     )
     def test_sources_fail_succeed(self, mock_get, mock_write, *_):
@@ -830,6 +840,452 @@ class TestUpdateAllSources(BaseStdout):
 
 
 # End Update Logic
+
+
+class TestCreateInitialFile(BaseMockDir):
+    def setUp(self):
+        super(TestCreateInitialFile, self).setUp()
+        os.makedirs(os.path.join(self.test_dir, "data", "source"))
+        os.makedirs(os.path.join(self.test_dir, "extensions", "social"))
+
+        with open(
+            os.path.join(self.test_dir, "data", "source", "blackhole"),
+            "w",
+            encoding="UTF-8",
+        ) as f:
+            f.write("0.0.0.0 example.com\n")
+
+        with open(
+            os.path.join(self.test_dir, "extensions", "social", "blackhole"),
+            "w",
+            encoding="UTF-8",
+        ) as f:
+            f.write("0.0.0.0 social.example.com\n")
+
+    def test_includes_extensions_from_settings_path(self):
+        settings = get_defaults()
+        settings.update(
+            {
+                "datapath": os.path.join(self.test_dir, "data"),
+                "extensionspath": os.path.join(self.test_dir, "extensions"),
+                "extensions": ["social"],
+                "blacklistfile": os.path.join(self.test_dir, "blacklist"),
+                "hostfilename": "blackhole",
+            }
+        )
+
+        merge_file = create_initial_file(settings=settings)
+        try:
+            merge_file.seek(0)
+            contents = merge_file.read().decode("UTF-8")
+        finally:
+            merge_file.close()
+
+        self.assertIn("0.0.0.0 example.com", contents)
+        self.assertIn("0.0.0.0 social.example.com", contents)
+
+
+class TestOutputTransforms(BaseMockDir):
+    def test_minimise_file_keeps_only_target_ip_rules(self):
+        input_file = BytesIO(
+            b"\n# comment\n"
+            b"0.0.0.0 a.example.com # one\n"
+            b"0.0.0.0 b.example.com\n"
+            b"127.0.0.1 localhost\n"
+        )
+        output_file = BytesIO()
+
+        minimise_file(input_file, "0.0.0.0", output_file)
+
+        self.assertEqual(
+            output_file.getvalue(),
+            b"\n0.0.0.0 a.example.com\n0.0.0.0 b.example.com\n",
+        )
+
+    def test_compress_file_packs_rules_per_line(self):
+        input_file = BytesIO(
+            b"\n# comment\n"
+            b"0.0.0.0 a.example.com # one\n"
+            b"0.0.0.0 b.example.com\n"
+            b"0.0.0.0 c.example.com\n"
+            b"127.0.0.1 localhost\n"
+        )
+        output_file = BytesIO()
+
+        compress_file(input_file, "0.0.0.0", output_file)
+
+        self.assertEqual(
+            output_file.getvalue(),
+            b"\n0.0.0.0 a.example.com b.example.com c.example.com",
+        )
+
+    def test_remove_dups_and_excl_deduplicates_and_excludes(self):
+        whitelist = os.path.join(self.test_dir, "whitelist")
+        with open(whitelist, "w", encoding="UTF-8") as f:
+            f.write("excluded.example.com\n")
+
+        merge_file = tempfile.NamedTemporaryFile()
+        merge_file.write(
+            b"# comment\n"
+            b"0.0.0.0 alpha.example.com\n"
+            b"0.0.0.0 alpha.example.com\n"
+            b"0.0.0.0 excluded.example.com\n"
+            b"0.0.0.0 bad.example.com\n"
+            b"0.0.0.0 beta.example.com\n"
+        )
+        merge_file.flush()
+        output_file = BytesIO()
+
+        settings = get_defaults()
+        settings.update(
+            {
+                "whitelistfile": whitelist,
+                "outputpath": os.path.join(self.test_dir, "out"),
+                "targetip": "0.0.0.0",
+                "keepdomaincomments": True,
+                "exclusions": [],
+            }
+        )
+        exclusion_regexes = [re.compile(r".*bad\.example\.com$")]
+
+        remove_dups_and_excl(
+            merge_file,
+            exclusion_regexes,
+            output_file=output_file,
+            settings=settings,
+        )
+
+        contents = output_file.getvalue()
+        self.assertIn(b"# comment\n", contents)
+        self.assertEqual(contents.count(b"0.0.0.0 alpha.example.com"), 1)
+        self.assertNotIn(b"excluded.example.com", contents)
+        self.assertNotIn(b"bad.example.com", contents)
+        self.assertIn(b"0.0.0.0 beta.example.com\n", contents)
+        self.assertEqual(settings["numberofrules"], 2)
+
+
+class TestMain(BaseMockDir):
+    def setUp(self):
+        super(TestMain, self).setUp()
+        os.makedirs(os.path.join(self.test_dir, "data", "source"))
+        os.makedirs(os.path.join(self.test_dir, "extensions", "social"))
+
+        with open(
+            os.path.join(self.test_dir, "data", "source", "blackhole"),
+            "w",
+            encoding="UTF-8",
+        ) as f:
+            f.write("0.0.0.0 example.com\n")
+
+        with open(
+            os.path.join(self.test_dir, "extensions", "social", "blackhole"),
+            "w",
+            encoding="UTF-8",
+        ) as f:
+            f.write("0.0.0.0 social.example.com\n")
+
+        with open(os.path.join(self.test_dir, "blackhole"), "w") as f:
+            f.write("")
+
+        self._had_settings = hasattr(update, "settings")
+        self._old_settings = getattr(update, "settings", None)
+
+    def tearDown(self):
+        if self._had_settings:
+            update.settings = self._old_settings
+        elif hasattr(update, "settings"):
+            del update.settings
+        super(TestMain, self).tearDown()
+
+    def test_main_generates_file_with_extensions(self):
+        argv = [
+            "updateBlackholeFile.py",
+            "--auto",
+            "--noupdate",
+            "--skipstaticblackhole",
+            "--nogendata",
+            "--output",
+            "out",
+            "--extensions",
+            "social",
+        ]
+        with mock.patch.object(update, "BASEDIR_PATH", self.test_dir), \
+                mock.patch.object(sys, "argv", argv), \
+                mock.patch.object(update, "print_success") as mock_success:
+            update.main()
+
+        final_path = os.path.join(self.test_dir, "out", "blackhole")
+        self.assertTrue(os.path.isfile(final_path))
+        with open(final_path, "r", encoding="UTF-8") as f:
+            contents = f.read()
+
+        self.assertIn("0.0.0.0 example.com", contents)
+        self.assertIn("0.0.0.0 social.example.com", contents)
+        self.assertIn("# Extensions added to this file: social", contents)
+        mock_success.assert_called_once()
+
+
+class TestLegacyOutputParity(BaseMockDir):
+    @classmethod
+    def setUpClass(cls):
+        fixture_path = os.path.join(
+            os.path.dirname(os.path.abspath(__file__)),
+            "fixtures",
+            "legacy_golden.json",
+        )
+        with open(fixture_path, "r", encoding="UTF-8") as f:
+            cls.golden = json.load(f)
+
+    def _write(self, root, relative_path, content):
+        path = os.path.join(root, relative_path)
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding="UTF-8", newline="\n") as f:
+            f.write(content)
+
+    def _write_tree(self, root):
+        os.makedirs(root, exist_ok=True)
+        self._write(root, "blackhole", "")
+        self._write(
+            root,
+            "data/one/update.json",
+            json.dumps(
+                {
+                    "name": "Source One",
+                    "description": "First test source",
+                    "homeurl": "https://one.example",
+                    "frequency": "frequently",
+                    "issues": "https://one.example/issues",
+                    "url": "https://one.example/hosts",
+                    "license": "MIT",
+                }
+            ),
+        )
+        self._write(
+            root,
+            "data/two/update.json",
+            json.dumps(
+                {
+                    "name": "Source Two",
+                    "description": "Second test source",
+                    "homeurl": "https://two.example",
+                    "frequency": "occasionally",
+                    "issues": "https://two.example/issues",
+                    "url": "https://two.example/hosts",
+                    "license": "MIT",
+                }
+            ),
+        )
+        self._write(
+            root,
+            "data/one/blackhole",
+            "\n".join(
+                [
+                    "# Header comment",
+                    "0.0.0.0 duplicate.example.com",
+                    "0.0.0.0 duplicate.example.com",
+                    "127.0.0.1 tracker.example.com # tracking comment",
+                    "0.0.0.0 whitelisted.example.com # excluded via whitelist",
+                    "0.0.0.0 alpha.example.com",
+                    "::1 ipv6.example.com",
+                    "user@email.example.com",
+                    "0.0.0.0 beta.example.com # beta comment",
+                    "",
+                ]
+            ),
+        )
+        self._write(
+            root,
+            "data/two/blackhole",
+            "\n".join(
+                [
+                    "# Source two",
+                    "0.0.0.0 alpha.example.com",
+                    "0.0.0.0 gamma.example.com",
+                    "0.0.0.0 blacklisted.example.com",
+                    "",
+                ]
+            ),
+        )
+        self._write(
+            root,
+            "extensions/social/update.json",
+            json.dumps(
+                {
+                    "name": "Social Extension",
+                    "description": "Social test source",
+                    "homeurl": "https://social.example",
+                    "frequency": "occasionally",
+                    "issues": "https://social.example/issues",
+                    "url": "https://social.example/hosts",
+                    "license": "MIT",
+                }
+            ),
+        )
+        self._write(
+            root,
+            "extensions/gambling/update.json",
+            json.dumps(
+                {
+                    "name": "Gambling Extension",
+                    "description": "Gambling test source",
+                    "homeurl": "https://gambling.example",
+                    "frequency": "occasionally",
+                    "issues": "https://gambling.example/issues",
+                    "url": "https://gambling.example/hosts",
+                    "license": "MIT",
+                }
+            ),
+        )
+        self._write(
+            root,
+            "extensions/social/blackhole",
+            "\n".join(
+                [
+                    "0.0.0.0 social.example.com",
+                    "0.0.0.0 social2.example.com # social comment",
+                    "127.0.0.1 socialtracker.example.com",
+                    "",
+                ]
+            ),
+        )
+        self._write(
+            root,
+            "extensions/gambling/blackhole",
+            "0.0.0.0 gambling.example.com\n",
+        )
+        self._write(
+            root,
+            "blacklist",
+            "# custom blacklist\n0.0.0.0 custom.example.com # from blacklist\n",
+        )
+        self._write(
+            root,
+            "whitelist",
+            "# exclude whitelisted\nwhitelisted.example.com\n",
+        )
+        self._write(
+            root,
+            "myblackhole",
+            "# custom preamble\n0.0.0.0 preamble.example.com\n",
+        )
+        self._write(
+            root,
+            "readmeData.json",
+            json.dumps(
+                {
+                    "base": {
+                        "location": "",
+                        "no_unified_blackhole": False,
+                        "entries": 0,
+                        "sourcesdata": [],
+                    },
+                    "windows": {
+                        "location": "windows\\path\\",
+                        "no_unified_blackhole": False,
+                        "entries": 1,
+                        "sourcesdata": [],
+                    },
+                }
+            ),
+        )
+
+    def _run(self, impl, root, extra_args):
+        argv = [
+            "updateBlackholeFile.py",
+            "--auto",
+            "--noupdate",
+            "--output",
+            "out",
+        ] + extra_args
+        with mock.patch.object(impl, "BASEDIR_PATH", root), \
+                mock.patch.object(sys, "argv", argv), \
+                mock.patch.object(impl, "print_success"):
+            impl.main()
+
+        final_path = os.path.join(root, "out", "blackhole")
+        with open(final_path, "rb") as f:
+            output_bytes = f.read()
+        output_bytes = re.sub(
+            rb"# Date: .*?\n", b"# Date: <normalized>\n", output_bytes
+        )
+
+        with open(os.path.join(root, "readmeData.json"), "r", encoding="UTF-8") as f:
+            readme_data = json.load(f)
+        return output_bytes, readme_data
+
+    def _assert_parity(self, case_name):
+        case = self.golden[case_name]
+        root = tempfile.mkdtemp(dir=self.test_dir)
+        self._write_tree(root)
+
+        with mock.patch("platform.system", return_value=case["platform"]):
+            if case["hostname"]:
+                with mock.patch(
+                    "socket.gethostname", return_value=case["hostname"]
+                ):
+                    new_output, new_readme = self._run(update, root, case["args"])
+            else:
+                new_output, new_readme = self._run(update, root, case["args"])
+
+        expected_output = case["output"].encode("UTF-8")
+        self.assertEqual(expected_output, new_output)
+        self.assertEqual(case["readme_data"], new_readme)
+        return new_output, new_readme
+
+    def test_parity_default_with_blacklist_whitelist_and_preamble(self):
+        output, _ = self._assert_parity("default")
+        text = output.decode("UTF-8")
+
+        self.assertEqual(text.count("0.0.0.0 duplicate.example.com"), 1)
+        self.assertNotIn("whitelisted.example.com", text)
+        self.assertIn("0.0.0.0 custom.example.com", text)
+        self.assertIn("0.0.0.0 preamble.example.com", text)
+        self.assertIn("0.0.0.0 beta.example.com  # beta comment", text)
+
+    def test_parity_static_linux_header(self):
+        output, _ = self._assert_parity("static_linux")
+
+        text = output.decode("UTF-8")
+        self.assertIn("127.0.1.1 test-hostname", text)
+        self.assertIn("127.0.0.53 test-hostname", text)
+
+    def test_parity_skip_static_blackhole(self):
+        output, _ = self._assert_parity("skip_static_blackhole")
+        self.assertNotIn(b"127.0.0.1 localhost", output)
+
+    def test_parity_extensions(self):
+        output, readme = self._assert_parity("extensions")
+        text = output.decode("UTF-8")
+        self.assertIn("0.0.0.0 social.example.com", text)
+        self.assertIn("0.0.0.0 gambling.example.com", text)
+        self.assertIn("gambling-social", readme)
+
+    def test_parity_extensions_nounified(self):
+        output, readme = self._assert_parity("extensions_nounified")
+        text = output.decode("UTF-8")
+        self.assertIn("0.0.0.0 social.example.com", text)
+        self.assertNotIn("0.0.0.0 alpha.example.com", text)
+        self.assertIn("gambling-social-only", readme)
+        self.assertTrue(readme["gambling-social-only"]["no_unified_blackhole"])
+
+    def test_parity_custom_ip(self):
+        output, _ = self._assert_parity("custom_ip")
+        text = output.decode("UTF-8")
+        self.assertIn("127.0.0.1 social.example.com", text)
+
+    def test_parity_compress(self):
+        output, _ = self._assert_parity("compress")
+        self.assertIn(b"social.example.com", output)
+
+    def test_parity_minimise(self):
+        output, _ = self._assert_parity("minimise")
+        self.assertIn(b"0.0.0.0 social.example.com\n", output)
+
+    def test_parity_keepdomaincomments_flag(self):
+        output, _ = self._assert_parity("keepdomaincomments")
+        text = output.decode("UTF-8")
+        self.assertNotIn("# tracking comment", text)
+        self.assertNotIn("# social comment", text)
 
 
 # File Logic
@@ -1192,8 +1648,8 @@ class TestWriteOpeningHeader(BaseMockDir):
             nounifiedblackhole=False,
         )
 
-        with self.mock_property("updateBlackholeFile.BASEDIR_PATH"):
-            updateBlackholeFile.BASEDIR_PATH = self.test_dir
+        with self.mock_property("update.BASEDIR_PATH"):
+            update.BASEDIR_PATH = self.test_dir
             write_opening_header(self.final_file, **kwargs)
 
         contents = self.final_file.getvalue()
@@ -1818,7 +2274,7 @@ class TestQueryYesOrNo(BaseStdout):
         for invalid_default in ["foo", "bar", "baz", 1, 2, 3]:
             self.assertRaises(ValueError, query_yes_no, "?", invalid_default)
 
-    @mock.patch("updateBlackholeFile.input", side_effect=["yes"] * 3)
+    @mock.patch("update.input", side_effect=["yes"] * 3)
     def test_valid_default(self, _):
         for valid_default, expected in [
             (None, "[y/n]"),
@@ -1832,7 +2288,7 @@ class TestQueryYesOrNo(BaseStdout):
 
             self.assertIn(expected, output)
 
-    @mock.patch("updateBlackholeFile.input", side_effect=([""] * 2))
+    @mock.patch("update.input", side_effect=([""] * 2))
     def test_use_valid_default(self, _):
         for valid_default in ["yes", "no"]:
             expected = valid_default == "yes"
@@ -1841,19 +2297,19 @@ class TestQueryYesOrNo(BaseStdout):
             self.assertEqual(actual, expected)
 
     @mock.patch(
-        "updateBlackholeFile.input", side_effect=["no", "NO", "N", "n", "No", "nO"]
+        "update.input", side_effect=["no", "NO", "N", "n", "No", "nO"]
     )
     def test_valid_no(self, _):
         self.assertFalse(query_yes_no("?", None))
 
     @mock.patch(
-        "updateBlackholeFile.input",
+        "update.input",
         side_effect=["yes", "YES", "Y", "yeS", "y", "YeS", "yES", "YEs"],
     )
     def test_valid_yes(self, _):
         self.assertTrue(query_yes_no("?", None))
 
-    @mock.patch("updateBlackholeFile.input", side_effect=["foo", "yes", "foo", "no"])
+    @mock.patch("update.input", side_effect=["foo", "yes", "foo", "no"])
     def test_invalid_then_valid(self, _):
         expected = "Please respond with 'yes' or 'no'"
 
@@ -2087,7 +2543,7 @@ class TestColorize(Base):
         self.text = "house"
         self.colors = ["red", "orange", "yellow", "green", "blue", "purple"]
 
-    @mock.patch("updateBlackholeFile.supports_color", return_value=False)
+    @mock.patch("update.supports_color", return_value=False)
     def test_colorize_no_support(self, _):
         for color in self.colors:
             expected = self.text
@@ -2095,7 +2551,7 @@ class TestColorize(Base):
 
             self.assertEqual(actual, expected)
 
-    @mock.patch("updateBlackholeFile.supports_color", return_value=True)
+    @mock.patch("update.supports_color", return_value=True)
     def test_colorize_support(self, _):
         for color in self.colors:
             expected = color + self.text + Colors.ENDC
@@ -2109,7 +2565,7 @@ class TestPrintSuccess(BaseStdout):
         super(TestPrintSuccess, self).setUp()
         self.text = "house"
 
-    @mock.patch("updateBlackholeFile.supports_color", return_value=False)
+    @mock.patch("update.supports_color", return_value=False)
     def test_print_success_no_support(self, _):
         print_success(self.text)
 
@@ -2118,7 +2574,7 @@ class TestPrintSuccess(BaseStdout):
 
         self.assertEqual(actual, expected)
 
-    @mock.patch("updateBlackholeFile.supports_color", return_value=True)
+    @mock.patch("update.supports_color", return_value=True)
     def test_print_success_support(self, _):
         print_success(self.text)
 
@@ -2133,7 +2589,7 @@ class TestPrintFailure(BaseStdout):
         super(TestPrintFailure, self).setUp()
         self.text = "house"
 
-    @mock.patch("updateBlackholeFile.supports_color", return_value=False)
+    @mock.patch("update.supports_color", return_value=False)
     def test_print_failure_no_support(self, _):
         print_failure(self.text)
 
@@ -2142,7 +2598,7 @@ class TestPrintFailure(BaseStdout):
 
         self.assertEqual(actual, expected)
 
-    @mock.patch("updateBlackholeFile.supports_color", return_value=True)
+    @mock.patch("update.supports_color", return_value=True)
     def test_print_failure_support(self, _):
         print_failure(self.text)
 
@@ -2153,6 +2609,158 @@ class TestPrintFailure(BaseStdout):
 
 
 # End Helper Functions
+
+
+class TestCli(BaseStdout):
+    def test_build_parser_accepts_full_generator_options(self):
+        parser = cli.build_parser()
+        args = parser.parse_args(
+            [
+                "generate",
+                "--auto",
+                "--backup",
+                "--extensions",
+                "social",
+                "porn",
+                "--nounifiedblackhole",
+                "--ip",
+                "127.0.0.1",
+                "--keepdomaincomments",
+                "--noupdate",
+                "--skipstaticblackhole",
+                "--nogendata",
+                "--output",
+                "out",
+                "--replace",
+                "--flush-dns-cache",
+                "--compress",
+                "--minimise",
+                "--whitelist",
+                "whitelist",
+                "--blacklist",
+                "blacklist",
+            ]
+        )
+        self.assertEqual(args.command, "generate")
+        self.assertTrue(args.auto)
+        self.assertTrue(args.backup)
+        self.assertEqual(args.extensions, ["social", "porn"])
+        self.assertTrue(args.nounifiedblackhole)
+        self.assertEqual(args.targetip, "127.0.0.1")
+        self.assertFalse(args.keepdomaincomments)
+        self.assertTrue(args.noupdate)
+        self.assertTrue(args.skipstaticblackhole)
+        self.assertTrue(args.nogendata)
+        self.assertEqual(args.outputsubfolder, "out")
+        self.assertTrue(args.replace)
+        self.assertTrue(args.flushdnscache)
+        self.assertTrue(args.compress)
+        self.assertTrue(args.minimise)
+        self.assertEqual(args.whitelistfile, "whitelist")
+        self.assertEqual(args.blacklistfile, "blacklist")
+
+    @mock.patch("src.cli.update.main")
+    def test_generate_dispatches_to_update_main(self, mock_main):
+        self.assertEqual(cli.main(["generate", "--auto"]), 0)
+        mock_main.assert_called_once_with(["--auto"])
+
+    @mock.patch("src.cli.readme.main")
+    def test_readme_dispatches_to_readme_main(self, mock_main):
+        self.assertEqual(cli.main(["readme"]), 0)
+        mock_main.assert_called_once_with()
+
+    def test_no_command_prints_help_and_returns_one(self):
+        self.assertEqual(cli.main([]), 1)
+        self.assertIn("usage:", sys.stdout.getvalue())
+
+
+class TestReadme(BaseMockDir):
+    def setUp(self):
+        super(TestReadme, self).setUp()
+        with open(
+            os.path.join(self.test_dir, "readme_template.md"),
+            "w",
+            encoding="UTF-8",
+            newline="\n",
+        ) as f:
+            f.write(
+                "# @GEN_DATE@\n"
+                "@EXTENSIONS@\n"
+                "@EXTENSIONS_HEADER@\n"
+                "@NUM_ENTRIES@\n"
+                "@SUBFOLDER@\n"
+                "@TOCROWS@\n"
+                "@SOURCEROWS@\n"
+                "@SIZEHISTORY@\n"
+            )
+        readme_data = {
+            "base": {
+                "location": "",
+                "no_unified_blackhole": False,
+                "entries": 1234,
+                "sourcesdata": [
+                    {
+                        "name": "Example Source",
+                        "homeurl": "https://example.com",
+                        "url": "https://example.com/hosts",
+                        "license": "MIT",
+                        "issues": "https://example.com/issues",
+                        "description": "Example description",
+                    }
+                ],
+            },
+            "social": {
+                "location": "social\\",
+                "no_unified_blackhole": False,
+                "entries": 5,
+                "sourcesdata": [],
+            },
+            "social-only": {
+                "location": "social-only\\",
+                "no_unified_blackhole": True,
+                "entries": 3,
+                "sourcesdata": [],
+            },
+        }
+        with open(
+            os.path.join(self.test_dir, "readmeData.json"),
+            "w",
+            encoding="UTF-8",
+            newline="\n",
+        ) as f:
+            json.dump(readme_data, f)
+
+    def test_main_writes_readmes_relative_to_basedir(self):
+        with mock.patch.object(readme, "BASEDIR_PATH", self.test_dir):
+            readme.main()
+
+        with open(
+            os.path.join(self.test_dir, "readme.md"), "r", encoding="UTF-8"
+        ) as f:
+            base_readme = f.read()
+        with open(
+            os.path.join(self.test_dir, "social", "readme.md"),
+            "r",
+            encoding="UTF-8",
+        ) as f:
+            social_readme = f.read()
+        with open(
+            os.path.join(self.test_dir, "social-only", "readme.md"),
+            "r",
+            encoding="UTF-8",
+        ) as f:
+            social_only_readme = f.read()
+
+        self.assertIn("1,234", base_readme)
+        self.assertIn("Example Source", base_readme)
+        self.assertIn("Example description", base_readme)
+        self.assertIn("blackhole_file_size_history.png", base_readme)
+        self.assertNotIn("@GEN_DATE@", base_readme)
+        self.assertIn("Unified blackhole file with social extensions", social_readme)
+        self.assertIn("![Size history](stats.png)", social_readme)
+        self.assertIn("Limited to the extensions: social", social_only_readme)
+        self.assertIn("social/", base_readme)
+        self.assertNotIn("social\\", base_readme)
 
 
 if __name__ == "__main__":

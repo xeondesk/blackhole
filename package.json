@@ -5,8 +5,9 @@
   "main": "",
   "private": true,
   "scripts": {
-    "test": "python3 testUpdateBlackholeFile.py",
-    "start": "python3 makeBlackhole.py",
+    "test": "python3 -m unittest discover -s tests",
+    "coverage": "python3 -m coverage run -m unittest discover -s tests && python3 -m coverage report",
+    "start": "python3 script/makeBlackhole.py",
     "release": "release-it"
   },
   "repository": {

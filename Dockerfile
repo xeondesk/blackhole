@@ -8,6 +8,6 @@ COPY . /blackhole
 
 RUN pip install --no-cache-dir --upgrade -r /blackhole/requirements.txt
 
-ENV PATH $PATH:/blackhole
+ENV PATH $PATH:/blackhole:/blackhole/script
 
 WORKDIR /blackhole

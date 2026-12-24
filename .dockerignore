@@ -1,5 +1,11 @@
 *
-!updateBlackholeFile.py
+!script/
+!script/makeBlackhole.py
+!script/updateBlackholeFile.py
+!script/updateReadme.py
+!script/updateBlackholeWindows.bat
+!src/
+!src/*.py
 !data
 !alternates
 !extensions

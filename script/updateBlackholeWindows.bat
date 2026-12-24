@@ -39,7 +39,7 @@ del "%TEMP%\getadmin.vbs"
 exit /b
 
 :gotAdmin
-cd /d "%~dp0"
+cd /d "%~dp0.."
 
 :Backupblackhole
 :: Backup the default blackhole file
@@ -49,7 +49,7 @@ if not exist "%WINDIR%\System32\drivers\etc\blackhole.skel" (
 
 :Updateblackhole
 :: Update blackhole file
-py updateblackholeFile.py --auto --minimise %*
+py script\updateblackholeFile.py --auto --minimise %*
 
 :: Copy over the new blackhole file in-place
 copy /y /v blackhole "%WINDIR%\System32\drivers\etc\"
