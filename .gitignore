@@ -5,7 +5,7 @@ blacklist
 whitelist
 blackhole-*
 /web.config
-/__pycache__
+__pycache__/
 /htmlcov/
 .pytest_cache/
 .coverage
