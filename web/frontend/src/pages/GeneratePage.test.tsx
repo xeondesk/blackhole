@@ -21,15 +21,22 @@ function renderGenerate() {
   );
 }
 
-function fetchFor(responses: Record<string, () => Promise<Response>>) {
-  return vi.fn((input: RequestInfo | URL) => {
-    const path = String(input);
-    const handler = responses[path];
-    if (!handler) {
-      return Promise.reject(new Error(`unexpected request: ${path}`));
-    }
-    return handler();
-  });
+function fetchFor(
+  responses: Record<
+    string,
+    (input: RequestInfo | URL, init?: RequestInit) => Promise<Response>
+  >,
+) {
+  return vi.fn(
+    (input: RequestInfo | URL, init?: RequestInit) => {
+      const path = String(input);
+      const handler = responses[path];
+      if (!handler) {
+        return Promise.reject(new Error(`unexpected request: ${path}`));
+      }
+      return handler(input, init);
+    },
+  );
 }
 
 describe("GeneratePage", () => {
@@ -89,7 +96,7 @@ describe("GeneratePage", () => {
 
     await waitFor(() => {
       expect(generateMock).toHaveBeenCalledTimes(1);
-      const [path, init] = generateMock.mock.calls[0] as [
+      const [path, init] = generateMock.mock.calls[0] as unknown as [
         string,
         RequestInit,
       ];
@@ -127,9 +134,11 @@ describe("GeneratePage", () => {
     expect(screen.getByText("Unknown extensions: nope")).toBeInTheDocument();
   });
 
-  it("rejects compress plus minimise before hitting the API", async () => {
+  it("unchecks compress when minimise is enabled, then submits minimise only", async () => {
     const user = userEvent.setup();
-    const generateMock = vi.fn();
+    const generateMock = vi.fn(() =>
+      Promise.resolve(jsonResponse(makeGenerateResponse())),
+    );
     vi.stubGlobal(
       "fetch",
       fetchFor({
@@ -147,9 +156,20 @@ describe("GeneratePage", () => {
     expect(screen.getByRole("checkbox", { name: /Minimise output/ })).toBeChecked();
     await user.click(screen.getByRole("button", { name: "Generate preview" }));
 
-    expect(
-      await screen.findByText("Compress and minimise cannot both be enabled."),
-    ).toBeInTheDocument();
-    expect(generateMock).not.toHaveBeenCalled();
+    expect(generateMock).toHaveBeenCalledTimes(1);
+    const [path, init] = generateMock.mock.calls[0] as unknown as [
+      string,
+      RequestInit,
+    ];
+    expect(path).toBe("/api/generate");
+    expect(JSON.parse(String(init.body))).toEqual({
+      target_ip: "0.0.0.0",
+      extensions: [],
+      skip_static_blackhole: false,
+      compress: false,
+      minimise: true,
+      nounifiedblackhole: false,
+      keepdomaincomments: true,
+    });
   });
 });

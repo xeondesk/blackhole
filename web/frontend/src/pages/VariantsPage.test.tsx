@@ -32,14 +32,16 @@ describe("VariantsPage", () => {
 
     render(<VariantsPage />);
 
-    expect(await screen.findByText("base")).toBeInTheDocument();
+    expect(await screen.findAllByText("base")).toHaveLength(2);
     expect(screen.getByText("123,456")).toBeInTheDocument();
     expect(screen.getByText("210,000")).toBeInTheDocument();
     expect(screen.getByText("4.36 MB")).toBeInTheDocument();
     expect(screen.getByText("alternates/social/")).toBeInTheDocument();
-    expect(
-      screen.getByRole("link", { name: "Blackhole" }).getAttribute("href"),
-    ).toBe("/api/variants/base/blackhole");
+    const downloadLinks = screen.getAllByRole("link", { name: "Blackhole" });
+    expect(downloadLinks).toHaveLength(2);
+    downloadLinks.forEach((link) => {
+      expect(link.getAttribute("href")).toBe("/api/variants/base/blackhole");
+    });
     expect(screen.getByText("Showing 2 of 2 variants")).toBeInTheDocument();
   });
 

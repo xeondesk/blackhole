@@ -13,7 +13,7 @@ describe("generate query state", () => {
   it("round-trips options through URL params", () => {
     const form = {
       targetIp: "127.0.0.1",
-      extensions: ["social", "gambling"],
+      extensions: ["gambling", "social"],
       skipStaticBlackhole: true,
       compress: false,
       minimise: true,

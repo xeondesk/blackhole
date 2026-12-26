@@ -18,16 +18,20 @@ describe("ExtensionCheckboxes", () => {
   it("toggles selection and keeps it sorted", async () => {
     const user = userEvent.setup();
     const onChange = vi.fn();
-    render(
-      <ExtensionCheckboxes
-        extensions={extensions}
-        selected={[]}
-        onChange={onChange}
-      />,
+    const { rerender } = render(
+      <ExtensionCheckboxes extensions={extensions} selected={[]} onChange={onChange} />,
     );
 
     await user.click(screen.getByRole("checkbox", { name: /Gambling/ }));
     expect(onChange).toHaveBeenLastCalledWith(["gambling"]);
+
+    rerender(
+      <ExtensionCheckboxes
+        extensions={extensions}
+        selected={["gambling"]}
+        onChange={onChange}
+      />,
+    );
 
     await user.click(
       screen.getByRole("checkbox", { name: /Social Extension/ }),

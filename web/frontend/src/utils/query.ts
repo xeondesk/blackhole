@@ -74,7 +74,7 @@ export function buildGenerateParams(form: GenerateFormState): URLSearchParams {
 export function toGenerateRequest(form: GenerateFormState): GenerateRequest {
   return {
     target_ip: form.targetIp.trim(),
-    extensions: [...form.extensions].sort(),
+    extensions: Array.from(new Set([...form.extensions].sort())),
     skip_static_blackhole: form.skipStaticBlackhole,
     compress: form.compress,
     minimise: form.minimise,

@@ -38,7 +38,7 @@ describe("api client", () => {
     vi.stubGlobal("fetch", fetchMock);
 
     await api.generate(validRequest);
-    const [path, init] = fetchMock.mock.calls[0] as [string, RequestInit];
+    const [path, init] = fetchMock.mock.calls[0] as unknown as [string, RequestInit];
     expect(path).toBe("/api/generate");
     expect(init.method).toBe("POST");
     expect(String(init.body)).toBe(JSON.stringify(validRequest));
