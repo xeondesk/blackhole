@@ -3,9 +3,9 @@
 # This blackhole file is a merged collection of blackhole from reputable sources,
 # with a dash of crowd sourcing via GitHub
 #
-# Date: 31 December 2026 08:43:23 (GMT)
+# Date: 01 January 2027 08:58:26 (GMT)
 # Extensions added to this file: gambling, porn
-# Number of unique domains: 199,506
+# Number of unique domains: 200,048
 #
 # Fetch the latest version of this file: https://raw.githubusercontent.com/khulnasoft/blackhole/master/blackhole
 # Project home page: https://github.com/khulnasoft/blackhole
@@ -27,8 +27,8 @@ ff02::1 ip6-allnodes
 ff02::2 ip6-allrouters
 ff02::3 ip6-allblackhole
 0.0.0.0 0.0.0.0
-127.0.1.1 ip-10-0-128-55
-127.0.0.53 ip-10-0-128-55
+127.0.1.1 runnervmtxfie
+127.0.0.53 runnervmtxfie
 
 # Start KhulnaSoft
 
@@ -62083,8 +62083,8 @@ ff02::3 ip6-allblackhole
 
 # Title: KADhosts
 # Description: Filtry chroniace przed roznego rodzaju przekretami i oszustwami, takimi jak np. subskrypcje SMS, wirusy i falszywe sklepy internetowe. Oprocz wlasnego zestawu, zawieraja one rowniez wpisy z list stworzonych przez takie zespoly jak np. CERT Polska, legalniewsieci.pl i KNF.
-# Last modified: Wed, 30 Dec 2026, 23:41 UTC+00:00
-# Version: 2026.12.30.1
+# Last modified: Thu, 31 Dec 2026, 23:41 UTC+00:00
+# Version: 2026.12.31.1
 # Expires: 2 days
 # Website: https://kadantiscam.netlify.app/
 # Based on: https://github.com/FiltersHeroes/KAD
@@ -65050,6 +65050,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 ad-nieuws24.pro
 0.0.0.0 adanc-schimbial.live
 0.0.0.0 adanione.pro
+0.0.0.0 adarissa.com
 0.0.0.0 adastra2019onlinezalukajfilm.wordpress.com
 0.0.0.0 adawd.top
 0.0.0.0 adawddd.sbs
@@ -65282,6 +65283,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 airlines-confirmationtype-26589811.com
 0.0.0.0 airlines-menziesaviation.venture-aviation.bags-groundservices.ubexs.cc
 0.0.0.0 airportte.top
+0.0.0.0 airuppolska-pl.com
 0.0.0.0 aisluzhiteli.digital
 0.0.0.0 aismarttrade.digital
 0.0.0.0 aistithmar.click
@@ -65306,6 +65308,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 aivestor.digital
 0.0.0.0 aivito-ai.net
 0.0.0.0 aizdiharai.sbs
+0.0.0.0 aizzadomes.casa
 0.0.0.0 ajxujqzc.shop
 0.0.0.0 ajzrbkck.shop
 0.0.0.0 akademiinvest.digital
@@ -65365,7 +65368,6 @@ ff02::3 ip6-allblackhole
 0.0.0.0 alborteniazgo-ai.com
 0.0.0.0 alborteniazgo-es.com
 0.0.0.0 alborteniazgo.sbs
-0.0.0.0 albuhairinternational.com
 0.0.0.0 alburnifanale.info
 0.0.0.0 alburnisignale.top
 0.0.0.0 alcanzura-private.com
@@ -65621,6 +65623,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 aldrevok.it
 0.0.0.0 alebilet.2db495wqirh2684gw64gw.cfd
 0.0.0.0 alebilet.3d.ostrowiec.pl
+0.0.0.0 alebilet.3db036duwt285eye2b7.cfd
 0.0.0.0 alebilet.3sbd497ebz37eb38.cfd
 0.0.0.0 alebilet.3zqi20ne164wv83keb635vw.cfd
 0.0.0.0 alebilet.4shv957whdvs267sv73vw.cfd
@@ -66005,6 +66008,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 allegro.0feta-8434.sbs
 0.0.0.0 allegro.0feta-843324.sbs
 0.0.0.0 allegro.4i2390230f239.help
+0.0.0.0 allegro.8i49032f023f-0d129.forum
 0.0.0.0 allegro.12k3o1209d.cfd
 0.0.0.0 allegro.24h0ferttaa-cc.top
 0.0.0.0 allegro.38sbj957wxb386ekb7.cfd
@@ -66321,6 +66325,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 allegro.olx-of3rta993652.sbs
 0.0.0.0 allegro.olx-of3rta5534253.sbs
 0.0.0.0 allegro.oofeta-584385.sbs
+0.0.0.0 allegro.order38131.shop
 0.0.0.0 allegro.order908912.shop
 0.0.0.0 allegro.order98123823.shop
 0.0.0.0 allegro.order8342784382.one
@@ -66458,6 +66463,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 allegro.pl-oferta-playstation-5-slim.cfd
 0.0.0.0 allegro.pl-oferta-zakupteraz56125.shop
 0.0.0.0 allegro.pl-offer5768.shop
+0.0.0.0 allegro.pl-offerta-59215-47011-23317-30858.sbs
 0.0.0.0 allegro.pl-offerta-72082-80280-80281-13312.sbs
 0.0.0.0 allegro.pl-offerta-82930-82783-98723.sbs
 0.0.0.0 allegro.pl-offerta-83083-80389-90223.sbs
@@ -66913,8 +66919,10 @@ ff02::3 ip6-allblackhole
 0.0.0.0 allegrolokalnie.ik-3231.lat
 0.0.0.0 allegrolokalnie.in73712337218.live
 0.0.0.0 allegrolokalnie.invida-1.sbs
+0.0.0.0 allegrolokalnie.ividiasec.top
 0.0.0.0 allegrolokalnie.jesienne-okazj385389.cfd
 0.0.0.0 allegrolokalnie.jsdfla.sbs
+0.0.0.0 allegrolokalnie.jsxak.sbs
 0.0.0.0 allegrolokalnie.kat-94813.lat
 0.0.0.0 allegrolokalnie.kategoria-43556.cfd
 0.0.0.0 allegrolokalnie.kategoria-95784.cfd
@@ -67061,6 +67069,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 allegrolokalnie.oferta-4372.sbs
 0.0.0.0 allegrolokalnie.oferta-4380.sbs
 0.0.0.0 allegrolokalnie.oferta-4829.sbs
+0.0.0.0 allegrolokalnie.oferta-4917.sbs
 0.0.0.0 allegrolokalnie.oferta-6472.sbs
 0.0.0.0 allegrolokalnie.oferta-7162.sbs
 0.0.0.0 allegrolokalnie.oferta-9026.sbs
@@ -67116,6 +67125,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 allegrolokalnie.p1.lat
 0.0.0.0 allegrolokalnie.p1bf5rezerwacjai89.shop
 0.0.0.0 allegrolokalnie.p1bf95rzerwacjai9.shop
+0.0.0.0 allegrolokalnie.p1bfn5rzerwacjai6.top
 0.0.0.0 allegrolokalnie.p13972.top
 0.0.0.0 allegrolokalnie.p-oferta921389418.sbs
 0.0.0.0 allegrolokalnie.p-oferta912831732172911.sbs
@@ -67126,6 +67136,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 allegrolokalnie.panel-oferta8231.lol
 0.0.0.0 allegrolokalnie.panel-oferta8431.lol
 0.0.0.0 allegrolokalnie.panel-ogloszenia0928.lol
+0.0.0.0 allegrolokalnie.patent-24.sbs
 0.0.0.0 allegrolokalnie.payu-zakupteraz.cfd
 0.0.0.0 allegrolokalnie.pi639263.cfd
 0.0.0.0 allegrolokalnie.pi838263.cfd
@@ -67330,6 +67341,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 allegrolokalnie.pl-oferta847583.sbs
 0.0.0.0 allegrolokalnie.pl-oferta872142.sbs
 0.0.0.0 allegrolokalnie.pl-oferta891505.cfd
+0.0.0.0 allegrolokalnie.pl-oferta914896.cfd
 0.0.0.0 allegrolokalnie.pl-oferta915510.sbs
 0.0.0.0 allegrolokalnie.pl-oferta918962.icu
 0.0.0.0 allegrolokalnie.pl-oferta919623.cfd
@@ -67360,8 +67372,10 @@ ff02::3 ip6-allblackhole
 0.0.0.0 allegrolokalnie.pl-oferta90195607.icu
 0.0.0.0 allegrolokalnie.pl-oferta91063360.icu
 0.0.0.0 allegrolokalnie.pl-oferta91301676.icu
+0.0.0.0 allegrolokalnie.pl-oferta91330672.icu
 0.0.0.0 allegrolokalnie.pl-oferta091962230.icu
 0.0.0.0 allegrolokalnie.pl-oferta98186035.icu
+0.0.0.0 allegrolokalnie.pl-oferta98196632.icu
 0.0.0.0 allegrolokalnie.pl-oferta123068202.icu
 0.0.0.0 allegrolokalnie.pl-oferta748294820.shop
 0.0.0.0 allegrolokalnie.pl-oferta748349020.shop
@@ -67389,6 +67403,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 allegrolokalnie.pl-ofertah8715kg32.cfd
 0.0.0.0 allegrolokalnie.pl-ofertah8715kgd332.cfd
 0.0.0.0 allegrolokalnie.pl-offer5768.shop
+0.0.0.0 allegrolokalnie.pl-offerta-59215-47011-23317-30858.sbs
 0.0.0.0 allegrolokalnie.pl-offerta-72082-80280-80281-13312.sbs
 0.0.0.0 allegrolokalnie.pl-offerta-82930-82783-98723.sbs
 0.0.0.0 allegrolokalnie.pl-offerta-83083-80389-90223.sbs
@@ -67695,6 +67710,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 alzario-fintrixia.shop
 0.0.0.0 alzariofintrixia.shop
 0.0.0.0 alzavalia.net
+0.0.0.0 alzora-invyra-digital.pages.dev
 0.0.0.0 amanahcapitalai.digital
 0.0.0.0 amanoustduadic.space
 0.0.0.0 amaririnto.casa
@@ -67776,6 +67792,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 amzn-s-imervfjbs.s3.eu-north-1.amazonaws.com
 0.0.0.0 amzn-s-jlrgudvijf.s3.eu-north-1.amazonaws.com
 0.0.0.0 amzn-s-krfmkbvdsf.s3.eu-north-1.amazonaws.com
+0.0.0.0 amzn-s-lrmuvrbdf.s3.eu-north-1.amazonaws.com
 0.0.0.0 amzn-s-mrhvdusdfe.s3.eu-north-1.amazonaws.com
 0.0.0.0 amzview.13-68-191-14.cpanel.site
 0.0.0.0 anadolu-ai.org
@@ -67931,6 +67948,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 aqvebrut.site
 0.0.0.0 aqyron.shop
 0.0.0.0 ar-slidealoxiark.com
+0.0.0.0 arabepolyr.casa
 0.0.0.0 arakpaalalere.forum
 0.0.0.0 arakpaoalaikerol.forum
 0.0.0.0 aramcoamericainvest.digital
@@ -68091,6 +68109,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 astercapitex.org
 0.0.0.0 asterophic.casa
 0.0.0.0 asterplaud.casa
+0.0.0.0 astigammir.casa
 0.0.0.0 astorcapitalwick.digital
 0.0.0.0 astraaicapital-pro.pages.dev
 0.0.0.0 astragainlux.digital
@@ -68496,6 +68515,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 azovona.com
 0.0.0.0 azsxcty.bond
 0.0.0.0 aztecacapitaltech-com.pages.dev
+0.0.0.0 azureinvestmarksoftware-digital.pages.dev
 0.0.0.0 azurephinrezza.digital
 0.0.0.0 azurfinrezza.digital
 0.0.0.0 azwruz.skillviv.com
@@ -68709,6 +68729,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 benaughty.com
 0.0.0.0 beneaaggro.casa
 0.0.0.0 benefalder.casa
+0.0.0.0 benefamlir.casa
 0.0.0.0 beneficmapance.click
 0.0.0.0 beneforine.org
 0.0.0.0 beneko.com
@@ -68742,6 +68763,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 berriesandcoshop.shop
 0.0.0.0 berumi.shop
 0.0.0.0 beruttpyrt.weebly.com
+0.0.0.0 besalouleve.autos
 0.0.0.0 beserka.bond
 0.0.0.0 beshadisau.casa
 0.0.0.0 bessoninvestir.shop
@@ -68833,6 +68855,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 biomabaseb.casa
 0.0.0.0 bioslimin.pl
 0.0.0.0 biosynastr.casa
+0.0.0.0 bipenschoo.casa
 0.0.0.0 birchaccengtcart.shop
 0.0.0.0 birchcojrner.shop
 0.0.0.0 birchconsolejunit.shop
@@ -69223,6 +69246,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 borusan.pro
 0.0.0.0 borziron-ai.com
 0.0.0.0 boscoinvestenza.shop
+0.0.0.0 bosoniyjego.autos
 0.0.0.0 bosquerendorio.shop
 0.0.0.0 bosquerendoriosoft.click
 0.0.0.0 bosquevalorio.shop
@@ -69418,6 +69442,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 bruyerwealthaise-ia.com
 0.0.0.0 bruyerwealthaise.cfd
 0.0.0.0 bruyerwealthaise.click
+0.0.0.0 bruynejeffer91.wixsite.com
 0.0.0.0 brvntzk.bond
 0.0.0.0 brvstdz.bond
 0.0.0.0 brw-official.com
@@ -69484,6 +69509,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 btc-vexilly.digital
 0.0.0.0 btcadverant.click
 0.0.0.0 btcaldoricv394.net
+0.0.0.0 btcalturan.net
 0.0.0.0 btcambelis365-ai.com
 0.0.0.0 btcauno92-ai.net
 0.0.0.0 btcaurelly.com
@@ -69687,6 +69713,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 calderavision-ai.org
 0.0.0.0 calderavisionai.com
 0.0.0.0 calderavisionai.org
+0.0.0.0 caldoraedgeai.org
 0.0.0.0 caldoravirexon-click.pages.dev
 0.0.0.0 caldoravirexon.click
 0.0.0.0 caldoravirexon.digital
@@ -69802,6 +69829,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 captorveno.digital
 0.0.0.0 captorveno.it
 0.0.0.0 captraderki.net
+0.0.0.0 capyluitysa.autos
 0.0.0.0 carambaba.com
 0.0.0.0 caraminorg.casa
 0.0.0.0 cardine-crescivanta.net
@@ -69809,6 +69837,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 cardinemodevo-soft.digital
 0.0.0.0 cardinquota.digital
 0.0.0.0 carechiro.top
+0.0.0.0 caresoftware-digital.pages.dev
 0.0.0.0 caribpsych.casa
 0.0.0.0 carmine-brogue.shop
 0.0.0.0 carmine-caftan.shop
@@ -69880,6 +69909,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 ccc-discount.shop
 0.0.0.0 ccc-new-pl.shop
 0.0.0.0 ccc-shoe.shop
+0.0.0.0 ccc-sneakers.sale
 0.0.0.0 ccceuofficial.com
 0.0.0.0 ccjysxkecc.shop
 0.0.0.0 cconlineshop-bd.com
@@ -69897,6 +69927,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 cdaflix.pl
 0.0.0.0 cdfsrytgwk.digital
 0.0.0.0 cdpa.pl
+0.0.0.0 cdtgr.shop
 0.0.0.0 cechovordtechai-cz.com
 0.0.0.0 cedaraccefntstand.shop
 0.0.0.0 cedaraccegnttable.shop
@@ -69916,6 +69947,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 cefcu-web.com
 0.0.0.0 cefktl29.cfd
 0.0.0.0 cejupame.top
+0.0.0.0 cekityysedu.autos
 0.0.0.0 celadon-chopine.shop
 0.0.0.0 celadon-duffel.shop
 0.0.0.0 celadon-fustian.shop
@@ -69936,6 +69968,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 celovaire-arquenoux.com
 0.0.0.0 celovairearquenoux-fr.com
 0.0.0.0 celureane.pro
+0.0.0.0 cemawuugyji.autos
 0.0.0.0 cembrspett.casa
 0.0.0.0 cemenincar.casa
 0.0.0.0 ceneno.info
@@ -69947,12 +69980,16 @@ ff02::3 ip6-allblackhole
 0.0.0.0 centrbers.casa
 0.0.0.0 centrolinguisticorobert.com
 0.0.0.0 centroluksorion.com
+0.0.0.0 centrum24-pl.cc
+0.0.0.0 centrum24.cc
 0.0.0.0 centrum24.erstee.click
 0.0.0.0 centrum24.erstee.my
 0.0.0.0 centrum24.erstee.site
 0.0.0.0 centrum24.erstee.work
+0.0.0.0 centrum24.logowanie.website
 0.0.0.0 centrum24.logowanie.work
 0.0.0.0 centrum24.on-account.online
+0.0.0.0 centrum24.on-account.solutions
 0.0.0.0 centrum24.on-login.click
 0.0.0.0 centrum-aparatow-sluchowych.pl
 0.0.0.0 centrum-badan.pl
@@ -70034,6 +70071,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 chatgptsmart-skillgpt.digital
 0.0.0.0 chatprofitsystems.com
 0.0.0.0 chattelance-uk.net
+0.0.0.0 chbokow.dilkop.cc.cd
 0.0.0.0 chcksts.lat
 0.0.0.0 checking-status.online
 0.0.0.0 checkuple.top
@@ -70087,6 +70125,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 chvelcrypt0.it
 0.0.0.0 ciankunpordeliks.shop
 0.0.0.0 ciankunpordelikstech.pro
+0.0.0.0 ciankuntech-shop.pages.dev
 0.0.0.0 ciappsoupi.casa
 0.0.0.0 cicepyusuhy.autos
 0.0.0.0 cichyromans.pl
@@ -70116,6 +70155,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 cimovex.live
 0.0.0.0 cinderbrookaisle.shop
 0.0.0.0 cinderbrookcorner.shop
+0.0.0.0 cinderkestre.top
 0.0.0.0 cindermarble.top
 0.0.0.0 cineflix.pl
 0.0.0.0 cinemak.pl
@@ -70265,6 +70305,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 cloudberryon.com
 0.0.0.0 cloudcap.ink
 0.0.0.0 cloudfpixel.top
+0.0.0.0 cloudmail.sviluppo.host
 0.0.0.0 cloudnuroai.digital
 0.0.0.0 clounchomji.xyz
 0.0.0.0 cloverbmnench.shop
@@ -70436,6 +70477,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 console24pl.com
 0.0.0.0 consolepl.com
 0.0.0.0 consoleworld24.pl
+0.0.0.0 constnonre.casa
 0.0.0.0 consulting-services.digital
 0.0.0.0 conta-suspensa.vercel.app
 0.0.0.0 contact.e-mail-server.surf
@@ -70723,6 +70765,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 crypto-engine.pl
 0.0.0.0 crypto-invest-tech.shop
 0.0.0.0 crypto-nationapp.com
+0.0.0.0 crypto-robot.net
 0.0.0.0 cryptobankcapex2.pro
 0.0.0.0 cryptobankplatform.shop
 0.0.0.0 cryptobrokerscapitalinc.click
@@ -70830,6 +70873,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 cuveazr.cfd
 0.0.0.0 cuveazs.cfd
 0.0.0.0 cuwiud.shop
+0.0.0.0 cuxabyuwify.autos
 0.0.0.0 cvaseq.com
 0.0.0.0 cvcandy.serv00.net
 0.0.0.0 cvky20vcww.cfd
@@ -70847,6 +70891,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 cyanaastin.casa
 0.0.0.0 cyber-fuck.com
 0.0.0.0 cybersplay.com
+0.0.0.0 cydohoixuka.autos
 0.0.0.0 cydyt.shop
 0.0.0.0 cyfrovaturc.blog
 0.0.0.0 cyfrovaturc.cloud
@@ -71119,6 +71164,8 @@ ff02::3 ip6-allblackhole
 0.0.0.0 desidprost.casa
 0.0.0.0 designmeubless.com
 0.0.0.0 designsupplyfit.com
+0.0.0.0 desklcmp.shop
+0.0.0.0 deskunit.shop
 0.0.0.0 dessedigre.casa
 0.0.0.0 destinyabowser.shop
 0.0.0.0 destrade-ai.online
@@ -71362,6 +71409,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 diephandwoud.digital
 0.0.0.0 dietasekret.pl
 0.0.0.0 diffoaggom.casa
+0.0.0.0 difydaexypu.autos
 0.0.0.0 digimarkt.shop
 0.0.0.0 digital-provident.co
 0.0.0.0 digitalassets-app.digital
@@ -71385,6 +71433,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 diligtail.casa
 0.0.0.0 dilucautos.casa
 0.0.0.0 dimisincle.casa
+0.0.0.0 dimmerlamp.shop
 0.0.0.0 dinafalda.casa
 0.0.0.0 dinamanest.casa
 0.0.0.0 dinamica-montax.click
@@ -71415,7 +71464,9 @@ ff02::3 ip6-allblackhole
 0.0.0.0 dinunbranc.casa
 0.0.0.0 dinverimdenim.net
 0.0.0.0 diotrex.shop
+0.0.0.0 dipuwiutepa.autos
 0.0.0.0 directatrading.net
+0.0.0.0 directpatrimonor-digital.pages.dev
 0.0.0.0 directpatrimonor-engine-digital.pages.dev
 0.0.0.0 directpatrimonor-engine.digital
 0.0.0.0 directtopoferta.sbs
@@ -71456,13 +71507,16 @@ ff02::3 ip6-allblackhole
 0.0.0.0 disney-pluspoland.com
 0.0.0.0 disney-problemzabonamentem.com
 0.0.0.0 disney.polskapremium.com
+0.0.0.0 disney.przedluzeniesubskrypcji.com
 0.0.0.0 disney.tarjetasanitariaindividual.com
 0.0.0.0 disneyand.com
 0.0.0.0 disneyplus.skpravoved.ru
 0.0.0.0 disneypremiumpolska.com
+0.0.0.0 disobretro.casa
 0.0.0.0 disocunfad.casa
 0.0.0.0 disonideol.casa
 0.0.0.0 disonmoder.casa
+0.0.0.0 disorcentr.casa
 0.0.0.0 disosacier.casa
 0.0.0.0 dispeblend.casa
 0.0.0.0 disperiavv.casa
@@ -71930,6 +71984,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 dowalueso.com
 0.0.0.0 dowelfringe.shop
 0.0.0.0 dowgo4.lat
+0.0.0.0 downlcight.shop
 0.0.0.0 download6thnlpla16o3ie3wr1xusie88u8wmswjn.8ilsbvcr116p.workers.dev
 0.0.0.0 download.inboxace.com
 0.0.0.0 download.televisionfanatic.com
@@ -72092,6 +72147,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 dxvntzo.eu.cc
 0.0.0.0 dybrentetria.shop
 0.0.0.0 dybvekselheim.net
+0.0.0.0 dyjedyifuwu.autos
 0.0.0.0 dymarionkeldovax.pro
 0.0.0.0 dynami-korexis.cfd
 0.0.0.0 dynamic-trevionplatform.com
@@ -72108,6 +72164,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 dynathexis.shop
 0.0.0.0 dyskretna-randka.pl
 0.0.0.0 dyskretnemezatki.pl
+0.0.0.0 dywukeonehe.autos
 0.0.0.0 dz9913.live
 0.0.0.0 dzien-dobry24h.eu
 0.0.0.0 dziennik.warszawa.pl
@@ -72227,6 +72284,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 efthnxy.bond
 0.0.0.0 efthnzy.bond
 0.0.0.0 efygnvoglee.shop
+0.0.0.0 egghedenom.casa
 0.0.0.0 egocescara.casa
 0.0.0.0 eiche-kapivolt.click
 0.0.0.0 eikkapitveste-ai.net
@@ -72413,6 +72471,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 epargiance.digital
 0.0.0.0 epargiance.online
 0.0.0.0 epargiance.site
+0.0.0.0 epargne.click
 0.0.0.0 epargniture-ai.net
 0.0.0.0 epargniture-be.me
 0.0.0.0 epargniture.app
@@ -72459,6 +72518,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 equlumappai-br.online
 0.0.0.0 equlumappai.it
 0.0.0.0 equlumappai.sbs
+0.0.0.0 equlumplatform-digital.pages.dev
 0.0.0.0 ercovnt.bond
 0.0.0.0 erdeimarvova.pro
 0.0.0.0 erfonapex.pro
@@ -72486,6 +72546,8 @@ ff02::3 ip6-allblackhole
 0.0.0.0 erp.kapafoodsindia.com
 0.0.0.0 erst-group.com
 0.0.0.0 erste-compensation.info
+0.0.0.0 erste.centrum24-pl.cc
+0.0.0.0 erste.centrum24.cc
 0.0.0.0 erste.entregas.forum
 0.0.0.0 erstecompensation.info
 0.0.0.0 erstzgv.bond
@@ -72528,6 +72590,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 esonemanci.casa
 0.0.0.0 espoiromanytech.pro
 0.0.0.0 essencia-app.click
+0.0.0.0 essentials-polska.pl
 0.0.0.0 essor-compte-lis.blog
 0.0.0.0 essor-comptelis.net
 0.0.0.0 essor-rendalisance.net
@@ -72582,8 +72645,11 @@ ff02::3 ip6-allblackhole
 0.0.0.0 eu.zooplusclub.com
 0.0.0.0 eu.zoopluspet.com
 0.0.0.0 eublackdeals.org
+0.0.0.0 eucartly.shop
 0.0.0.0 eudobro.cc
+0.0.0.0 eulmire.com
 0.0.0.0 eunucniche.casa
+0.0.0.0 euolasad.shop
 0.0.0.0 euolliido.shop
 0.0.0.0 euolzsado.shop
 0.0.0.0 euosaldl.shop
@@ -72663,6 +72729,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 exactdegr.digital
 0.0.0.0 exactocreditant.pro
 0.0.0.0 exactocreditantplatform-com.pages.dev
+0.0.0.0 exaltpenta.casa
 0.0.0.0 examiuzzol.casa
 0.0.0.0 exaspsolle.casa
 0.0.0.0 excentral-int.com
@@ -72752,6 +72819,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 fancy-bonus-70ae.melessacarl763179gwwo16aa.workers.dev
 0.0.0.0 fancy-disk-ddda.joannesblankenshipvy6en-142.workers.dev
 0.0.0.0 fanoren-ki.com.de
+0.0.0.0 fardio.shop
 0.0.0.0 faredione.digital
 0.0.0.0 fargonixaipro.com
 0.0.0.0 farmcoveika.pro
@@ -72775,8 +72843,10 @@ ff02::3 ip6-allblackhole
 0.0.0.0 fastrenteskapet.digital
 0.0.0.0 fatdranmo.digital
 0.0.0.0 fathomtally.digital
+0.0.0.0 fatisfeder.casa
 0.0.0.0 fatsd0mian.cyou
 0.0.0.0 faturiq.com
+0.0.0.0 faucatpay.io.in
 0.0.0.0 fauvelisse.net
 0.0.0.0 fay5lk.animetrafficnet.pics
 0.0.0.0 fbautotrading.digital
@@ -72836,6 +72906,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 fermeinvestvale.shop
 0.0.0.0 fermevaleurect.shop
 0.0.0.0 fermpandrecht-tech.shop
+0.0.0.0 fernharven.shop
 0.0.0.0 fernhollowaisle.shop
 0.0.0.0 fernhollowcorner.shop
 0.0.0.0 fernhollowdepot.shop
@@ -73077,6 +73148,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 firecash.org
 0.0.0.0 firenulilikekaxevo.info
 0.0.0.0 firesidebox.shop
+0.0.0.0 firi-ai.com
 0.0.0.0 firme-mercaenzo.org
 0.0.0.0 firme-possanca.cfd
 0.0.0.0 firme-provecharia.online
@@ -73090,6 +73162,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 firmeza-contavega.com
 0.0.0.0 firmwealthgrove.shop
 0.0.0.0 firstabudhabibank.shop
+0.0.0.0 firulyumeti.autos
 0.0.0.0 firxzsn.eu.cc
 0.0.0.0 fis2.live
 0.0.0.0 fiscascene.casa
@@ -73149,6 +73222,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 flomzyra.shop
 0.0.0.0 flonskuklus.digital
 0.0.0.0 floordirekthome.shop
+0.0.0.0 floorplamp.shop
 0.0.0.0 florence.lat
 0.0.0.0 florezique.click
 0.0.0.0 florijnai.net
@@ -73200,6 +73274,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 fogalix.click
 0.0.0.0 fogalix.live
 0.0.0.0 fogsluiceway.com
+0.0.0.0 foldingrack.shop
 0.0.0.0 fomema.org
 0.0.0.0 fomenfari.casa
 0.0.0.0 fondalrenten.pro
@@ -73346,6 +73421,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 frank-tillanceor.net
 0.0.0.0 frank-tillanceor.online
 0.0.0.0 frankcasino-ai.com
+0.0.0.0 frankdepositvaleapp-digital.pages.dev
 0.0.0.0 frankdepositvaleapp-system.com
 0.0.0.0 frankmaturevance.net
 0.0.0.0 franktillanceor-au.com
@@ -73540,11 +73616,13 @@ ff02::3 ip6-allblackhole
 0.0.0.0 g2-ike2.netlify.app
 0.0.0.0 g2k8m4x.pics
 0.0.0.0 g4fjsn.top
+0.0.0.0 g4kins.com
 0.0.0.0 g8r2x5b.pics
 0.0.0.0 g8sj7a.lat
 0.0.0.0 g086w2.fovupurilife.info
 0.0.0.0 g-globalpraksen.org
 0.0.0.0 g-globalpraksensystem.com
+0.0.0.0 g-labstore.shop
 0.0.0.0 gabrelly-dinavery.net
 0.0.0.0 gabrelly-dinavery.site
 0.0.0.0 gabrielkruiz.shop
@@ -73644,8 +73722,10 @@ ff02::3 ip6-allblackhole
 0.0.0.0 gdfshgdshds.shop
 0.0.0.0 gdzieonline.pl
 0.0.0.0 gederalgovernment-ng.net
+0.0.0.0 gelaleexuvi.autos
 0.0.0.0 geld-ryvox-tech.digital
 0.0.0.0 geldbotai-tech.pro
+0.0.0.0 geldix-ai-digital.pages.dev
 0.0.0.0 geldoriofin.digital
 0.0.0.0 geldrixsurge.click
 0.0.0.0 geldronai.net
@@ -73670,6 +73750,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 gentlecurl.shop
 0.0.0.0 genvixtradev96.click
 0.0.0.0 geognsilur.casa
+0.0.0.0 geografiaconlospies.com
 0.0.0.0 georgexio-pro.pages.dev
 0.0.0.0 georgexio.pro
 0.0.0.0 geranexnode.net
@@ -73682,6 +73763,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 gestion-colocanza.shop
 0.0.0.0 gestionale.musikfactory.it
 0.0.0.0 gestioncolocanza.click
+0.0.0.0 gestioutfi.casa
 0.0.0.0 get-derila.com
 0.0.0.0 get.deliveryroad.sa
 0.0.0.0 get.successpath.ai
@@ -73785,6 +73867,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 giyuwizatike.shop
 0.0.0.0 gladiator-2.company.site
 0.0.0.0 glandhyper.casa
+0.0.0.0 glennasorrells.shop
 0.0.0.0 glimpt-trade.pro
 0.0.0.0 glimpttrade.pro
 0.0.0.0 global-investi.com
@@ -73796,6 +73879,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 globaltransactfx.digital
 0.0.0.0 globaltransactfx.net
 0.0.0.0 gloraxaurven.shop
+0.0.0.0 gloriasser.casa
 0.0.0.0 glosstandard.rest
 0.0.0.0 glossy-tide-k358tjj.shipstatic.com
 0.0.0.0 glow-fleet.com
@@ -73885,6 +73969,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 goudloai-signalen.pro
 0.0.0.0 goudloai-signalen.xyz
 0.0.0.0 gov-pl.cc
+0.0.0.0 gov.mobywatel.net
 0.0.0.0 govasd.top
 0.0.0.0 govasf.top
 0.0.0.0 govast.top
@@ -73992,6 +74077,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 grovehnook.shop
 0.0.0.0 grovehperch.shop
 0.0.0.0 grovenojok.shop
+0.0.0.0 grovestagnd.shop
 0.0.0.0 grovestion.company
 0.0.0.0 grovethable.shop
 0.0.0.0 growthproreach.click
@@ -74087,6 +74173,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 halkfinance.shop
 0.0.0.0 hallaran-ai.com
 0.0.0.0 hallwaytray.shop
+0.0.0.0 haltrovex-app-xyz.pages.dev
 0.0.0.0 halvorgewinnki.net
 0.0.0.0 halyrixai-digital.pages.dev
 0.0.0.0 halyrixai-system.com
@@ -74117,6 +74204,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 harborcairn.com
 0.0.0.0 harbordtable.shop
 0.0.0.0 harborsdtand.shop
+0.0.0.0 harborvale.net
 0.0.0.0 harlvexonqystralixsolution.pro
 0.0.0.0 harmexfondene.shop
 0.0.0.0 hartydesign.com
@@ -74131,6 +74219,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 hasphem.shop
 0.0.0.0 haspmetope.shop
 0.0.0.0 hathercirnyqo.pro
+0.0.0.0 hatment.shop
 0.0.0.0 haulvec.shop
 0.0.0.0 haustsopra.casa
 0.0.0.0 haut-prosperon.digital
@@ -74266,6 +74355,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 hilltopcurl.shop
 0.0.0.0 hillyard.shop
 0.0.0.0 hilygyuhewi.autos
+0.0.0.0 himelsolution-shop.pages.dev
 0.0.0.0 himiropekiri.click
 0.0.0.0 hincore.info
 0.0.0.0 hindumpd.top
@@ -74314,6 +74404,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 holmerveldai.click
 0.0.0.0 holmerveldai.net
 0.0.0.0 holsmal-konta.com
+0.0.0.0 home-logowanie-pl.mjstravelconnection.com
 0.0.0.0 home-poczta.seriessigns.com
 0.0.0.0 home-webmail-pl.seriessigns.com
 0.0.0.0 home.verclimendo.com
@@ -74338,6 +74429,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 honeybrookdepot.shop
 0.0.0.0 honeyhstand.shop
 0.0.0.0 honeypgerch.shop
+0.0.0.0 honeytfable.shop
 0.0.0.0 honorstore-tech.shop
 0.0.0.0 hookupers.com
 0.0.0.0 hope-drawing.3comma.top
@@ -74380,6 +74472,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 house-brand.shop
 0.0.0.0 houseofcb.pl
 0.0.0.0 howe-icker.shop
+0.0.0.0 hoydedexnex-xyz.pages.dev
 0.0.0.0 hoyinvexa-software.pro
 0.0.0.0 hq4aus.casa
 0.0.0.0 hreazxn.bond
@@ -74522,6 +74615,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 id-rbjh6ghf3j.rest
 0.0.0.0 id-tbdh4kf9.rest
 0.0.0.0 id-vjfh8fh2f.rest
+0.0.0.0 id.mobywatel.net
 0.0.0.0 idahleforgucc.pro
 0.0.0.0 idcjwdhh.shop
 0.0.0.0 ideisfini.casa
@@ -74535,6 +74629,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 ifexcapital.digital
 0.0.0.0 ifilmyonline.com.pl
 0.0.0.0 ifoduraleny.pro
+0.0.0.0 igielka-atelier.pl
 0.0.0.0 igienpatho.casa
 0.0.0.0 iglero.com
 0.0.0.0 iglicahossaris.net
@@ -74638,6 +74733,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 impagorbit.casa
 0.0.0.0 impalchink.casa
 0.0.0.0 imparcleat.casa
+0.0.0.0 impazlalle.casa
 0.0.0.0 impecbondm.casa
 0.0.0.0 imperial-capital.org
 0.0.0.0 imperio-vectorgpt.com
@@ -74658,6 +74754,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 inattafter.casa
 0.0.0.0 inbodswor.casa
 0.0.0.0 incacprofo.casa
+0.0.0.0 incaptrita.casa
 0.0.0.0 incardevol.casa
 0.0.0.0 incarnadine-purlin.shop
 0.0.0.0 incarnadine-soffit.shop
@@ -74672,11 +74769,14 @@ ff02::3 ip6-allblackhole
 0.0.0.0 inceptial.com
 0.0.0.0 inceyder.weebly.com
 0.0.0.0 incheck7492.com
+0.0.0.0 incigrimpe.casa
+0.0.0.0 incipscara.casa
 0.0.0.0 inciuinfer.casa
 0.0.0.0 incliincin.casa
 0.0.0.0 incomdelto.casa
 0.0.0.0 incompreva.casa
 0.0.0.0 incomvaleai.org
+0.0.0.0 incrudiple.casa
 0.0.0.0 incrusopra.casa
 0.0.0.0 incruunput.casa
 0.0.0.0 inculrinco.casa
@@ -74749,6 +74849,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 ingabunfro.casa
 0.0.0.0 inghianglo.casa
 0.0.0.0 ingobintoz.casa
+0.0.0.0 ingoldisaf.casa
 0.0.0.0 ingoztisso.casa
 0.0.0.0 ingrastire.casa
 0.0.0.0 ingratorme.casa
@@ -74766,6 +74867,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 innovaprogress.pro
 0.0.0.0 innovatefuture.surf
 0.0.0.0 innovateway.digital
+0.0.0.0 innoverus.net
 0.0.0.0 innovestx.digital
 0.0.0.0 inoccunapp.casa
 0.0.0.0 inocuintri.casa
@@ -74899,6 +75001,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 invalcrona.casa
 0.0.0.0 invanricad.casa
 0.0.0.0 invegtartu.net
+0.0.0.0 inventum-nl.shop
 0.0.0.0 inveralianza-ai.com
 0.0.0.0 inveralianza-digital.pages.dev
 0.0.0.0 invernova-es.net
@@ -74932,6 +75035,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 investment-plattform.click
 0.0.0.0 investment-program.com
 0.0.0.0 investmentfondstech.click
+0.0.0.0 investorscentre.net
 0.0.0.0 investovanie.club
 0.0.0.0 investrent.click
 0.0.0.0 investridge-ai-au.net
@@ -75048,6 +75152,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 ivlapo-xr-platform.com
 0.0.0.0 ivlapo-xrplatform.com
 0.0.0.0 ivlapoxrplatformia.com
+0.0.0.0 ivlask.shop
 0.0.0.0 ivory-kapitmoor.org
 0.0.0.0 ivoryandjade.vip
 0.0.0.0 ivorycourtyard.vip
@@ -75090,6 +75195,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 jaenamaz.contrivermate.com
 0.0.0.0 jaiuymeschri.shop
 0.0.0.0 jaiwoaprai.space
+0.0.0.0 jajejuuzova.autos
 0.0.0.0 jajeweve.top
 0.0.0.0 jak-oceniasz.pl
 0.0.0.0 jakotako.is-best.net
@@ -75132,6 +75238,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 jdsfa.shop
 0.0.0.0 je881.lat
 0.0.0.0 jedwabnyzapach.store
+0.0.0.0 jefferyabartley.shop
 0.0.0.0 jefferyacritchlow.shop
 0.0.0.0 jegrzniaswit.pro
 0.0.0.0 jellycat-polska.com
@@ -75162,10 +75269,12 @@ ff02::3 ip6-allblackhole
 0.0.0.0 jiqingla.com
 0.0.0.0 jitujen.digital
 0.0.0.0 jjbkjil.com
+0.0.0.0 jjyyqx.shop
 0.0.0.0 jkgjutj.9oe087ru.lol
 0.0.0.0 jkgri43lef.lat
 0.0.0.0 jlknght.bond
 0.0.0.0 jmpcapitals.io
+0.0.0.0 jnbva.dilkop.cc.cd
 0.0.0.0 jnews5.com
 0.0.0.0 joaiakapaiker.com
 0.0.0.0 joauizokaikaz.forum
@@ -75177,6 +75286,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 jolly-disk-6aec.tamicho740472gwx3s2xr-b17.workers.dev
 0.0.0.0 jolly-salad-cb97.joleenhawkins740823gwu2muhp-118.workers.dev
 0.0.0.0 jolly-surf-539d.earthahalcomb741220gwprlj3c-600.workers.dev
+0.0.0.0 jonyloiqopu.autos
 0.0.0.0 joocasino31.com
 0.0.0.0 joribelamyr.com
 0.0.0.0 joriloraloledar.com
@@ -75211,6 +75321,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 jshcbwg.com
 0.0.0.0 jtjrwewsa.my.id
 0.0.0.0 jtyla.live
+0.0.0.0 julaqainyzo.autos
 0.0.0.0 julianhospacademy.cakedefi.com
 0.0.0.0 jumiryxai-shop.pages.dev
 0.0.0.0 jumiryxai.click
@@ -75259,9 +75370,11 @@ ff02::3 ip6-allblackhole
 0.0.0.0 juzavor.sbs
 0.0.0.0 jvqxzma.top
 0.0.0.0 jwcifctr.shop
+0.0.0.0 jydywuapegi.autos
 0.0.0.0 jyfadwv.com
 0.0.0.0 jynelirakiromer.com
 0.0.0.0 jynqqpbkvqsac.shop
+0.0.0.0 jysk-2027sale.top
 0.0.0.0 jysk-deal.shop
 0.0.0.0 jysk-pl-online.shop
 0.0.0.0 jysk.demargo-mkkkk.sbs
@@ -75346,6 +75459,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 kapitrenvex-nl.site
 0.0.0.0 kapitwaard.click
 0.0.0.0 kappatur.shop
+0.0.0.0 kapwecs-pro.pages.dev
 0.0.0.0 karencupp.com
 0.0.0.0 karenuvo-ch.site
 0.0.0.0 karenuvo-es.com
@@ -75383,6 +75497,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 kavorelvane.com
 0.0.0.0 kavreth.shop
 0.0.0.0 kaweled.top
+0.0.0.0 kawudyopafy.autos
 0.0.0.0 kayafluxrow-sbs.pages.dev
 0.0.0.0 kayelfondance.net
 0.0.0.0 kayit-oi.live
@@ -75422,6 +75537,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 keepstewary.xyz
 0.0.0.0 keerieaste.casa
 0.0.0.0 kefalidraxa.pro
+0.0.0.0 kehapeocuzu.autos
 0.0.0.0 kejedola.top
 0.0.0.0 kejojo.space
 0.0.0.0 kekidane.digital
@@ -75561,6 +75677,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 klarofonds-ai.top
 0.0.0.0 klarofonds.com
 0.0.0.0 klarofondstech.pro
+0.0.0.0 klartech-shop.pages.dev
 0.0.0.0 klarvermento.click
 0.0.0.0 klarvermogen.click
 0.0.0.0 klarvermowald.digital
@@ -75592,6 +75709,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 koamaw.shop
 0.0.0.0 koanakakaikerie.forum
 0.0.0.0 koar01.lat
+0.0.0.0 koceliprojesi.click
 0.0.0.0 kocfinanc.pro
 0.0.0.0 kocham-cie.c0.pl
 0.0.0.0 kocholding-app.digital
@@ -75633,6 +75751,8 @@ ff02::3 ip6-allblackhole
 0.0.0.0 kontosobistebnnppribas.shop
 0.0.0.0 kontowppl.my
 0.0.0.0 kontozazero.digital
+0.0.0.0 kontrolastosowin.club
+0.0.0.0 kookaflare.net
 0.0.0.0 koopon.pl
 0.0.0.0 kopalniadrowipol.sbs
 0.0.0.0 koprzywiankahejnal.pro
@@ -75730,6 +75850,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 kunatrade.digital
 0.0.0.0 kundensupport-info.de
 0.0.0.0 kundensupport-mein.de
+0.0.0.0 kunyjeibumu.autos
 0.0.0.0 kup271.click
 0.0.0.0 kup.allegro-lokalni.pl
 0.0.0.0 kupione24.lat
@@ -75791,6 +75912,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 lacrecencia.online
 0.0.0.0 lacrecencia.org
 0.0.0.0 lacrecencia.shop
+0.0.0.0 lacrisopra.casa
 0.0.0.0 lactiadvis.casa
 0.0.0.0 lading-rendewoud-ai.com
 0.0.0.0 lading-rendewoud-be.net
@@ -76059,6 +76181,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 leztruvin-platform.com
 0.0.0.0 leztruvinopinions.com
 0.0.0.0 leztruvinopinions.pro
+0.0.0.0 leztruvinresena.shop
 0.0.0.0 leztruvintradingapp-digital.pages.dev
 0.0.0.0 lfkocll.eu.cc
 0.0.0.0 lfkocpp.eu.cc
@@ -76071,6 +76194,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 liardinesoftware.digital
 0.0.0.0 libera-garanera.digital
 0.0.0.0 libera-garanra.shop
+0.0.0.0 liberascudorio-xyz.pages.dev
 0.0.0.0 liberdade-agora.com
 0.0.0.0 liberdade-agora.net
 0.0.0.0 liberdadeagora.win
@@ -76110,6 +76234,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 lihuancapital.shop
 0.0.0.0 lihuanliuzi.club
 0.0.0.0 liidrqurodvp.shop
+0.0.0.0 likelspand.casa
 0.0.0.0 likidite-kur-ai.net
 0.0.0.0 likidite-kur-official.net
 0.0.0.0 likiditekur-tr.com
@@ -76280,12 +76405,14 @@ ff02::3 ip6-allblackhole
 0.0.0.0 login-4aeyi6cao06ne.azurewebsites.net
 0.0.0.0 login-easypark-app.stackstaging.com
 0.0.0.0 login-wp-konto.wasmer.app
+0.0.0.0 login.centrum24-pl.cc
 0.0.0.0 loginserverstate.orders-prime.pro
 0.0.0.0 logistykd.eu.cc
 0.0.0.0 logistyks.eu.cc
 0.0.0.0 logitech-pl.com
 0.0.0.0 logitech-polska.com.pl
 0.0.0.0 logitech-polska.pl
+0.0.0.0 logow-anie.work
 0.0.0.0 logowanie-epuap-gov-com.com
 0.0.0.0 logowaniee-epap-gov-com.com
 0.0.0.0 logowaniee-epap-gov.com
@@ -76338,6 +76465,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 lorncreditvale-ng.online
 0.0.0.0 lorncreditvale.pro
 0.0.0.0 lornextrade.click
+0.0.0.0 lornumerique.click
 0.0.0.0 lorrascalt.casa
 0.0.0.0 lorventorassium.digital
 0.0.0.0 lorvexian.shop
@@ -76461,6 +76589,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 lucrum-intellectum.com
 0.0.0.0 lucrumintellectum.digital
 0.0.0.0 lucvagyonvar-digital.pages.dev
+0.0.0.0 lucykyahyne.autos
 0.0.0.0 lueur-placange-ai-platform.com
 0.0.0.0 lueurplacange.net
 0.0.0.0 luggagestores.shop
@@ -76502,6 +76631,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 lumezance.net
 0.0.0.0 lumiaalpha.digital
 0.0.0.0 lumiant-quant.net
+0.0.0.0 lumiertech-shop.pages.dev
 0.0.0.0 luminadeco.live
 0.0.0.0 luminar-estrategias.com
 0.0.0.0 luminary-ai.cc
@@ -76603,6 +76733,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 lysvaerdiance-invst.com
 0.0.0.0 lysvaerdiance.com
 0.0.0.0 lysvardiance.net
+0.0.0.0 lywabiyhazo.autos
 0.0.0.0 lzbwepa.top
 0.0.0.0 lzplatform.pro
 0.0.0.0 lzrtsvy.bond
@@ -76688,6 +76819,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 mambon.pl
 0.0.0.0 mammoinorr.casa
 0.0.0.0 mammutshop.top
+0.0.0.0 manageaccntswnsdg9lksd.webappahnsdg9jo3jsfdh3sdg.cc.cd
 0.0.0.0 managewebapapnsdgy9o2sdg.webapaphsdg89y39osdhg3.cc.cd
 0.0.0.0 managewebappansdg90u3sdg.webappansd90gyulksdg.cc.cd
 0.0.0.0 managirate.casa
@@ -76784,6 +76916,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 mawercapital.com
 0.0.0.0 maxbluedepot.shop
 0.0.0.0 maxitrade.com
+0.0.0.0 maxoqyapawa.autos
 0.0.0.0 mb-investment.pro
 0.0.0.0 mbank-app.click
 0.0.0.0 mbank-nl.top
@@ -76795,6 +76928,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 mebfilles.com
 0.0.0.0 mebleoutlet.terminalxil.com
 0.0.0.0 meblo-branie.com
+0.0.0.0 mecacayjyte.autos
 0.0.0.0 mechaonik.nsx.pl
 0.0.0.0 mechastore.com.pl
 0.0.0.0 medfiies.com
@@ -77037,6 +77171,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 mirtofondavale.digital
 0.0.0.0 misanancho.casa
 0.0.0.0 misavinfin.casa
+0.0.0.0 miscoraddr.casa
 0.0.0.0 misderipro.casa
 0.0.0.0 misjonarzetrzciel.pl
 0.0.0.0 mismaimbel.casa
@@ -77047,6 +77182,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 misuqyewefe.autos
 0.0.0.0 mita-atsuko.com
 0.0.0.0 mitinipl.com
+0.0.0.0 mitisuegado.autos
 0.0.0.0 mitomacoun.casa
 0.0.0.0 mitririfum.casa
 0.0.0.0 mixaloaimax.com
@@ -77066,6 +77202,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 mobiplay.pl
 0.0.0.0 mobiwin.pl
 0.0.0.0 mobsfun.com
+0.0.0.0 mobywatel.net
 0.0.0.0 mocno-fondrecht.online
 0.0.0.0 modaitankw.casa
 0.0.0.0 model-exorex100.com
@@ -77138,6 +77275,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 monet-pevnov-cz.org
 0.0.0.0 monet-pevnov.org
 0.0.0.0 monetalgeran.pro
+0.0.0.0 monetimboz.casa
 0.0.0.0 monetixai.top
 0.0.0.0 monetorb.com
 0.0.0.0 monetura-ai.com
@@ -77154,6 +77292,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 monitunicl.casa
 0.0.0.0 monnaripl.shop
 0.0.0.0 monocskept.casa
+0.0.0.0 monodnumer.casa
 0.0.0.0 monolbetea.casa
 0.0.0.0 monopo.top
 0.0.0.0 monoviack.site
@@ -77358,6 +77497,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 mylegacyalphagpt.com
 0.0.0.0 mylegacyalphagpt.net
 0.0.0.0 mylegacyalphagpt.org
+0.0.0.0 mylihiaqisy.autos
 0.0.0.0 mylucernaedge-gpt.com
 0.0.0.0 mylucernaedge-gpt.org
 0.0.0.0 mylucernaedgegpt.com
@@ -77526,6 +77666,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 negatoneri.casa
 0.0.0.0 negociacaoia.click
 0.0.0.0 negocianteai.digital
+0.0.0.0 negociantesystem-shop.pages.dev
 0.0.0.0 negoziatura-it.org
 0.0.0.0 negoziatura.pro
 0.0.0.0 negoziaturasystem.shop
@@ -77552,6 +77693,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 neratoshiku.digital
 0.0.0.0 nerdynator-ai.com
 0.0.0.0 nerdynatorv2.net
+0.0.0.0 neregconst.casa
 0.0.0.0 neronixexilo8.click
 0.0.0.0 ners4.f4v7k2x.pics
 0.0.0.0 nersi-ai.com
@@ -77568,6 +77710,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 nestorcapital.online
 0.0.0.0 nestwooddhome.shop
 0.0.0.0 nestwoodgfurnish.shop
+0.0.0.0 net-actifvillepro-xyz.pages.dev
 0.0.0.0 net-rowdex.com
 0.0.0.0 netactifville.shop
 0.0.0.0 netcoveary.pro
@@ -77615,6 +77758,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 nevrozigza.casa
 0.0.0.0 newaiplatform.net
 0.0.0.0 newelsmock.shop
+0.0.0.0 newline-au.site
 0.0.0.0 news.portaldasonline.info
 0.0.0.0 news.temid.info
 0.0.0.0 newspherenet.com
@@ -77715,6 +77859,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 nicebonusbooi7.com
 0.0.0.0 niceway-system.click
 0.0.0.0 nicholasbpetrarca.shop
+0.0.0.0 nicoddialo.casa
 0.0.0.0 nidazornica.info
 0.0.0.0 nidio-rendomio.live
 0.0.0.0 nidio-rendomio.online
@@ -77816,6 +77961,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 noncupermi.casa
 0.0.0.0 nondeserba.casa
 0.0.0.0 nondobagor.casa
+0.0.0.0 nonprincar.casa
 0.0.0.0 nonstopvideos.pl
 0.0.0.0 nonthanten.casa
 0.0.0.0 nontrargui.casa
@@ -78016,6 +78162,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 npgxkrd.top
 0.0.0.0 npiofrpfuqa.digital
 0.0.0.0 nqjtqrvq.shop
+0.0.0.0 nqyjm.com
 0.0.0.0 nr3nwr.noravelixtra.online
 0.0.0.0 nr-23935793473294558.sbs
 0.0.0.0 nr-2393579344473294558.sbs
@@ -78029,6 +78176,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 nrsdfgt.bond
 0.0.0.0 nrsdfvt.bond
 0.0.0.0 nrstzky.sbs
+0.0.0.0 nsalai.com
 0.0.0.0 nsdtrzx.bond
 0.0.0.0 nsolvixcloud.com
 0.0.0.0 nstfghr.bond
@@ -78230,6 +78378,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 oferta-4372.sbs
 0.0.0.0 oferta-4380.sbs
 0.0.0.0 oferta-4829.sbs
+0.0.0.0 oferta-4917.sbs
 0.0.0.0 oferta-5918.sbs
 0.0.0.0 oferta-6472.sbs
 0.0.0.0 oferta-6812.sbs
@@ -78787,6 +78936,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 olx.pl-oferta-playstation-5-slim.cfd
 0.0.0.0 olx.pl-oferta-zakupteraz56125.shop
 0.0.0.0 olx.pl-offer5768.shop
+0.0.0.0 olx.pl-offerta-59215-47011-23317-30858.sbs
 0.0.0.0 olx.pl-offerta-72082-80280-80281-13312.sbs
 0.0.0.0 olx.pl-offerta-82930-82783-98723.sbs
 0.0.0.0 olx.pl-offerta-83083-80389-90223.sbs
@@ -78928,6 +79078,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 olx.wo92100.sbs
 0.0.0.0 olx.wolozego.lat
 0.0.0.0 olx.wsswsws.sbs
+0.0.0.0 olx.xcvziaois.shop
 0.0.0.0 olx.ywsyws.cfd
 0.0.0.0 olx.z1mowe-okazj394304.top
 0.0.0.0 olx.zamow-id985234.cfd
@@ -79011,9 +79162,11 @@ ff02::3 ip6-allblackhole
 0.0.0.0 onsernonesegnale.top
 0.0.0.0 ontlteles.net
 0.0.0.0 onway24.lat
+0.0.0.0 onyxdrift.top
 0.0.0.0 ooe.relo999.com
 0.0.0.0 oofeta-584385.sbs
 0.0.0.0 oostrijlai.net
+0.0.0.0 opaciscunn.casa
 0.0.0.0 opalinefieldaisle.shop
 0.0.0.0 opalinefielddepot.shop
 0.0.0.0 opalinefieldshelf.shop
@@ -79235,6 +79388,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 otrzymaj.online
 0.0.0.0 ottavdeute.casa
 0.0.0.0 otterparadox.com
+0.0.0.0 ottimaitaliaai.digital
 0.0.0.0 ottomanexportco.com
 0.0.0.0 ottonliser.casa
 0.0.0.0 otulena.com
@@ -79503,6 +79657,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 pedatdiffi.casa
 0.0.0.0 peddlatrag.casa
 0.0.0.0 peg0t.lat
+0.0.0.0 pegahuowawu.autos
 0.0.0.0 pegajtoctatrue.shop
 0.0.0.0 peil-groeiendaat.net
 0.0.0.0 peilgroeiendaat.digital
@@ -79520,6 +79675,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 pellerioai.org
 0.0.0.0 pellet-holtz.pl
 0.0.0.0 pelnorast.uk
+0.0.0.0 peluxivopiniones.pro
 0.0.0.0 peluxivresena.pro
 0.0.0.0 pemex-invest.net
 0.0.0.0 pemex.digital
@@ -79724,12 +79880,14 @@ ff02::3 ip6-allblackhole
 0.0.0.0 pi-857878125.lat
 0.0.0.0 pi-zamowienie135135.cfd
 0.0.0.0 piagguggis.casa
+0.0.0.0 piangwhale.casa
 0.0.0.0 pianificazionefinanziaria.click
 0.0.0.0 piastpatrol.pl
 0.0.0.0 piastriaff.casa
 0.0.0.0 piatoraggr.casa
 0.0.0.0 piccoguadienza.digital
 0.0.0.0 picloshop.shop
+0.0.0.0 picnobisto.casa
 0.0.0.0 pico-lucrenca-br.net
 0.0.0.0 pictetch.digital
 0.0.0.0 pictureplay.store
@@ -79752,6 +79910,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 pijlerrendemio.pro
 0.0.0.0 pikaczywpolsce.shop
 0.0.0.0 pikantneprzygody.com
+0.0.0.0 pilejeagiqe.autos
 0.0.0.0 pilicaglos.top
 0.0.0.0 pilicaszlak.top
 0.0.0.0 pilier-finward.shop
@@ -79831,6 +79990,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 pixum-ai-software-digital.pages.dev
 0.0.0.0 pixum-ai.org
 0.0.0.0 pizzirelat.casa
+0.0.0.0 pizzoautod.casa
 0.0.0.0 pjlskabitradexengine.pro
 0.0.0.0 pko-bank-poland-casino-legal-play-market.lucky-stors-premium.net
 0.0.0.0 pko-bank-poland.bonus-stores-games.net
@@ -79838,6 +79998,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 pko-poland-legal-casino.bonus-stores-games.com
 0.0.0.0 pko-poland-legal-casino.play-plinko-apps.com
 0.0.0.0 pko-poland.play-bananza.net
+0.0.0.0 pkobp-pl.surge.sh
 0.0.0.0 pl2.extriyoi.cc
 0.0.0.0 pl2.polandaitool.com
 0.0.0.0 pl24-przedmiot-xca-saz.top
@@ -79878,6 +80039,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 pl-727494.cfd
 0.0.0.0 pl-840027.cfd
 0.0.0.0 pl-897124.cfd
+0.0.0.0 pl-0939833.icu
 0.0.0.0 pl-1020767.icu
 0.0.0.0 pl-1782634a6.sbs
 0.0.0.0 pl-2345089a.sbs
@@ -79945,6 +80107,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 pl-dowod.online
 0.0.0.0 pl-dsrview.info
 0.0.0.0 pl-e6312d51-42fd-4d35-8887-dbf24188af8c.pulsbiznesu.app
+0.0.0.0 pl-erste.logow-anie.work
 0.0.0.0 pl-goodpremiumbuy893683.sbs
 0.0.0.0 pl-h837fnsdf234sdf.com
 0.0.0.0 pl-hotkeydigital7957924.sbs
@@ -80004,6 +80167,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 pl-oferta847583.sbs
 0.0.0.0 pl-oferta872142.sbs
 0.0.0.0 pl-oferta891505.cfd
+0.0.0.0 pl-oferta914896.cfd
 0.0.0.0 pl-oferta918962.icu
 0.0.0.0 pl-oferta919623.cfd
 0.0.0.0 pl-oferta1069277.cfd
@@ -80029,8 +80193,10 @@ ff02::3 ip6-allblackhole
 0.0.0.0 pl-oferta90196206.icu
 0.0.0.0 pl-oferta91063360.icu
 0.0.0.0 pl-oferta91301676.icu
+0.0.0.0 pl-oferta91330672.icu
 0.0.0.0 pl-oferta091962230.icu
 0.0.0.0 pl-oferta98186035.icu
+0.0.0.0 pl-oferta98196632.icu
 0.0.0.0 pl-oferta123068202.icu
 0.0.0.0 pl-oferta748349020.shop
 0.0.0.0 pl-oferta789638784.cfd
@@ -80369,6 +80535,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 pogotowie-24h.org.pl
 0.0.0.0 pointdriver.click
 0.0.0.0 pointdriver.one
+0.0.0.0 pointegaranialplateforme.digital
 0.0.0.0 pokochajmy.pl
 0.0.0.0 pol-mat.pl
 0.0.0.0 polanatrex.digital
@@ -80548,7 +80715,9 @@ ff02::3 ip6-allblackhole
 0.0.0.0 praxivor.online
 0.0.0.0 prcieuxlumerion.digital
 0.0.0.0 prcisactifcittech.com
+0.0.0.0 preadporch.casa
 0.0.0.0 precieuxvalexor-system.com
+0.0.0.0 precis-actifcitesolution-com.pages.dev
 0.0.0.0 precisactifcite.club
 0.0.0.0 precisactifcite.digital
 0.0.0.0 precosbiob.casa
@@ -80707,6 +80876,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 professional-monetization-manager.vercel.app
 0.0.0.0 professionalnyy-treyding.click
 0.0.0.0 professionellesinvestment-system.digital
+0.0.0.0 proffadsor.casa
 0.0.0.0 profile.inclusive.click
 0.0.0.0 profilrandka.pl
 0.0.0.0 profit-trader.shop
@@ -80786,6 +80956,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 propegrass.casa
 0.0.0.0 propromoting.online
 0.0.0.0 propuregua.casa
+0.0.0.0 prorogeance-ai.com
 0.0.0.0 proscallig.casa
 0.0.0.0 proscgrand.casa
 0.0.0.0 prosnazew.pro
@@ -80845,6 +81016,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 prumoquinhenca-pt.org
 0.0.0.0 prumoquinhenca.digital
 0.0.0.0 pruszkow2019.pl
+0.0.0.0 przedluzeniesubskrypcji.com
 0.0.0.0 przemek.sbs
 0.0.0.0 przepismix.pl
 0.0.0.0 przesylka.dostawa.cc
@@ -80869,6 +81041,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 ptwrdz.live
 0.0.0.0 pub-29731a5e8d59427088d5089516e2704a.r2.dev
 0.0.0.0 pub-ca1fcefcd58f4e90af1cf4de9179bd49.r2.dev
+0.0.0.0 pubisyuseco.autos
 0.0.0.0 publishservice.s3.us-east-005.backblazeb2.com
 0.0.0.0 puccinibagaz.shop
 0.0.0.0 pufutolonozo.info
@@ -80880,6 +81053,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 pulsardexlink-tech.com
 0.0.0.0 pulsbiznesu.app
 0.0.0.0 pulse-finviogp-com.pages.dev
+0.0.0.0 pulseaether.top
 0.0.0.0 pulseiqanalytics.shop
 0.0.0.0 pulsetrader-ai.com
 0.0.0.0 pulsetrader.digital
@@ -80982,11 +81156,13 @@ ff02::3 ip6-allblackhole
 0.0.0.0 qazmeryth-ai.com
 0.0.0.0 qazmeryth.cloud
 0.0.0.0 qazmeryth.pro
+0.0.0.0 qazuhiuzuma.autos
 0.0.0.0 qazvexoruli.com
 0.0.0.0 qd26qurzoh1g.s3.us-east-1.amazonaws.com
 0.0.0.0 qdhaimei.com
 0.0.0.0 qdorvale.com
 0.0.0.0 qdp-re.fit
+0.0.0.0 qegygiehuke.autos
 0.0.0.0 qelmarion.shop
 0.0.0.0 qelmora-vant.live
 0.0.0.0 qelmoravant.pro
@@ -81189,6 +81365,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 quantum-elite.cfd
 0.0.0.0 quantum-f7a26.web.app
 0.0.0.0 quantum-kapitode.it
+0.0.0.0 quantum-matrix-click.pages.dev
 0.0.0.0 quantum-popkingfamily.digital
 0.0.0.0 quantum-rise.pro
 0.0.0.0 quantum-trade-ai.net
@@ -81207,6 +81384,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 quantumaisystem-tech.digital
 0.0.0.0 quantumaitech.digital
 0.0.0.0 quantumaitechnology.pro
+0.0.0.0 quantumautotrading.com
 0.0.0.0 quantumbase.shop
 0.0.0.0 quantumchiplet.digital
 0.0.0.0 quantumcode.info
@@ -81320,6 +81498,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 quvanel.digital
 0.0.0.0 quvanel.org
 0.0.0.0 quvanel.sbs
+0.0.0.0 quviteimace.autos
 0.0.0.0 qw6hjh.sbs
 0.0.0.0 qweqs.sbs
 0.0.0.0 qxbroker.com
@@ -81344,6 +81523,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 r339oge4und-c03be.surge.sh
 0.0.0.0 r.hokaefactory.com
 0.0.0.0 r.v2i8b.com
+0.0.0.0 rabbacapro.casa
 0.0.0.0 rabbetflounce.shop
 0.0.0.0 rabbetyoke.shop
 0.0.0.0 rabbrsteno.casa
@@ -81468,6 +81648,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 rastozlat.app
 0.0.0.0 rastuxorresena.digital
 0.0.0.0 rattasopir.casa
+0.0.0.0 rattlrigal.casa
 0.0.0.0 raudacuotalencia.net
 0.0.0.0 raulccantu.shop
 0.0.0.0 rausavkastikken-ai.com
@@ -81566,6 +81747,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 redituanza.top
 0.0.0.0 redmintengine-com.pages.dev
 0.0.0.0 redmontvaultex-system-cyou.pages.dev
+0.0.0.0 redmontvaultex-xyz.pages.dev
 0.0.0.0 redpoints.io
 0.0.0.0 reebok-deal.shop
 0.0.0.0 reedbfench.shop
@@ -81695,6 +81877,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 rentedalhage.com
 0.0.0.0 rentektoplatform.pro
 0.0.0.0 rentelucavieplatform.click
+0.0.0.0 rentemond-xyz.pages.dev
 0.0.0.0 renteri-chance.digital
 0.0.0.0 renterichance.digital
 0.0.0.0 rentevikgullaheim.net
@@ -81851,11 +82034,13 @@ ff02::3 ip6-allblackhole
 0.0.0.0 ricofondaolma.digital
 0.0.0.0 ricomnonca.casa
 0.0.0.0 riconartic.casa
+0.0.0.0 ricondicar.casa
 0.0.0.0 riconnacre.casa
 0.0.0.0 riddistaff.casa
 0.0.0.0 riddlemestary.pro
 0.0.0.0 ridefkenlo.casa
 0.0.0.0 ridgelinebondvale-digital.pages.dev
+0.0.0.0 rielepachy.casa
 0.0.0.0 rifiariass.casa
 0.0.0.0 rifrorimbr.casa
 0.0.0.0 rifruplast.casa
@@ -81933,6 +82118,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 rispavinel.casa
 0.0.0.0 risqatypokeh.info
 0.0.0.0 ristericon.casa
+0.0.0.0 ristrgnaoku.casa
 0.0.0.0 ristuprepa.casa
 0.0.0.0 ritarasses.casa
 0.0.0.0 ritmocripto24.com
@@ -81945,6 +82131,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 rituaslnl.sopharmacybg.com
 0.0.0.0 riurlsepar.casa
 0.0.0.0 rivadrivenza.pro
+0.0.0.0 rivafthna.shop
 0.0.0.0 rivaledent.casa
 0.0.0.0 rivaprosivo.click
 0.0.0.0 rivaprosivo.pro
@@ -81954,6 +82141,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 rivenautop.casa
 0.0.0.0 rivencairos-uk.com
 0.0.0.0 rivencairos.digital
+0.0.0.0 rivenigrom.casa
 0.0.0.0 rivereroga.casa
 0.0.0.0 rivernbeta.top
 0.0.0.0 riversinvestmentinc-click.pages.dev
@@ -82147,6 +82335,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 rustigveredatie.net
 0.0.0.0 rustozare.net
 0.0.0.0 ruvantodrax.com
+0.0.0.0 ruvemuyfyso.autos
 0.0.0.0 ruvexaneli.com
 0.0.0.0 ruvexaneli.pro
 0.0.0.0 ruvexanelisystem.digital
@@ -82286,6 +82475,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 samsung-akcja.e-kei.pl
 0.0.0.0 samuraibangalore.com
 0.0.0.0 sandor-friderikusz.net
+0.0.0.0 sanicdiscr.casa
 0.0.0.0 sanicoutti.casa
 0.0.0.0 sanindesid.casa
 0.0.0.0 sanniosignale.pro
@@ -82293,6 +82483,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 santenergy.pt
 0.0.0.0 santik.shop
 0.0.0.0 santitraba.casa
+0.0.0.0 santixai-click.pages.dev
 0.0.0.0 santone.shop
 0.0.0.0 sanzew.top
 0.0.0.0 sanzornica.pro
@@ -82343,13 +82534,17 @@ ff02::3 ip6-allblackhole
 0.0.0.0 sayinammem.casa
 0.0.0.0 sazavprofitnik-digital.pages.dev
 0.0.0.0 sazperi.digital
+0.0.0.0 sazuviebony.autos
 0.0.0.0 sbaglricon.casa
 0.0.0.0 sbaiachann.casa
+0.0.0.0 sbancvalor.casa
 0.0.0.0 sbaranegli.casa
+0.0.0.0 sbardcanto.casa
 0.0.0.0 sbavaprede.casa
 0.0.0.0 sbbees5435.sbs
 0.0.0.0 sbbsbs.sbs
 0.0.0.0 sbbsbssbsbs.sbs
+0.0.0.0 sbeccgrecq.casa
 0.0.0.0 sbendsbilu.casa
 0.0.0.0 sberrripra.casa
 0.0.0.0 sbietindir.casa
@@ -82388,6 +82583,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 schwarz-apex.pro
 0.0.0.0 schwarzapex.com
 0.0.0.0 schwarzapexapp.com
+0.0.0.0 sciabmando.casa
 0.0.0.0 sciopdiano.casa
 0.0.0.0 scleraggra.casa
 0.0.0.0 scoglioinvestione.org
@@ -82405,6 +82601,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 scozzconna.casa
 0.0.0.0 scredbassi.casa
 0.0.0.0 scricporte.casa
+0.0.0.0 scrivmarty.casa
 0.0.0.0 scudo-capitivo.com
 0.0.0.0 scudo-capitivo.sbs
 0.0.0.0 scufferpolska.com
@@ -82582,6 +82779,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 serwis-onet.neocities.org
 0.0.0.0 serwislogowaniainteria.vercel.app
 0.0.0.0 serwiszone.click
+0.0.0.0 sesakuyzesy.autos
 0.0.0.0 sestrading.shop
 0.0.0.0 setforconfigplease.com
 0.0.0.0 seto-riyalarum.cc
@@ -82596,6 +82794,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 sevumaronosavel.com
 0.0.0.0 sevumaronosavel.shop
 0.0.0.0 sexprzyjaciolka.com
+0.0.0.0 sezobaafica.autos
 0.0.0.0 sfebbprill.casa
 0.0.0.0 sfera-ia.click
 0.0.0.0 sferzspett.casa
@@ -82604,6 +82803,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 sfornwusnu.casa
 0.0.0.0 sfpbskop.shop
 0.0.0.0 sfragimbas.casa
+0.0.0.0 sfrecastro.casa
 0.0.0.0 sfreninfer.casa
 0.0.0.0 sfromiledra-ai.org
 0.0.0.0 sfrucdicor.casa
@@ -82611,6 +82811,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 sfxd.otakutrafficgroup.bond
 0.0.0.0 sgangdasym.casa
 0.0.0.0 sgomedimen.casa
+0.0.0.0 sgranbozzo.casa
 0.0.0.0 sgraturedi.casa
 0.0.0.0 sgravriacc.casa
 0.0.0.0 sguardo-rendione.org
@@ -82650,6 +82851,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 shinvoro.click
 0.0.0.0 shipgratis.eu
 0.0.0.0 shirem.com
+0.0.0.0 shisancore-pro.pages.dev
 0.0.0.0 shisancore.digital
 0.0.0.0 shivachin.com
 0.0.0.0 shockaggiu.casa
@@ -82716,6 +82918,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 siliodkawkarmane.shop
 0.0.0.0 siliodkaztarelki.shop
 0.0.0.0 silkafterdark.vip
+0.0.0.0 silkbronze.top
 0.0.0.0 sillagevalsonde.net
 0.0.0.0 silnainvestmin.digital
 0.0.0.0 silny-fondex.online
@@ -82828,6 +83031,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 skyvibe.click
 0.0.0.0 skywarisch.casa
 0.0.0.0 skyway.capital
+0.0.0.0 slateamber.top
 0.0.0.0 slattwhilk.casa
 0.0.0.0 sledz-pl.cc
 0.0.0.0 sledz-pl.live
@@ -83178,11 +83382,13 @@ ff02::3 ip6-allblackhole
 0.0.0.0 speraodelka.casa
 0.0.0.0 speratrilo.casa
 0.0.0.0 sperosupra.casa
+0.0.0.0 spiccredim.casa
 0.0.0.0 spiccrispr.casa
 0.0.0.0 spiceconse.casa
 0.0.0.0 spickstrav.casa
 0.0.0.0 spiderinternational.digital
 0.0.0.0 spiegassop.casa
+0.0.0.0 spiegcatto.casa
 0.0.0.0 spiegreleg.casa
 0.0.0.0 spike-cormaxpro.com
 0.0.0.0 spike-daypro2u.com
@@ -83263,6 +83469,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 square-king-e335.mathildegregorio486t5b2-499.workers.dev
 0.0.0.0 square-silence-0618.sonnielamb06voe-39b.workers.dev
 0.0.0.0 square-space-ssl.kilwalolo.co.uk
+0.0.0.0 square-ssl-space.olilodik.co.uk
 0.0.0.0 squareglobal.org
 0.0.0.0 squarurlat.casa
 0.0.0.0 squinabbot.casa
@@ -83383,6 +83590,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 stawicki.vi293s-wtchdsnplus.pl
 0.0.0.0 stckfxequity.shop
 0.0.0.0 steadfast-mintera.live
+0.0.0.0 steadfastinvestment.net
 0.0.0.0 steadfastinvestment.pro
 0.0.0.0 steadfastmintera.click
 0.0.0.0 steadvestor.co
@@ -83410,6 +83618,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 stentmulti.casa
 0.0.0.0 stenzinsvik.digital
 0.0.0.0 stepmaker.top
+0.0.0.0 sterecatas.casa
 0.0.0.0 sterk-evolux.digital
 0.0.0.0 sterk-kalvix-engine-com.pages.dev
 0.0.0.0 sterk-pandwelvatie.pro
@@ -83424,6 +83633,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 sterkpandwelvatie-invst.live
 0.0.0.0 sterkpandwelvatie.net
 0.0.0.0 sterkpandwelvatie.vip
+0.0.0.0 sterlingcapitalhp.net
 0.0.0.0 sterlingcapitalhp.shop
 0.0.0.0 sterlingcrestmarkets.shop
 0.0.0.0 sterlingdigital-investments.digital
@@ -83489,6 +83699,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 strangefullthiggngs.com
 0.0.0.0 straospedi.casa
 0.0.0.0 strategies-info-9a65.s2267.workers.dev
+0.0.0.0 stratx-ai.com
 0.0.0.0 straum-capitnica.com
 0.0.0.0 strauss26.shop
 0.0.0.0 strauss-workwear.top
@@ -83551,6 +83762,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 sudenavo-es.com
 0.0.0.0 sufragonza-ar.com
 0.0.0.0 sufragonza.org
+0.0.0.0 suhygoyjibi.autos
 0.0.0.0 suishinportex.digital
 0.0.0.0 suitcasestore.shop
 0.0.0.0 sukhumvithomes.com
@@ -83609,6 +83821,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 sustaviumjetneinteligencijezazaradu.cfd
 0.0.0.0 suteburutore.pro
 0.0.0.0 svagausola.casa
+0.0.0.0 svanswild.com
 0.0.0.0 svapteirisengine.digital
 0.0.0.0 svenelacin.casa
 0.0.0.0 sventshodga.casa
@@ -84038,6 +84251,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 tervuqia.digital
 0.0.0.0 tervuqia.shop
 0.0.0.0 tervyn.shop
+0.0.0.0 terynvellor.club
 0.0.0.0 terynvellor.shop
 0.0.0.0 terzake.shop
 0.0.0.0 terzariapp.casa
@@ -84055,6 +84269,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 tesorvenzait.net
 0.0.0.0 testachatsstart2invest.shop
 0.0.0.0 testo.5v.pl
+0.0.0.0 testportai.pl
 0.0.0.0 testshablon.pro
 0.0.0.0 testshop.fwch.pl
 0.0.0.0 testudisin.casa
@@ -84436,6 +84651,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 tourpariz.net
 0.0.0.0 tovarix-sbs.net
 0.0.0.0 tovendaxium.tech
+0.0.0.0 tovireoqoco.autos
 0.0.0.0 towar1.lat
 0.0.0.0 towar.lat
 0.0.0.0 towerinvestix.cyou
@@ -84727,6 +84943,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 truly0-illum26.cfd
 0.0.0.0 truly0-impedit74.cfd
 0.0.0.0 truly0-impedit86.cfd
+0.0.0.0 truly0-in48.cfd
 0.0.0.0 truly0-in63.cfd
 0.0.0.0 truly0-ipsa24.cfd
 0.0.0.0 truly0-ipsa39.cfd
@@ -84736,6 +84953,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 truly0-nostrum69.cfd
 0.0.0.0 truly0-nulla72.cfd
 0.0.0.0 truly0-odio40.cfd
+0.0.0.0 truly0-odit55.cfd
 0.0.0.0 truly0-odit83.cfd
 0.0.0.0 truly0-perferendis10.cfd
 0.0.0.0 truly0-placeat65.cfd
@@ -84758,6 +84976,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 truly0-sit68.cfd
 0.0.0.0 truly0-temporibus61.cfd
 0.0.0.0 truly0-tenetur97.cfd
+0.0.0.0 truly0-ut34.cfd
 0.0.0.0 truly0-ut61.cfd
 0.0.0.0 truly0-voluptate32.cfd
 0.0.0.0 truly0-voluptatem49.cfd
@@ -84781,6 +85000,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 truly1-dolor56.cfd
 0.0.0.0 truly1-dolorem62.cfd
 0.0.0.0 truly1-dolorum28.cfd
+0.0.0.0 truly1-dolorum31.cfd
 0.0.0.0 truly1-ea23.cfd
 0.0.0.0 truly1-ea47.cfd
 0.0.0.0 truly1-earum14.cfd
@@ -84890,15 +85110,18 @@ ff02::3 ip6-allblackhole
 0.0.0.0 truly2-hic76.cfd
 0.0.0.0 truly2-illum61.cfd
 0.0.0.0 truly2-impedit23.cfd
+0.0.0.0 truly2-in40.cfd
 0.0.0.0 truly2-ipsam40.cfd
 0.0.0.0 truly2-itaque17.cfd
 0.0.0.0 truly2-itaque51.cfd
+0.0.0.0 truly2-laboriosam71.cfd
 0.0.0.0 truly2-laudantium53.cfd
 0.0.0.0 truly2-molestiae26.cfd
 0.0.0.0 truly2-molestiae43.cfd
 0.0.0.0 truly2-nemo44.cfd
 0.0.0.0 truly2-neque0.cfd
 0.0.0.0 truly2-nesciunt80.cfd
+0.0.0.0 truly2-nisi3.cfd
 0.0.0.0 truly2-odit29.cfd
 0.0.0.0 truly2-omnis98.cfd
 0.0.0.0 truly2-provident1.cfd
@@ -84967,6 +85190,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 truly3-magnam74.cfd
 0.0.0.0 truly3-molestiae75.cfd
 0.0.0.0 truly3-necessitatibus23.cfd
+0.0.0.0 truly3-nesciunt74.cfd
 0.0.0.0 truly3-nihil31.cfd
 0.0.0.0 truly3-non32.cfd
 0.0.0.0 truly3-odio23.cfd
@@ -84992,6 +85216,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 truly3-ut65.cfd
 0.0.0.0 truly3-velit52.cfd
 0.0.0.0 truly3-veniam11.cfd
+0.0.0.0 truly3-voluptas34.cfd
 0.0.0.0 truly3-voluptas54.cfd
 0.0.0.0 truly3-voluptas99.cfd
 0.0.0.0 truly3-voluptatibus98.cfd
@@ -85051,6 +85276,8 @@ ff02::3 ip6-allblackhole
 0.0.0.0 truly4-quo26.cfd
 0.0.0.0 truly4-quos33.cfd
 0.0.0.0 truly4-repellat73.cfd
+0.0.0.0 truly4-rerum68.cfd
+0.0.0.0 truly4-sed33.cfd
 0.0.0.0 truly4-sed35.cfd
 0.0.0.0 truly4-sed59.cfd
 0.0.0.0 truly4-sint45.cfd
@@ -85109,6 +85336,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 truly5-fugit45.cfd
 0.0.0.0 truly5-ipsa63.cfd
 0.0.0.0 truly5-iste9.cfd
+0.0.0.0 truly5-iure72.cfd
 0.0.0.0 truly5-laborum72.cfd
 0.0.0.0 truly5-mollitia20.cfd
 0.0.0.0 truly5-necessitatibus44.cfd
@@ -85123,6 +85351,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 truly5-praesentium82.cfd
 0.0.0.0 truly5-provident30.cfd
 0.0.0.0 truly5-quae57.cfd
+0.0.0.0 truly5-quae95.cfd
 0.0.0.0 truly5-quaerat53.cfd
 0.0.0.0 truly5-qui35.cfd
 0.0.0.0 truly5-qui60.cfd
@@ -85152,7 +85381,11 @@ ff02::3 ip6-allblackhole
 0.0.0.0 truly6-accusantium52.cfd
 0.0.0.0 truly6-adipisci26.cfd
 0.0.0.0 truly6-adipisci96.cfd
+0.0.0.0 truly6-amet29.cfd
+0.0.0.0 truly6-aperiam31.cfd
 0.0.0.0 truly6-asperiores66.cfd
+0.0.0.0 truly6-aut11.cfd
+0.0.0.0 truly6-aut16.cfd
 0.0.0.0 truly6-aut36.cfd
 0.0.0.0 truly6-aut98.cfd
 0.0.0.0 truly6-consectetur2.cfd
@@ -85180,6 +85413,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 truly6-est36.cfd
 0.0.0.0 truly6-et12.cfd
 0.0.0.0 truly6-et18.cfd
+0.0.0.0 truly6-et89.cfd
 0.0.0.0 truly6-eum32.cfd
 0.0.0.0 truly6-eum67.cfd
 0.0.0.0 truly6-excepturi19.cfd
@@ -85202,6 +85436,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 truly6-nemo13.cfd
 0.0.0.0 truly6-neque36.cfd
 0.0.0.0 truly6-neque44.cfd
+0.0.0.0 truly6-nesciunt55.cfd
 0.0.0.0 truly6-nostrum91.cfd
 0.0.0.0 truly6-occaecati41.cfd
 0.0.0.0 truly6-omnis80.cfd
@@ -85244,7 +85479,10 @@ ff02::3 ip6-allblackhole
 0.0.0.0 truly7-dicta61.cfd
 0.0.0.0 truly7-dolore8.cfd
 0.0.0.0 truly7-dolore33.cfd
+0.0.0.0 truly7-dolorem1.cfd
 0.0.0.0 truly7-doloribus18.cfd
+0.0.0.0 truly7-eligendi64.cfd
+0.0.0.0 truly7-enim63.cfd
 0.0.0.0 truly7-esse96.cfd
 0.0.0.0 truly7-est13.cfd
 0.0.0.0 truly7-et42.cfd
@@ -85252,6 +85490,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 truly7-et88.cfd
 0.0.0.0 truly7-eum85.cfd
 0.0.0.0 truly7-eveniet87.cfd
+0.0.0.0 truly7-eveniet90.cfd
 0.0.0.0 truly7-expedita69.cfd
 0.0.0.0 truly7-fugit26.cfd
 0.0.0.0 truly7-harum8.cfd
@@ -85263,6 +85502,8 @@ ff02::3 ip6-allblackhole
 0.0.0.0 truly7-laborum50.cfd
 0.0.0.0 truly7-laudantium66.cfd
 0.0.0.0 truly7-libero73.cfd
+0.0.0.0 truly7-maxime26.cfd
+0.0.0.0 truly7-maxime48.cfd
 0.0.0.0 truly7-maxime50.cfd
 0.0.0.0 truly7-molestiae31.cfd
 0.0.0.0 truly7-necessitatibus30.cfd
@@ -85282,6 +85523,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 truly7-qui48.cfd
 0.0.0.0 truly7-quia25.cfd
 0.0.0.0 truly7-quia46.cfd
+0.0.0.0 truly7-quia57.cfd
 0.0.0.0 truly7-quia69.cfd
 0.0.0.0 truly7-quod11.cfd
 0.0.0.0 truly7-quod87.cfd
@@ -85308,6 +85550,8 @@ ff02::3 ip6-allblackhole
 0.0.0.0 truly8-accusamus6.cfd
 0.0.0.0 truly8-ad24.cfd
 0.0.0.0 truly8-adipisci15.cfd
+0.0.0.0 truly8-aliquam30.cfd
+0.0.0.0 truly8-amet52.cfd
 0.0.0.0 truly8-aperiam27.cfd
 0.0.0.0 truly8-aspernatur57.cfd
 0.0.0.0 truly8-at3.cfd
@@ -85337,6 +85581,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 truly8-eveniet9.cfd
 0.0.0.0 truly8-excepturi15.cfd
 0.0.0.0 truly8-expedita47.cfd
+0.0.0.0 truly8-hic62.cfd
 0.0.0.0 truly8-illum97.cfd
 0.0.0.0 truly8-impedit84.cfd
 0.0.0.0 truly8-in97.cfd
@@ -85376,6 +85621,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 truly8-ullam67.cfd
 0.0.0.0 truly8-ut17.cfd
 0.0.0.0 truly8-ut23.cfd
+0.0.0.0 truly8-voluptas16.cfd
 0.0.0.0 truly8-voluptatem2.cfd
 0.0.0.0 truly8-voluptatibus15.cfd
 0.0.0.0 truly9-ab72.cfd
@@ -85397,6 +85643,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 truly9-ea68.cfd
 0.0.0.0 truly9-eius37.cfd
 0.0.0.0 truly9-eligendi16.cfd
+0.0.0.0 truly9-eligendi57.cfd
 0.0.0.0 truly9-eligendi63.cfd
 0.0.0.0 truly9-est75.cfd
 0.0.0.0 truly9-et50.cfd
@@ -85692,6 +85939,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 uniontradeplatform.pro
 0.0.0.0 uniqeroyals.com
 0.0.0.0 uniqlopoland.com
+0.0.0.0 uniqlopolska.com.pl
 0.0.0.0 unitedproductsllc.net
 0.0.0.0 unitorna-ai-ch.com
 0.0.0.0 unitorna-ai.net
@@ -86010,6 +86258,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 vantotrading.click
 0.0.0.0 vantotradingsystem.digital
 0.0.0.0 vantruvia-ia.com
+0.0.0.0 vanuzeutehi.autos
 0.0.0.0 varde-ai-apps.com
 0.0.0.0 varde-avkastdommet.com
 0.0.0.0 varde-avkastdommet.org
@@ -86217,6 +86466,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 verditer-himation.shop
 0.0.0.0 verditer-keystone.shop
 0.0.0.0 verditer-pantofle.shop
+0.0.0.0 verditer-purlin.shop
 0.0.0.0 verditer-viperine.shop
 0.0.0.0 verdivikbrygge-no.com
 0.0.0.0 veridien-apps.com
@@ -86262,6 +86512,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 veronavectorgpt.net
 0.0.0.0 veronavectorgpt.org
 0.0.0.0 verosfesti.casa
+0.0.0.0 verriarche.casa
 0.0.0.0 verruilisel.xyz
 0.0.0.0 versorendoria.shop
 0.0.0.0 vertex-invest-ai.com
@@ -86698,6 +86949,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 vinted.pl-oferta-kupteraz6654.sbs
 0.0.0.0 vinted.pl-oferta-playstation-5-slim.cfd
 0.0.0.0 vinted.pl-oferta-zakupteraz56125.shop
+0.0.0.0 vinted.pl-offerta-59215-47011-23317-30858.sbs
 0.0.0.0 vinted.pl-offerta-72082-80280-80281-13312.sbs
 0.0.0.0 vinted.pl-offerta-82930-82783-98723.sbs
 0.0.0.0 vinted.pl-offerta-83083-80389-90223.sbs
@@ -86849,6 +87101,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 vividofianzadura.shop
 0.0.0.0 vivo-ai.digital
 0.0.0.0 vivofeliz.net
+0.0.0.0 vivofondatura.shop
 0.0.0.0 vivofoot-online.top
 0.0.0.0 vivolucranciapro.com
 0.0.0.0 vizionootk.casa
@@ -87142,6 +87395,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 weavebalancex-click.pages.dev
 0.0.0.0 web-ught3n1kob9z.netlify.app
 0.0.0.0 web-visualwhisper.lovable.app
+0.0.0.0 webappmanagers.kbit-tech.es
 0.0.0.0 webgates.online
 0.0.0.0 webmail-autho.lidasta.com
 0.0.0.0 webmail-autho.pddfo.com
@@ -87228,6 +87482,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 whelkbucas.casa
 0.0.0.0 whiskeywealthclub.com
 0.0.0.0 white-truth-c988.purple-band-a5f9.workers.dev
+0.0.0.0 whitecross-ai.com
 0.0.0.0 whiterock-inmuebles.com
 0.0.0.0 whiterock.com.pe
 0.0.0.0 whitewashed.shop
@@ -87297,6 +87552,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 wolqima.vip
 0.0.0.0 wolyncalyfilm.wordpress.com
 0.0.0.0 woncii.pranoxelivantomu.life
+0.0.0.0 wontealbit.casa
 0.0.0.0 woodcra5ftnest.shop
 0.0.0.0 woodcraftcornerfurnish.shop
 0.0.0.0 woodcraftcornerorks.shop
@@ -87399,6 +87655,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 wtsvzy.click
 0.0.0.0 wtsvzzk.cc
 0.0.0.0 wttsvzk.cc
+0.0.0.0 wucijuapudu.autos
 0.0.0.0 ww9xmn.cfd
 0.0.0.0 ww-aktualizacja-gove-pl.com
 0.0.0.0 ww-aktualizacja-online-pl.com
@@ -87752,6 +88009,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.ad-nieuws24.pro
 0.0.0.0 www.adanc-schimbial.live
 0.0.0.0 www.adanione.pro
+0.0.0.0 www.adarissa.com
 0.0.0.0 www.adastra2019onlinezalukajfilm.wordpress.com
 0.0.0.0 www.adawd.top
 0.0.0.0 www.adawddd.sbs
@@ -87984,6 +88242,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.airlines-confirmationtype-26589811.com
 0.0.0.0 www.airlines-menziesaviation.venture-aviation.bags-groundservices.ubexs.cc
 0.0.0.0 www.airportte.top
+0.0.0.0 www.airuppolska-pl.com
 0.0.0.0 www.aisluzhiteli.digital
 0.0.0.0 www.aismarttrade.digital
 0.0.0.0 www.aistithmar.click
@@ -88008,6 +88267,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.aivestor.digital
 0.0.0.0 www.aivito-ai.net
 0.0.0.0 www.aizdiharai.sbs
+0.0.0.0 www.aizzadomes.casa
 0.0.0.0 www.ajxujqzc.shop
 0.0.0.0 www.ajzrbkck.shop
 0.0.0.0 www.akademiinvest.digital
@@ -88067,7 +88327,6 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.alborteniazgo-ai.com
 0.0.0.0 www.alborteniazgo-es.com
 0.0.0.0 www.alborteniazgo.sbs
-0.0.0.0 www.albuhairinternational.com
 0.0.0.0 www.alburnifanale.info
 0.0.0.0 www.alburnisignale.top
 0.0.0.0 www.alcanzura-private.com
@@ -88323,6 +88582,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.aldrevok.it
 0.0.0.0 www.alebilet.2db495wqirh2684gw64gw.cfd
 0.0.0.0 www.alebilet.3d.ostrowiec.pl
+0.0.0.0 www.alebilet.3db036duwt285eye2b7.cfd
 0.0.0.0 www.alebilet.3sbd497ebz37eb38.cfd
 0.0.0.0 www.alebilet.3zqi20ne164wv83keb635vw.cfd
 0.0.0.0 www.alebilet.4shv957whdvs267sv73vw.cfd
@@ -88707,6 +88967,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.allegro.0feta-8434.sbs
 0.0.0.0 www.allegro.0feta-843324.sbs
 0.0.0.0 www.allegro.4i2390230f239.help
+0.0.0.0 www.allegro.8i49032f023f-0d129.forum
 0.0.0.0 www.allegro.12k3o1209d.cfd
 0.0.0.0 www.allegro.24h0ferttaa-cc.top
 0.0.0.0 www.allegro.38sbj957wxb386ekb7.cfd
@@ -89023,6 +89284,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.allegro.olx-of3rta993652.sbs
 0.0.0.0 www.allegro.olx-of3rta5534253.sbs
 0.0.0.0 www.allegro.oofeta-584385.sbs
+0.0.0.0 www.allegro.order38131.shop
 0.0.0.0 www.allegro.order908912.shop
 0.0.0.0 www.allegro.order98123823.shop
 0.0.0.0 www.allegro.order8342784382.one
@@ -89160,6 +89422,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.allegro.pl-oferta-playstation-5-slim.cfd
 0.0.0.0 www.allegro.pl-oferta-zakupteraz56125.shop
 0.0.0.0 www.allegro.pl-offer5768.shop
+0.0.0.0 www.allegro.pl-offerta-59215-47011-23317-30858.sbs
 0.0.0.0 www.allegro.pl-offerta-72082-80280-80281-13312.sbs
 0.0.0.0 www.allegro.pl-offerta-82930-82783-98723.sbs
 0.0.0.0 www.allegro.pl-offerta-83083-80389-90223.sbs
@@ -89615,8 +89878,10 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.allegrolokalnie.ik-3231.lat
 0.0.0.0 www.allegrolokalnie.in73712337218.live
 0.0.0.0 www.allegrolokalnie.invida-1.sbs
+0.0.0.0 www.allegrolokalnie.ividiasec.top
 0.0.0.0 www.allegrolokalnie.jesienne-okazj385389.cfd
 0.0.0.0 www.allegrolokalnie.jsdfla.sbs
+0.0.0.0 www.allegrolokalnie.jsxak.sbs
 0.0.0.0 www.allegrolokalnie.kat-94813.lat
 0.0.0.0 www.allegrolokalnie.kategoria-43556.cfd
 0.0.0.0 www.allegrolokalnie.kategoria-95784.cfd
@@ -89763,6 +90028,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.allegrolokalnie.oferta-4372.sbs
 0.0.0.0 www.allegrolokalnie.oferta-4380.sbs
 0.0.0.0 www.allegrolokalnie.oferta-4829.sbs
+0.0.0.0 www.allegrolokalnie.oferta-4917.sbs
 0.0.0.0 www.allegrolokalnie.oferta-6472.sbs
 0.0.0.0 www.allegrolokalnie.oferta-7162.sbs
 0.0.0.0 www.allegrolokalnie.oferta-9026.sbs
@@ -89818,6 +90084,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.allegrolokalnie.p1.lat
 0.0.0.0 www.allegrolokalnie.p1bf5rezerwacjai89.shop
 0.0.0.0 www.allegrolokalnie.p1bf95rzerwacjai9.shop
+0.0.0.0 www.allegrolokalnie.p1bfn5rzerwacjai6.top
 0.0.0.0 www.allegrolokalnie.p13972.top
 0.0.0.0 www.allegrolokalnie.p-oferta921389418.sbs
 0.0.0.0 www.allegrolokalnie.p-oferta912831732172911.sbs
@@ -89828,6 +90095,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.allegrolokalnie.panel-oferta8231.lol
 0.0.0.0 www.allegrolokalnie.panel-oferta8431.lol
 0.0.0.0 www.allegrolokalnie.panel-ogloszenia0928.lol
+0.0.0.0 www.allegrolokalnie.patent-24.sbs
 0.0.0.0 www.allegrolokalnie.payu-zakupteraz.cfd
 0.0.0.0 www.allegrolokalnie.pi639263.cfd
 0.0.0.0 www.allegrolokalnie.pi838263.cfd
@@ -90032,6 +90300,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.allegrolokalnie.pl-oferta847583.sbs
 0.0.0.0 www.allegrolokalnie.pl-oferta872142.sbs
 0.0.0.0 www.allegrolokalnie.pl-oferta891505.cfd
+0.0.0.0 www.allegrolokalnie.pl-oferta914896.cfd
 0.0.0.0 www.allegrolokalnie.pl-oferta915510.sbs
 0.0.0.0 www.allegrolokalnie.pl-oferta918962.icu
 0.0.0.0 www.allegrolokalnie.pl-oferta919623.cfd
@@ -90062,8 +90331,10 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.allegrolokalnie.pl-oferta90195607.icu
 0.0.0.0 www.allegrolokalnie.pl-oferta91063360.icu
 0.0.0.0 www.allegrolokalnie.pl-oferta91301676.icu
+0.0.0.0 www.allegrolokalnie.pl-oferta91330672.icu
 0.0.0.0 www.allegrolokalnie.pl-oferta091962230.icu
 0.0.0.0 www.allegrolokalnie.pl-oferta98186035.icu
+0.0.0.0 www.allegrolokalnie.pl-oferta98196632.icu
 0.0.0.0 www.allegrolokalnie.pl-oferta123068202.icu
 0.0.0.0 www.allegrolokalnie.pl-oferta748294820.shop
 0.0.0.0 www.allegrolokalnie.pl-oferta748349020.shop
@@ -90091,6 +90362,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.allegrolokalnie.pl-ofertah8715kg32.cfd
 0.0.0.0 www.allegrolokalnie.pl-ofertah8715kgd332.cfd
 0.0.0.0 www.allegrolokalnie.pl-offer5768.shop
+0.0.0.0 www.allegrolokalnie.pl-offerta-59215-47011-23317-30858.sbs
 0.0.0.0 www.allegrolokalnie.pl-offerta-72082-80280-80281-13312.sbs
 0.0.0.0 www.allegrolokalnie.pl-offerta-82930-82783-98723.sbs
 0.0.0.0 www.allegrolokalnie.pl-offerta-83083-80389-90223.sbs
@@ -90397,6 +90669,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.alzario-fintrixia.shop
 0.0.0.0 www.alzariofintrixia.shop
 0.0.0.0 www.alzavalia.net
+0.0.0.0 www.alzora-invyra-digital.pages.dev
 0.0.0.0 www.amanahcapitalai.digital
 0.0.0.0 www.amanoustduadic.space
 0.0.0.0 www.amaririnto.casa
@@ -90478,6 +90751,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.amzn-s-imervfjbs.s3.eu-north-1.amazonaws.com
 0.0.0.0 www.amzn-s-jlrgudvijf.s3.eu-north-1.amazonaws.com
 0.0.0.0 www.amzn-s-krfmkbvdsf.s3.eu-north-1.amazonaws.com
+0.0.0.0 www.amzn-s-lrmuvrbdf.s3.eu-north-1.amazonaws.com
 0.0.0.0 www.amzn-s-mrhvdusdfe.s3.eu-north-1.amazonaws.com
 0.0.0.0 www.amzview.13-68-191-14.cpanel.site
 0.0.0.0 www.anadolu-ai.org
@@ -90633,6 +90907,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.aqvebrut.site
 0.0.0.0 www.aqyron.shop
 0.0.0.0 www.ar-slidealoxiark.com
+0.0.0.0 www.arabepolyr.casa
 0.0.0.0 www.arakpaalalere.forum
 0.0.0.0 www.arakpaoalaikerol.forum
 0.0.0.0 www.aramcoamericainvest.digital
@@ -90793,6 +91068,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.astercapitex.org
 0.0.0.0 www.asterophic.casa
 0.0.0.0 www.asterplaud.casa
+0.0.0.0 www.astigammir.casa
 0.0.0.0 www.astorcapitalwick.digital
 0.0.0.0 www.astraaicapital-pro.pages.dev
 0.0.0.0 www.astragainlux.digital
@@ -91198,6 +91474,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.azovona.com
 0.0.0.0 www.azsxcty.bond
 0.0.0.0 www.aztecacapitaltech-com.pages.dev
+0.0.0.0 www.azureinvestmarksoftware-digital.pages.dev
 0.0.0.0 www.azurephinrezza.digital
 0.0.0.0 www.azurfinrezza.digital
 0.0.0.0 www.azwruz.skillviv.com
@@ -91411,6 +91688,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.benaughty.com
 0.0.0.0 www.beneaaggro.casa
 0.0.0.0 www.benefalder.casa
+0.0.0.0 www.benefamlir.casa
 0.0.0.0 www.beneficmapance.click
 0.0.0.0 www.beneforine.org
 0.0.0.0 www.beneko.com
@@ -91444,6 +91722,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.berriesandcoshop.shop
 0.0.0.0 www.berumi.shop
 0.0.0.0 www.beruttpyrt.weebly.com
+0.0.0.0 www.besalouleve.autos
 0.0.0.0 www.beserka.bond
 0.0.0.0 www.beshadisau.casa
 0.0.0.0 www.bessoninvestir.shop
@@ -91535,6 +91814,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.biomabaseb.casa
 0.0.0.0 www.bioslimin.pl
 0.0.0.0 www.biosynastr.casa
+0.0.0.0 www.bipenschoo.casa
 0.0.0.0 www.birchaccengtcart.shop
 0.0.0.0 www.birchcojrner.shop
 0.0.0.0 www.birchconsolejunit.shop
@@ -91925,6 +92205,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.borusan.pro
 0.0.0.0 www.borziron-ai.com
 0.0.0.0 www.boscoinvestenza.shop
+0.0.0.0 www.bosoniyjego.autos
 0.0.0.0 www.bosquerendorio.shop
 0.0.0.0 www.bosquerendoriosoft.click
 0.0.0.0 www.bosquevalorio.shop
@@ -92120,6 +92401,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.bruyerwealthaise-ia.com
 0.0.0.0 www.bruyerwealthaise.cfd
 0.0.0.0 www.bruyerwealthaise.click
+0.0.0.0 www.bruynejeffer91.wixsite.com
 0.0.0.0 www.brvntzk.bond
 0.0.0.0 www.brvstdz.bond
 0.0.0.0 www.brw-official.com
@@ -92186,6 +92468,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.btc-vexilly.digital
 0.0.0.0 www.btcadverant.click
 0.0.0.0 www.btcaldoricv394.net
+0.0.0.0 www.btcalturan.net
 0.0.0.0 www.btcambelis365-ai.com
 0.0.0.0 www.btcauno92-ai.net
 0.0.0.0 www.btcaurelly.com
@@ -92389,6 +92672,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.calderavision-ai.org
 0.0.0.0 www.calderavisionai.com
 0.0.0.0 www.calderavisionai.org
+0.0.0.0 www.caldoraedgeai.org
 0.0.0.0 www.caldoravirexon-click.pages.dev
 0.0.0.0 www.caldoravirexon.click
 0.0.0.0 www.caldoravirexon.digital
@@ -92504,6 +92788,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.captorveno.digital
 0.0.0.0 www.captorveno.it
 0.0.0.0 www.captraderki.net
+0.0.0.0 www.capyluitysa.autos
 0.0.0.0 www.carambaba.com
 0.0.0.0 www.caraminorg.casa
 0.0.0.0 www.cardine-crescivanta.net
@@ -92511,6 +92796,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.cardinemodevo-soft.digital
 0.0.0.0 www.cardinquota.digital
 0.0.0.0 www.carechiro.top
+0.0.0.0 www.caresoftware-digital.pages.dev
 0.0.0.0 www.caribpsych.casa
 0.0.0.0 www.carmine-brogue.shop
 0.0.0.0 www.carmine-caftan.shop
@@ -92582,6 +92868,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.ccc-discount.shop
 0.0.0.0 www.ccc-new-pl.shop
 0.0.0.0 www.ccc-shoe.shop
+0.0.0.0 www.ccc-sneakers.sale
 0.0.0.0 www.ccceuofficial.com
 0.0.0.0 www.ccjysxkecc.shop
 0.0.0.0 www.cconlineshop-bd.com
@@ -92599,6 +92886,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.cdaflix.pl
 0.0.0.0 www.cdfsrytgwk.digital
 0.0.0.0 www.cdpa.pl
+0.0.0.0 www.cdtgr.shop
 0.0.0.0 www.cechovordtechai-cz.com
 0.0.0.0 www.cedaraccefntstand.shop
 0.0.0.0 www.cedaraccegnttable.shop
@@ -92618,6 +92906,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.cefcu-web.com
 0.0.0.0 www.cefktl29.cfd
 0.0.0.0 www.cejupame.top
+0.0.0.0 www.cekityysedu.autos
 0.0.0.0 www.celadon-chopine.shop
 0.0.0.0 www.celadon-duffel.shop
 0.0.0.0 www.celadon-fustian.shop
@@ -92638,6 +92927,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.celovaire-arquenoux.com
 0.0.0.0 www.celovairearquenoux-fr.com
 0.0.0.0 www.celureane.pro
+0.0.0.0 www.cemawuugyji.autos
 0.0.0.0 www.cembrspett.casa
 0.0.0.0 www.cemenincar.casa
 0.0.0.0 www.ceneno.info
@@ -92649,12 +92939,16 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.centrbers.casa
 0.0.0.0 www.centrolinguisticorobert.com
 0.0.0.0 www.centroluksorion.com
+0.0.0.0 www.centrum24-pl.cc
+0.0.0.0 www.centrum24.cc
 0.0.0.0 www.centrum24.erstee.click
 0.0.0.0 www.centrum24.erstee.my
 0.0.0.0 www.centrum24.erstee.site
 0.0.0.0 www.centrum24.erstee.work
+0.0.0.0 www.centrum24.logowanie.website
 0.0.0.0 www.centrum24.logowanie.work
 0.0.0.0 www.centrum24.on-account.online
+0.0.0.0 www.centrum24.on-account.solutions
 0.0.0.0 www.centrum24.on-login.click
 0.0.0.0 www.centrum-aparatow-sluchowych.pl
 0.0.0.0 www.centrum-badan.pl
@@ -92736,6 +93030,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.chatgptsmart-skillgpt.digital
 0.0.0.0 www.chatprofitsystems.com
 0.0.0.0 www.chattelance-uk.net
+0.0.0.0 www.chbokow.dilkop.cc.cd
 0.0.0.0 www.chcksts.lat
 0.0.0.0 www.checking-status.online
 0.0.0.0 www.checkuple.top
@@ -92789,6 +93084,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.chvelcrypt0.it
 0.0.0.0 www.ciankunpordeliks.shop
 0.0.0.0 www.ciankunpordelikstech.pro
+0.0.0.0 www.ciankuntech-shop.pages.dev
 0.0.0.0 www.ciappsoupi.casa
 0.0.0.0 www.cicepyusuhy.autos
 0.0.0.0 www.cichyromans.pl
@@ -92818,6 +93114,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.cimovex.live
 0.0.0.0 www.cinderbrookaisle.shop
 0.0.0.0 www.cinderbrookcorner.shop
+0.0.0.0 www.cinderkestre.top
 0.0.0.0 www.cindermarble.top
 0.0.0.0 www.cineflix.pl
 0.0.0.0 www.cinemak.pl
@@ -92967,6 +93264,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.cloudberryon.com
 0.0.0.0 www.cloudcap.ink
 0.0.0.0 www.cloudfpixel.top
+0.0.0.0 www.cloudmail.sviluppo.host
 0.0.0.0 www.cloudnuroai.digital
 0.0.0.0 www.clounchomji.xyz
 0.0.0.0 www.cloverbmnench.shop
@@ -93138,6 +93436,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.console24pl.com
 0.0.0.0 www.consolepl.com
 0.0.0.0 www.consoleworld24.pl
+0.0.0.0 www.constnonre.casa
 0.0.0.0 www.consulting-services.digital
 0.0.0.0 www.conta-suspensa.vercel.app
 0.0.0.0 www.contact.e-mail-server.surf
@@ -93425,6 +93724,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.crypto-engine.pl
 0.0.0.0 www.crypto-invest-tech.shop
 0.0.0.0 www.crypto-nationapp.com
+0.0.0.0 www.crypto-robot.net
 0.0.0.0 www.cryptobankcapex2.pro
 0.0.0.0 www.cryptobankplatform.shop
 0.0.0.0 www.cryptobrokerscapitalinc.click
@@ -93532,6 +93832,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.cuveazr.cfd
 0.0.0.0 www.cuveazs.cfd
 0.0.0.0 www.cuwiud.shop
+0.0.0.0 www.cuxabyuwify.autos
 0.0.0.0 www.cvaseq.com
 0.0.0.0 www.cvcandy.serv00.net
 0.0.0.0 www.cvky20vcww.cfd
@@ -93549,6 +93850,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.cyanaastin.casa
 0.0.0.0 www.cyber-fuck.com
 0.0.0.0 www.cybersplay.com
+0.0.0.0 www.cydohoixuka.autos
 0.0.0.0 www.cydyt.shop
 0.0.0.0 www.cyfrovaturc.blog
 0.0.0.0 www.cyfrovaturc.cloud
@@ -93821,6 +94123,8 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.desidprost.casa
 0.0.0.0 www.designmeubless.com
 0.0.0.0 www.designsupplyfit.com
+0.0.0.0 www.desklcmp.shop
+0.0.0.0 www.deskunit.shop
 0.0.0.0 www.dessedigre.casa
 0.0.0.0 www.destinyabowser.shop
 0.0.0.0 www.destrade-ai.online
@@ -94064,6 +94368,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.diephandwoud.digital
 0.0.0.0 www.dietasekret.pl
 0.0.0.0 www.diffoaggom.casa
+0.0.0.0 www.difydaexypu.autos
 0.0.0.0 www.digimarkt.shop
 0.0.0.0 www.digital-provident.co
 0.0.0.0 www.digitalassets-app.digital
@@ -94087,6 +94392,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.diligtail.casa
 0.0.0.0 www.dilucautos.casa
 0.0.0.0 www.dimisincle.casa
+0.0.0.0 www.dimmerlamp.shop
 0.0.0.0 www.dinafalda.casa
 0.0.0.0 www.dinamanest.casa
 0.0.0.0 www.dinamica-montax.click
@@ -94117,7 +94423,9 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.dinunbranc.casa
 0.0.0.0 www.dinverimdenim.net
 0.0.0.0 www.diotrex.shop
+0.0.0.0 www.dipuwiutepa.autos
 0.0.0.0 www.directatrading.net
+0.0.0.0 www.directpatrimonor-digital.pages.dev
 0.0.0.0 www.directpatrimonor-engine-digital.pages.dev
 0.0.0.0 www.directpatrimonor-engine.digital
 0.0.0.0 www.directtopoferta.sbs
@@ -94158,13 +94466,16 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.disney-pluspoland.com
 0.0.0.0 www.disney-problemzabonamentem.com
 0.0.0.0 www.disney.polskapremium.com
+0.0.0.0 www.disney.przedluzeniesubskrypcji.com
 0.0.0.0 www.disney.tarjetasanitariaindividual.com
 0.0.0.0 www.disneyand.com
 0.0.0.0 www.disneyplus.skpravoved.ru
 0.0.0.0 www.disneypremiumpolska.com
+0.0.0.0 www.disobretro.casa
 0.0.0.0 www.disocunfad.casa
 0.0.0.0 www.disonideol.casa
 0.0.0.0 www.disonmoder.casa
+0.0.0.0 www.disorcentr.casa
 0.0.0.0 www.disosacier.casa
 0.0.0.0 www.dispeblend.casa
 0.0.0.0 www.disperiavv.casa
@@ -94632,6 +94943,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.dowalueso.com
 0.0.0.0 www.dowelfringe.shop
 0.0.0.0 www.dowgo4.lat
+0.0.0.0 www.downlcight.shop
 0.0.0.0 www.download6thnlpla16o3ie3wr1xusie88u8wmswjn.8ilsbvcr116p.workers.dev
 0.0.0.0 www.download.inboxace.com
 0.0.0.0 www.download.televisionfanatic.com
@@ -94794,6 +95106,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.dxvntzo.eu.cc
 0.0.0.0 www.dybrentetria.shop
 0.0.0.0 www.dybvekselheim.net
+0.0.0.0 www.dyjedyifuwu.autos
 0.0.0.0 www.dymarionkeldovax.pro
 0.0.0.0 www.dynami-korexis.cfd
 0.0.0.0 www.dynamic-trevionplatform.com
@@ -94810,6 +95123,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.dynathexis.shop
 0.0.0.0 www.dyskretna-randka.pl
 0.0.0.0 www.dyskretnemezatki.pl
+0.0.0.0 www.dywukeonehe.autos
 0.0.0.0 www.dz9913.live
 0.0.0.0 www.dzien-dobry24h.eu
 0.0.0.0 www.dziennik.warszawa.pl
@@ -94929,6 +95243,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.efthnxy.bond
 0.0.0.0 www.efthnzy.bond
 0.0.0.0 www.efygnvoglee.shop
+0.0.0.0 www.egghedenom.casa
 0.0.0.0 www.egocescara.casa
 0.0.0.0 www.eiche-kapivolt.click
 0.0.0.0 www.eikkapitveste-ai.net
@@ -95115,6 +95430,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.epargiance.digital
 0.0.0.0 www.epargiance.online
 0.0.0.0 www.epargiance.site
+0.0.0.0 www.epargne.click
 0.0.0.0 www.epargniture-ai.net
 0.0.0.0 www.epargniture-be.me
 0.0.0.0 www.epargniture.app
@@ -95161,6 +95477,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.equlumappai-br.online
 0.0.0.0 www.equlumappai.it
 0.0.0.0 www.equlumappai.sbs
+0.0.0.0 www.equlumplatform-digital.pages.dev
 0.0.0.0 www.ercovnt.bond
 0.0.0.0 www.erdeimarvova.pro
 0.0.0.0 www.erfonapex.pro
@@ -95188,6 +95505,8 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.erp.kapafoodsindia.com
 0.0.0.0 www.erst-group.com
 0.0.0.0 www.erste-compensation.info
+0.0.0.0 www.erste.centrum24-pl.cc
+0.0.0.0 www.erste.centrum24.cc
 0.0.0.0 www.erste.entregas.forum
 0.0.0.0 www.erstecompensation.info
 0.0.0.0 www.erstzgv.bond
@@ -95230,6 +95549,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.esonemanci.casa
 0.0.0.0 www.espoiromanytech.pro
 0.0.0.0 www.essencia-app.click
+0.0.0.0 www.essentials-polska.pl
 0.0.0.0 www.essor-compte-lis.blog
 0.0.0.0 www.essor-comptelis.net
 0.0.0.0 www.essor-rendalisance.net
@@ -95284,8 +95604,11 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.eu.zooplusclub.com
 0.0.0.0 www.eu.zoopluspet.com
 0.0.0.0 www.eublackdeals.org
+0.0.0.0 www.eucartly.shop
 0.0.0.0 www.eudobro.cc
+0.0.0.0 www.eulmire.com
 0.0.0.0 www.eunucniche.casa
+0.0.0.0 www.euolasad.shop
 0.0.0.0 www.euolliido.shop
 0.0.0.0 www.euolzsado.shop
 0.0.0.0 www.euosaldl.shop
@@ -95365,6 +95688,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.exactdegr.digital
 0.0.0.0 www.exactocreditant.pro
 0.0.0.0 www.exactocreditantplatform-com.pages.dev
+0.0.0.0 www.exaltpenta.casa
 0.0.0.0 www.examiuzzol.casa
 0.0.0.0 www.exaspsolle.casa
 0.0.0.0 www.excentral-int.com
@@ -95454,6 +95778,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.fancy-bonus-70ae.melessacarl763179gwwo16aa.workers.dev
 0.0.0.0 www.fancy-disk-ddda.joannesblankenshipvy6en-142.workers.dev
 0.0.0.0 www.fanoren-ki.com.de
+0.0.0.0 www.fardio.shop
 0.0.0.0 www.faredione.digital
 0.0.0.0 www.fargonixaipro.com
 0.0.0.0 www.farmcoveika.pro
@@ -95477,8 +95802,10 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.fastrenteskapet.digital
 0.0.0.0 www.fatdranmo.digital
 0.0.0.0 www.fathomtally.digital
+0.0.0.0 www.fatisfeder.casa
 0.0.0.0 www.fatsd0mian.cyou
 0.0.0.0 www.faturiq.com
+0.0.0.0 www.faucatpay.io.in
 0.0.0.0 www.fauvelisse.net
 0.0.0.0 www.fay5lk.animetrafficnet.pics
 0.0.0.0 www.fbautotrading.digital
@@ -95538,6 +95865,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.fermeinvestvale.shop
 0.0.0.0 www.fermevaleurect.shop
 0.0.0.0 www.fermpandrecht-tech.shop
+0.0.0.0 www.fernharven.shop
 0.0.0.0 www.fernhollowaisle.shop
 0.0.0.0 www.fernhollowcorner.shop
 0.0.0.0 www.fernhollowdepot.shop
@@ -95779,6 +96107,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.firecash.org
 0.0.0.0 www.firenulilikekaxevo.info
 0.0.0.0 www.firesidebox.shop
+0.0.0.0 www.firi-ai.com
 0.0.0.0 www.firme-mercaenzo.org
 0.0.0.0 www.firme-possanca.cfd
 0.0.0.0 www.firme-provecharia.online
@@ -95792,6 +96121,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.firmeza-contavega.com
 0.0.0.0 www.firmwealthgrove.shop
 0.0.0.0 www.firstabudhabibank.shop
+0.0.0.0 www.firulyumeti.autos
 0.0.0.0 www.firxzsn.eu.cc
 0.0.0.0 www.fis2.live
 0.0.0.0 www.fiscascene.casa
@@ -95851,6 +96181,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.flomzyra.shop
 0.0.0.0 www.flonskuklus.digital
 0.0.0.0 www.floordirekthome.shop
+0.0.0.0 www.floorplamp.shop
 0.0.0.0 www.florence.lat
 0.0.0.0 www.florezique.click
 0.0.0.0 www.florijnai.net
@@ -95902,6 +96233,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.fogalix.click
 0.0.0.0 www.fogalix.live
 0.0.0.0 www.fogsluiceway.com
+0.0.0.0 www.foldingrack.shop
 0.0.0.0 www.fomema.org
 0.0.0.0 www.fomenfari.casa
 0.0.0.0 www.fondalrenten.pro
@@ -96048,6 +96380,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.frank-tillanceor.net
 0.0.0.0 www.frank-tillanceor.online
 0.0.0.0 www.frankcasino-ai.com
+0.0.0.0 www.frankdepositvaleapp-digital.pages.dev
 0.0.0.0 www.frankdepositvaleapp-system.com
 0.0.0.0 www.frankmaturevance.net
 0.0.0.0 www.franktillanceor-au.com
@@ -96242,11 +96575,13 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.g2-ike2.netlify.app
 0.0.0.0 www.g2k8m4x.pics
 0.0.0.0 www.g4fjsn.top
+0.0.0.0 www.g4kins.com
 0.0.0.0 www.g8r2x5b.pics
 0.0.0.0 www.g8sj7a.lat
 0.0.0.0 www.g086w2.fovupurilife.info
 0.0.0.0 www.g-globalpraksen.org
 0.0.0.0 www.g-globalpraksensystem.com
+0.0.0.0 www.g-labstore.shop
 0.0.0.0 www.gabrelly-dinavery.net
 0.0.0.0 www.gabrelly-dinavery.site
 0.0.0.0 www.gabrielkruiz.shop
@@ -96346,8 +96681,10 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.gdfshgdshds.shop
 0.0.0.0 www.gdzieonline.pl
 0.0.0.0 www.gederalgovernment-ng.net
+0.0.0.0 www.gelaleexuvi.autos
 0.0.0.0 www.geld-ryvox-tech.digital
 0.0.0.0 www.geldbotai-tech.pro
+0.0.0.0 www.geldix-ai-digital.pages.dev
 0.0.0.0 www.geldoriofin.digital
 0.0.0.0 www.geldrixsurge.click
 0.0.0.0 www.geldronai.net
@@ -96372,6 +96709,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.gentlecurl.shop
 0.0.0.0 www.genvixtradev96.click
 0.0.0.0 www.geognsilur.casa
+0.0.0.0 www.geografiaconlospies.com
 0.0.0.0 www.georgexio-pro.pages.dev
 0.0.0.0 www.georgexio.pro
 0.0.0.0 www.geranexnode.net
@@ -96384,6 +96722,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.gestion-colocanza.shop
 0.0.0.0 www.gestionale.musikfactory.it
 0.0.0.0 www.gestioncolocanza.click
+0.0.0.0 www.gestioutfi.casa
 0.0.0.0 www.get-derila.com
 0.0.0.0 www.get.deliveryroad.sa
 0.0.0.0 www.get.successpath.ai
@@ -96487,6 +96826,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.giyuwizatike.shop
 0.0.0.0 www.gladiator-2.company.site
 0.0.0.0 www.glandhyper.casa
+0.0.0.0 www.glennasorrells.shop
 0.0.0.0 www.glimpt-trade.pro
 0.0.0.0 www.glimpttrade.pro
 0.0.0.0 www.global-investi.com
@@ -96498,6 +96838,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.globaltransactfx.digital
 0.0.0.0 www.globaltransactfx.net
 0.0.0.0 www.gloraxaurven.shop
+0.0.0.0 www.gloriasser.casa
 0.0.0.0 www.glosstandard.rest
 0.0.0.0 www.glossy-tide-k358tjj.shipstatic.com
 0.0.0.0 www.glow-fleet.com
@@ -96587,6 +96928,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.goudloai-signalen.pro
 0.0.0.0 www.goudloai-signalen.xyz
 0.0.0.0 www.gov-pl.cc
+0.0.0.0 www.gov.mobywatel.net
 0.0.0.0 www.govasd.top
 0.0.0.0 www.govasf.top
 0.0.0.0 www.govast.top
@@ -96694,6 +97036,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.grovehnook.shop
 0.0.0.0 www.grovehperch.shop
 0.0.0.0 www.grovenojok.shop
+0.0.0.0 www.grovestagnd.shop
 0.0.0.0 www.grovestion.company
 0.0.0.0 www.grovethable.shop
 0.0.0.0 www.growthproreach.click
@@ -96789,6 +97132,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.halkfinance.shop
 0.0.0.0 www.hallaran-ai.com
 0.0.0.0 www.hallwaytray.shop
+0.0.0.0 www.haltrovex-app-xyz.pages.dev
 0.0.0.0 www.halvorgewinnki.net
 0.0.0.0 www.halyrixai-digital.pages.dev
 0.0.0.0 www.halyrixai-system.com
@@ -96819,6 +97163,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.harborcairn.com
 0.0.0.0 www.harbordtable.shop
 0.0.0.0 www.harborsdtand.shop
+0.0.0.0 www.harborvale.net
 0.0.0.0 www.harlvexonqystralixsolution.pro
 0.0.0.0 www.harmexfondene.shop
 0.0.0.0 www.hartydesign.com
@@ -96833,6 +97178,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.hasphem.shop
 0.0.0.0 www.haspmetope.shop
 0.0.0.0 www.hathercirnyqo.pro
+0.0.0.0 www.hatment.shop
 0.0.0.0 www.haulvec.shop
 0.0.0.0 www.haustsopra.casa
 0.0.0.0 www.haut-prosperon.digital
@@ -96968,6 +97314,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.hilltopcurl.shop
 0.0.0.0 www.hillyard.shop
 0.0.0.0 www.hilygyuhewi.autos
+0.0.0.0 www.himelsolution-shop.pages.dev
 0.0.0.0 www.himiropekiri.click
 0.0.0.0 www.hincore.info
 0.0.0.0 www.hindumpd.top
@@ -97016,6 +97363,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.holmerveldai.click
 0.0.0.0 www.holmerveldai.net
 0.0.0.0 www.holsmal-konta.com
+0.0.0.0 www.home-logowanie-pl.mjstravelconnection.com
 0.0.0.0 www.home-poczta.seriessigns.com
 0.0.0.0 www.home-webmail-pl.seriessigns.com
 0.0.0.0 www.home.verclimendo.com
@@ -97040,6 +97388,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.honeybrookdepot.shop
 0.0.0.0 www.honeyhstand.shop
 0.0.0.0 www.honeypgerch.shop
+0.0.0.0 www.honeytfable.shop
 0.0.0.0 www.honorstore-tech.shop
 0.0.0.0 www.hookupers.com
 0.0.0.0 www.hope-drawing.3comma.top
@@ -97082,6 +97431,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.house-brand.shop
 0.0.0.0 www.houseofcb.pl
 0.0.0.0 www.howe-icker.shop
+0.0.0.0 www.hoydedexnex-xyz.pages.dev
 0.0.0.0 www.hoyinvexa-software.pro
 0.0.0.0 www.hq4aus.casa
 0.0.0.0 www.hreazxn.bond
@@ -97224,6 +97574,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.id-rbjh6ghf3j.rest
 0.0.0.0 www.id-tbdh4kf9.rest
 0.0.0.0 www.id-vjfh8fh2f.rest
+0.0.0.0 www.id.mobywatel.net
 0.0.0.0 www.idahleforgucc.pro
 0.0.0.0 www.idcjwdhh.shop
 0.0.0.0 www.ideisfini.casa
@@ -97237,6 +97588,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.ifexcapital.digital
 0.0.0.0 www.ifilmyonline.com.pl
 0.0.0.0 www.ifoduraleny.pro
+0.0.0.0 www.igielka-atelier.pl
 0.0.0.0 www.igienpatho.casa
 0.0.0.0 www.iglero.com
 0.0.0.0 www.iglicahossaris.net
@@ -97340,6 +97692,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.impagorbit.casa
 0.0.0.0 www.impalchink.casa
 0.0.0.0 www.imparcleat.casa
+0.0.0.0 www.impazlalle.casa
 0.0.0.0 www.impecbondm.casa
 0.0.0.0 www.imperial-capital.org
 0.0.0.0 www.imperio-vectorgpt.com
@@ -97360,6 +97713,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.inattafter.casa
 0.0.0.0 www.inbodswor.casa
 0.0.0.0 www.incacprofo.casa
+0.0.0.0 www.incaptrita.casa
 0.0.0.0 www.incardevol.casa
 0.0.0.0 www.incarnadine-purlin.shop
 0.0.0.0 www.incarnadine-soffit.shop
@@ -97374,11 +97728,14 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.inceptial.com
 0.0.0.0 www.inceyder.weebly.com
 0.0.0.0 www.incheck7492.com
+0.0.0.0 www.incigrimpe.casa
+0.0.0.0 www.incipscara.casa
 0.0.0.0 www.inciuinfer.casa
 0.0.0.0 www.incliincin.casa
 0.0.0.0 www.incomdelto.casa
 0.0.0.0 www.incompreva.casa
 0.0.0.0 www.incomvaleai.org
+0.0.0.0 www.incrudiple.casa
 0.0.0.0 www.incrusopra.casa
 0.0.0.0 www.incruunput.casa
 0.0.0.0 www.inculrinco.casa
@@ -97451,6 +97808,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.ingabunfro.casa
 0.0.0.0 www.inghianglo.casa
 0.0.0.0 www.ingobintoz.casa
+0.0.0.0 www.ingoldisaf.casa
 0.0.0.0 www.ingoztisso.casa
 0.0.0.0 www.ingrastire.casa
 0.0.0.0 www.ingratorme.casa
@@ -97468,6 +97826,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.innovaprogress.pro
 0.0.0.0 www.innovatefuture.surf
 0.0.0.0 www.innovateway.digital
+0.0.0.0 www.innoverus.net
 0.0.0.0 www.innovestx.digital
 0.0.0.0 www.inoccunapp.casa
 0.0.0.0 www.inocuintri.casa
@@ -97601,6 +97960,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.invalcrona.casa
 0.0.0.0 www.invanricad.casa
 0.0.0.0 www.invegtartu.net
+0.0.0.0 www.inventum-nl.shop
 0.0.0.0 www.inveralianza-ai.com
 0.0.0.0 www.inveralianza-digital.pages.dev
 0.0.0.0 www.invernova-es.net
@@ -97634,6 +97994,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.investment-plattform.click
 0.0.0.0 www.investment-program.com
 0.0.0.0 www.investmentfondstech.click
+0.0.0.0 www.investorscentre.net
 0.0.0.0 www.investovanie.club
 0.0.0.0 www.investrent.click
 0.0.0.0 www.investridge-ai-au.net
@@ -97750,6 +98111,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.ivlapo-xr-platform.com
 0.0.0.0 www.ivlapo-xrplatform.com
 0.0.0.0 www.ivlapoxrplatformia.com
+0.0.0.0 www.ivlask.shop
 0.0.0.0 www.ivory-kapitmoor.org
 0.0.0.0 www.ivoryandjade.vip
 0.0.0.0 www.ivorycourtyard.vip
@@ -97792,6 +98154,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.jaenamaz.contrivermate.com
 0.0.0.0 www.jaiuymeschri.shop
 0.0.0.0 www.jaiwoaprai.space
+0.0.0.0 www.jajejuuzova.autos
 0.0.0.0 www.jajeweve.top
 0.0.0.0 www.jak-oceniasz.pl
 0.0.0.0 www.jakotako.is-best.net
@@ -97834,6 +98197,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.jdsfa.shop
 0.0.0.0 www.je881.lat
 0.0.0.0 www.jedwabnyzapach.store
+0.0.0.0 www.jefferyabartley.shop
 0.0.0.0 www.jefferyacritchlow.shop
 0.0.0.0 www.jegrzniaswit.pro
 0.0.0.0 www.jellycat-polska.com
@@ -97864,10 +98228,12 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.jiqingla.com
 0.0.0.0 www.jitujen.digital
 0.0.0.0 www.jjbkjil.com
+0.0.0.0 www.jjyyqx.shop
 0.0.0.0 www.jkgjutj.9oe087ru.lol
 0.0.0.0 www.jkgri43lef.lat
 0.0.0.0 www.jlknght.bond
 0.0.0.0 www.jmpcapitals.io
+0.0.0.0 www.jnbva.dilkop.cc.cd
 0.0.0.0 www.jnews5.com
 0.0.0.0 www.joaiakapaiker.com
 0.0.0.0 www.joauizokaikaz.forum
@@ -97879,6 +98245,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.jolly-disk-6aec.tamicho740472gwx3s2xr-b17.workers.dev
 0.0.0.0 www.jolly-salad-cb97.joleenhawkins740823gwu2muhp-118.workers.dev
 0.0.0.0 www.jolly-surf-539d.earthahalcomb741220gwprlj3c-600.workers.dev
+0.0.0.0 www.jonyloiqopu.autos
 0.0.0.0 www.joocasino31.com
 0.0.0.0 www.joribelamyr.com
 0.0.0.0 www.joriloraloledar.com
@@ -97913,6 +98280,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.jshcbwg.com
 0.0.0.0 www.jtjrwewsa.my.id
 0.0.0.0 www.jtyla.live
+0.0.0.0 www.julaqainyzo.autos
 0.0.0.0 www.julianhospacademy.cakedefi.com
 0.0.0.0 www.jumiryxai-shop.pages.dev
 0.0.0.0 www.jumiryxai.click
@@ -97961,9 +98329,11 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.juzavor.sbs
 0.0.0.0 www.jvqxzma.top
 0.0.0.0 www.jwcifctr.shop
+0.0.0.0 www.jydywuapegi.autos
 0.0.0.0 www.jyfadwv.com
 0.0.0.0 www.jynelirakiromer.com
 0.0.0.0 www.jynqqpbkvqsac.shop
+0.0.0.0 www.jysk-2027sale.top
 0.0.0.0 www.jysk-deal.shop
 0.0.0.0 www.jysk-pl-online.shop
 0.0.0.0 www.jysk.demargo-mkkkk.sbs
@@ -98048,6 +98418,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.kapitrenvex-nl.site
 0.0.0.0 www.kapitwaard.click
 0.0.0.0 www.kappatur.shop
+0.0.0.0 www.kapwecs-pro.pages.dev
 0.0.0.0 www.karencupp.com
 0.0.0.0 www.karenuvo-ch.site
 0.0.0.0 www.karenuvo-es.com
@@ -98085,6 +98456,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.kavorelvane.com
 0.0.0.0 www.kavreth.shop
 0.0.0.0 www.kaweled.top
+0.0.0.0 www.kawudyopafy.autos
 0.0.0.0 www.kayafluxrow-sbs.pages.dev
 0.0.0.0 www.kayelfondance.net
 0.0.0.0 www.kayit-oi.live
@@ -98124,6 +98496,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.keepstewary.xyz
 0.0.0.0 www.keerieaste.casa
 0.0.0.0 www.kefalidraxa.pro
+0.0.0.0 www.kehapeocuzu.autos
 0.0.0.0 www.kejedola.top
 0.0.0.0 www.kejojo.space
 0.0.0.0 www.kekidane.digital
@@ -98263,6 +98636,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.klarofonds-ai.top
 0.0.0.0 www.klarofonds.com
 0.0.0.0 www.klarofondstech.pro
+0.0.0.0 www.klartech-shop.pages.dev
 0.0.0.0 www.klarvermento.click
 0.0.0.0 www.klarvermogen.click
 0.0.0.0 www.klarvermowald.digital
@@ -98294,6 +98668,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.koamaw.shop
 0.0.0.0 www.koanakakaikerie.forum
 0.0.0.0 www.koar01.lat
+0.0.0.0 www.koceliprojesi.click
 0.0.0.0 www.kocfinanc.pro
 0.0.0.0 www.kocham-cie.c0.pl
 0.0.0.0 www.kocholding-app.digital
@@ -98335,6 +98710,8 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.kontosobistebnnppribas.shop
 0.0.0.0 www.kontowppl.my
 0.0.0.0 www.kontozazero.digital
+0.0.0.0 www.kontrolastosowin.club
+0.0.0.0 www.kookaflare.net
 0.0.0.0 www.koopon.pl
 0.0.0.0 www.kopalniadrowipol.sbs
 0.0.0.0 www.koprzywiankahejnal.pro
@@ -98432,6 +98809,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.kunatrade.digital
 0.0.0.0 www.kundensupport-info.de
 0.0.0.0 www.kundensupport-mein.de
+0.0.0.0 www.kunyjeibumu.autos
 0.0.0.0 www.kup271.click
 0.0.0.0 www.kup.allegro-lokalni.pl
 0.0.0.0 www.kupione24.lat
@@ -98493,6 +98871,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.lacrecencia.online
 0.0.0.0 www.lacrecencia.org
 0.0.0.0 www.lacrecencia.shop
+0.0.0.0 www.lacrisopra.casa
 0.0.0.0 www.lactiadvis.casa
 0.0.0.0 www.lading-rendewoud-ai.com
 0.0.0.0 www.lading-rendewoud-be.net
@@ -98761,6 +99140,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.leztruvin-platform.com
 0.0.0.0 www.leztruvinopinions.com
 0.0.0.0 www.leztruvinopinions.pro
+0.0.0.0 www.leztruvinresena.shop
 0.0.0.0 www.leztruvintradingapp-digital.pages.dev
 0.0.0.0 www.lfkocll.eu.cc
 0.0.0.0 www.lfkocpp.eu.cc
@@ -98773,6 +99153,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.liardinesoftware.digital
 0.0.0.0 www.libera-garanera.digital
 0.0.0.0 www.libera-garanra.shop
+0.0.0.0 www.liberascudorio-xyz.pages.dev
 0.0.0.0 www.liberdade-agora.com
 0.0.0.0 www.liberdade-agora.net
 0.0.0.0 www.liberdadeagora.win
@@ -98812,6 +99193,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.lihuancapital.shop
 0.0.0.0 www.lihuanliuzi.club
 0.0.0.0 www.liidrqurodvp.shop
+0.0.0.0 www.likelspand.casa
 0.0.0.0 www.likidite-kur-ai.net
 0.0.0.0 www.likidite-kur-official.net
 0.0.0.0 www.likiditekur-tr.com
@@ -98982,12 +99364,14 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.login-4aeyi6cao06ne.azurewebsites.net
 0.0.0.0 www.login-easypark-app.stackstaging.com
 0.0.0.0 www.login-wp-konto.wasmer.app
+0.0.0.0 www.login.centrum24-pl.cc
 0.0.0.0 www.loginserverstate.orders-prime.pro
 0.0.0.0 www.logistykd.eu.cc
 0.0.0.0 www.logistyks.eu.cc
 0.0.0.0 www.logitech-pl.com
 0.0.0.0 www.logitech-polska.com.pl
 0.0.0.0 www.logitech-polska.pl
+0.0.0.0 www.logow-anie.work
 0.0.0.0 www.logowanie-epuap-gov-com.com
 0.0.0.0 www.logowaniee-epap-gov-com.com
 0.0.0.0 www.logowaniee-epap-gov.com
@@ -99040,6 +99424,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.lorncreditvale-ng.online
 0.0.0.0 www.lorncreditvale.pro
 0.0.0.0 www.lornextrade.click
+0.0.0.0 www.lornumerique.click
 0.0.0.0 www.lorrascalt.casa
 0.0.0.0 www.lorventorassium.digital
 0.0.0.0 www.lorvexian.shop
@@ -99163,6 +99548,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.lucrum-intellectum.com
 0.0.0.0 www.lucrumintellectum.digital
 0.0.0.0 www.lucvagyonvar-digital.pages.dev
+0.0.0.0 www.lucykyahyne.autos
 0.0.0.0 www.lueur-placange-ai-platform.com
 0.0.0.0 www.lueurplacange.net
 0.0.0.0 www.luggagestores.shop
@@ -99204,6 +99590,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.lumezance.net
 0.0.0.0 www.lumiaalpha.digital
 0.0.0.0 www.lumiant-quant.net
+0.0.0.0 www.lumiertech-shop.pages.dev
 0.0.0.0 www.luminadeco.live
 0.0.0.0 www.luminar-estrategias.com
 0.0.0.0 www.luminary-ai.cc
@@ -99305,6 +99692,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.lysvaerdiance-invst.com
 0.0.0.0 www.lysvaerdiance.com
 0.0.0.0 www.lysvardiance.net
+0.0.0.0 www.lywabiyhazo.autos
 0.0.0.0 www.lzbwepa.top
 0.0.0.0 www.lzplatform.pro
 0.0.0.0 www.lzrtsvy.bond
@@ -99390,6 +99778,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.mambon.pl
 0.0.0.0 www.mammoinorr.casa
 0.0.0.0 www.mammutshop.top
+0.0.0.0 www.manageaccntswnsdg9lksd.webappahnsdg9jo3jsfdh3sdg.cc.cd
 0.0.0.0 www.managewebapapnsdgy9o2sdg.webapaphsdg89y39osdhg3.cc.cd
 0.0.0.0 www.managewebappansdg90u3sdg.webappansd90gyulksdg.cc.cd
 0.0.0.0 www.managirate.casa
@@ -99486,6 +99875,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.mawercapital.com
 0.0.0.0 www.maxbluedepot.shop
 0.0.0.0 www.maxitrade.com
+0.0.0.0 www.maxoqyapawa.autos
 0.0.0.0 www.mb-investment.pro
 0.0.0.0 www.mbank-app.click
 0.0.0.0 www.mbank-nl.top
@@ -99497,6 +99887,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.mebfilles.com
 0.0.0.0 www.mebleoutlet.terminalxil.com
 0.0.0.0 www.meblo-branie.com
+0.0.0.0 www.mecacayjyte.autos
 0.0.0.0 www.mechaonik.nsx.pl
 0.0.0.0 www.mechastore.com.pl
 0.0.0.0 www.medfiies.com
@@ -99739,6 +100130,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.mirtofondavale.digital
 0.0.0.0 www.misanancho.casa
 0.0.0.0 www.misavinfin.casa
+0.0.0.0 www.miscoraddr.casa
 0.0.0.0 www.misderipro.casa
 0.0.0.0 www.misjonarzetrzciel.pl
 0.0.0.0 www.mismaimbel.casa
@@ -99749,6 +100141,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.misuqyewefe.autos
 0.0.0.0 www.mita-atsuko.com
 0.0.0.0 www.mitinipl.com
+0.0.0.0 www.mitisuegado.autos
 0.0.0.0 www.mitomacoun.casa
 0.0.0.0 www.mitririfum.casa
 0.0.0.0 www.mixaloaimax.com
@@ -99768,6 +100161,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.mobiplay.pl
 0.0.0.0 www.mobiwin.pl
 0.0.0.0 www.mobsfun.com
+0.0.0.0 www.mobywatel.net
 0.0.0.0 www.mocno-fondrecht.online
 0.0.0.0 www.modaitankw.casa
 0.0.0.0 www.model-exorex100.com
@@ -99840,6 +100234,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.monet-pevnov-cz.org
 0.0.0.0 www.monet-pevnov.org
 0.0.0.0 www.monetalgeran.pro
+0.0.0.0 www.monetimboz.casa
 0.0.0.0 www.monetixai.top
 0.0.0.0 www.monetorb.com
 0.0.0.0 www.monetura-ai.com
@@ -99856,6 +100251,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.monitunicl.casa
 0.0.0.0 www.monnaripl.shop
 0.0.0.0 www.monocskept.casa
+0.0.0.0 www.monodnumer.casa
 0.0.0.0 www.monolbetea.casa
 0.0.0.0 www.monopo.top
 0.0.0.0 www.monoviack.site
@@ -100060,6 +100456,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.mylegacyalphagpt.com
 0.0.0.0 www.mylegacyalphagpt.net
 0.0.0.0 www.mylegacyalphagpt.org
+0.0.0.0 www.mylihiaqisy.autos
 0.0.0.0 www.mylucernaedge-gpt.com
 0.0.0.0 www.mylucernaedge-gpt.org
 0.0.0.0 www.mylucernaedgegpt.com
@@ -100228,6 +100625,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.negatoneri.casa
 0.0.0.0 www.negociacaoia.click
 0.0.0.0 www.negocianteai.digital
+0.0.0.0 www.negociantesystem-shop.pages.dev
 0.0.0.0 www.negoziatura-it.org
 0.0.0.0 www.negoziatura.pro
 0.0.0.0 www.negoziaturasystem.shop
@@ -100254,6 +100652,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.neratoshiku.digital
 0.0.0.0 www.nerdynator-ai.com
 0.0.0.0 www.nerdynatorv2.net
+0.0.0.0 www.neregconst.casa
 0.0.0.0 www.neronixexilo8.click
 0.0.0.0 www.ners4.f4v7k2x.pics
 0.0.0.0 www.nersi-ai.com
@@ -100270,6 +100669,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.nestorcapital.online
 0.0.0.0 www.nestwooddhome.shop
 0.0.0.0 www.nestwoodgfurnish.shop
+0.0.0.0 www.net-actifvillepro-xyz.pages.dev
 0.0.0.0 www.net-rowdex.com
 0.0.0.0 www.netactifville.shop
 0.0.0.0 www.netcoveary.pro
@@ -100317,6 +100717,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.nevrozigza.casa
 0.0.0.0 www.newaiplatform.net
 0.0.0.0 www.newelsmock.shop
+0.0.0.0 www.newline-au.site
 0.0.0.0 www.news.portaldasonline.info
 0.0.0.0 www.news.temid.info
 0.0.0.0 www.newspherenet.com
@@ -100417,6 +100818,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.nicebonusbooi7.com
 0.0.0.0 www.niceway-system.click
 0.0.0.0 www.nicholasbpetrarca.shop
+0.0.0.0 www.nicoddialo.casa
 0.0.0.0 www.nidazornica.info
 0.0.0.0 www.nidio-rendomio.live
 0.0.0.0 www.nidio-rendomio.online
@@ -100518,6 +100920,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.noncupermi.casa
 0.0.0.0 www.nondeserba.casa
 0.0.0.0 www.nondobagor.casa
+0.0.0.0 www.nonprincar.casa
 0.0.0.0 www.nonstopvideos.pl
 0.0.0.0 www.nonthanten.casa
 0.0.0.0 www.nontrargui.casa
@@ -100718,6 +101121,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.npgxkrd.top
 0.0.0.0 www.npiofrpfuqa.digital
 0.0.0.0 www.nqjtqrvq.shop
+0.0.0.0 www.nqyjm.com
 0.0.0.0 www.nr3nwr.noravelixtra.online
 0.0.0.0 www.nr-23935793473294558.sbs
 0.0.0.0 www.nr-2393579344473294558.sbs
@@ -100731,6 +101135,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.nrsdfgt.bond
 0.0.0.0 www.nrsdfvt.bond
 0.0.0.0 www.nrstzky.sbs
+0.0.0.0 www.nsalai.com
 0.0.0.0 www.nsdtrzx.bond
 0.0.0.0 www.nsolvixcloud.com
 0.0.0.0 www.nstfghr.bond
@@ -100932,6 +101337,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.oferta-4372.sbs
 0.0.0.0 www.oferta-4380.sbs
 0.0.0.0 www.oferta-4829.sbs
+0.0.0.0 www.oferta-4917.sbs
 0.0.0.0 www.oferta-5918.sbs
 0.0.0.0 www.oferta-6472.sbs
 0.0.0.0 www.oferta-6812.sbs
@@ -101489,6 +101895,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.olx.pl-oferta-playstation-5-slim.cfd
 0.0.0.0 www.olx.pl-oferta-zakupteraz56125.shop
 0.0.0.0 www.olx.pl-offer5768.shop
+0.0.0.0 www.olx.pl-offerta-59215-47011-23317-30858.sbs
 0.0.0.0 www.olx.pl-offerta-72082-80280-80281-13312.sbs
 0.0.0.0 www.olx.pl-offerta-82930-82783-98723.sbs
 0.0.0.0 www.olx.pl-offerta-83083-80389-90223.sbs
@@ -101630,6 +102037,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.olx.wo92100.sbs
 0.0.0.0 www.olx.wolozego.lat
 0.0.0.0 www.olx.wsswsws.sbs
+0.0.0.0 www.olx.xcvziaois.shop
 0.0.0.0 www.olx.ywsyws.cfd
 0.0.0.0 www.olx.z1mowe-okazj394304.top
 0.0.0.0 www.olx.zamow-id985234.cfd
@@ -101713,9 +102121,11 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.onsernonesegnale.top
 0.0.0.0 www.ontlteles.net
 0.0.0.0 www.onway24.lat
+0.0.0.0 www.onyxdrift.top
 0.0.0.0 www.ooe.relo999.com
 0.0.0.0 www.oofeta-584385.sbs
 0.0.0.0 www.oostrijlai.net
+0.0.0.0 www.opaciscunn.casa
 0.0.0.0 www.opalinefieldaisle.shop
 0.0.0.0 www.opalinefielddepot.shop
 0.0.0.0 www.opalinefieldshelf.shop
@@ -101937,6 +102347,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.otrzymaj.online
 0.0.0.0 www.ottavdeute.casa
 0.0.0.0 www.otterparadox.com
+0.0.0.0 www.ottimaitaliaai.digital
 0.0.0.0 www.ottomanexportco.com
 0.0.0.0 www.ottonliser.casa
 0.0.0.0 www.otulena.com
@@ -102205,6 +102616,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.pedatdiffi.casa
 0.0.0.0 www.peddlatrag.casa
 0.0.0.0 www.peg0t.lat
+0.0.0.0 www.pegahuowawu.autos
 0.0.0.0 www.pegajtoctatrue.shop
 0.0.0.0 www.peil-groeiendaat.net
 0.0.0.0 www.peilgroeiendaat.digital
@@ -102222,6 +102634,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.pellerioai.org
 0.0.0.0 www.pellet-holtz.pl
 0.0.0.0 www.pelnorast.uk
+0.0.0.0 www.peluxivopiniones.pro
 0.0.0.0 www.peluxivresena.pro
 0.0.0.0 www.pemex-invest.net
 0.0.0.0 www.pemex.digital
@@ -102426,12 +102839,14 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.pi-857878125.lat
 0.0.0.0 www.pi-zamowienie135135.cfd
 0.0.0.0 www.piagguggis.casa
+0.0.0.0 www.piangwhale.casa
 0.0.0.0 www.pianificazionefinanziaria.click
 0.0.0.0 www.piastpatrol.pl
 0.0.0.0 www.piastriaff.casa
 0.0.0.0 www.piatoraggr.casa
 0.0.0.0 www.piccoguadienza.digital
 0.0.0.0 www.picloshop.shop
+0.0.0.0 www.picnobisto.casa
 0.0.0.0 www.pico-lucrenca-br.net
 0.0.0.0 www.pictetch.digital
 0.0.0.0 www.pictureplay.store
@@ -102454,6 +102869,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.pijlerrendemio.pro
 0.0.0.0 www.pikaczywpolsce.shop
 0.0.0.0 www.pikantneprzygody.com
+0.0.0.0 www.pilejeagiqe.autos
 0.0.0.0 www.pilicaglos.top
 0.0.0.0 www.pilicaszlak.top
 0.0.0.0 www.pilier-finward.shop
@@ -102533,6 +102949,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.pixum-ai-software-digital.pages.dev
 0.0.0.0 www.pixum-ai.org
 0.0.0.0 www.pizzirelat.casa
+0.0.0.0 www.pizzoautod.casa
 0.0.0.0 www.pjlskabitradexengine.pro
 0.0.0.0 www.pko-bank-poland-casino-legal-play-market.lucky-stors-premium.net
 0.0.0.0 www.pko-bank-poland.bonus-stores-games.net
@@ -102540,6 +102957,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.pko-poland-legal-casino.bonus-stores-games.com
 0.0.0.0 www.pko-poland-legal-casino.play-plinko-apps.com
 0.0.0.0 www.pko-poland.play-bananza.net
+0.0.0.0 www.pkobp-pl.surge.sh
 0.0.0.0 www.pl24-przedmiot-xca-saz.top
 0.0.0.0 www.pl9204.sbs
 0.0.0.0 www.pl46954.top
@@ -102578,6 +102996,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.pl-727494.cfd
 0.0.0.0 www.pl-840027.cfd
 0.0.0.0 www.pl-897124.cfd
+0.0.0.0 www.pl-0939833.icu
 0.0.0.0 www.pl-1020767.icu
 0.0.0.0 www.pl-1782634a6.sbs
 0.0.0.0 www.pl-2345089a.sbs
@@ -102645,6 +103064,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.pl-dowod.online
 0.0.0.0 www.pl-dsrview.info
 0.0.0.0 www.pl-e6312d51-42fd-4d35-8887-dbf24188af8c.pulsbiznesu.app
+0.0.0.0 www.pl-erste.logow-anie.work
 0.0.0.0 www.pl-goodpremiumbuy893683.sbs
 0.0.0.0 www.pl-h837fnsdf234sdf.com
 0.0.0.0 www.pl-hotkeydigital7957924.sbs
@@ -102704,6 +103124,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.pl-oferta847583.sbs
 0.0.0.0 www.pl-oferta872142.sbs
 0.0.0.0 www.pl-oferta891505.cfd
+0.0.0.0 www.pl-oferta914896.cfd
 0.0.0.0 www.pl-oferta918962.icu
 0.0.0.0 www.pl-oferta919623.cfd
 0.0.0.0 www.pl-oferta1069277.cfd
@@ -102729,8 +103150,10 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.pl-oferta90196206.icu
 0.0.0.0 www.pl-oferta91063360.icu
 0.0.0.0 www.pl-oferta91301676.icu
+0.0.0.0 www.pl-oferta91330672.icu
 0.0.0.0 www.pl-oferta091962230.icu
 0.0.0.0 www.pl-oferta98186035.icu
+0.0.0.0 www.pl-oferta98196632.icu
 0.0.0.0 www.pl-oferta123068202.icu
 0.0.0.0 www.pl-oferta748349020.shop
 0.0.0.0 www.pl-oferta789638784.cfd
@@ -103051,6 +103474,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.pogotowie-24h.org.pl
 0.0.0.0 www.pointdriver.click
 0.0.0.0 www.pointdriver.one
+0.0.0.0 www.pointegaranialplateforme.digital
 0.0.0.0 www.pokochajmy.pl
 0.0.0.0 www.pol-mat.pl
 0.0.0.0 www.polanatrex.digital
@@ -103230,7 +103654,9 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.praxivor.online
 0.0.0.0 www.prcieuxlumerion.digital
 0.0.0.0 www.prcisactifcittech.com
+0.0.0.0 www.preadporch.casa
 0.0.0.0 www.precieuxvalexor-system.com
+0.0.0.0 www.precis-actifcitesolution-com.pages.dev
 0.0.0.0 www.precisactifcite.club
 0.0.0.0 www.precisactifcite.digital
 0.0.0.0 www.precosbiob.casa
@@ -103389,6 +103815,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.professional-monetization-manager.vercel.app
 0.0.0.0 www.professionalnyy-treyding.click
 0.0.0.0 www.professionellesinvestment-system.digital
+0.0.0.0 www.proffadsor.casa
 0.0.0.0 www.profile.inclusive.click
 0.0.0.0 www.profilrandka.pl
 0.0.0.0 www.profit-trader.shop
@@ -103468,6 +103895,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.propegrass.casa
 0.0.0.0 www.propromoting.online
 0.0.0.0 www.propuregua.casa
+0.0.0.0 www.prorogeance-ai.com
 0.0.0.0 www.proscallig.casa
 0.0.0.0 www.proscgrand.casa
 0.0.0.0 www.prosnazew.pro
@@ -103527,6 +103955,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.prumoquinhenca-pt.org
 0.0.0.0 www.prumoquinhenca.digital
 0.0.0.0 www.pruszkow2019.pl
+0.0.0.0 www.przedluzeniesubskrypcji.com
 0.0.0.0 www.przemek.sbs
 0.0.0.0 www.przepismix.pl
 0.0.0.0 www.przesylka.dostawa.cc
@@ -103551,6 +103980,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.ptwrdz.live
 0.0.0.0 www.pub-29731a5e8d59427088d5089516e2704a.r2.dev
 0.0.0.0 www.pub-ca1fcefcd58f4e90af1cf4de9179bd49.r2.dev
+0.0.0.0 www.pubisyuseco.autos
 0.0.0.0 www.publishservice.s3.us-east-005.backblazeb2.com
 0.0.0.0 www.puccinibagaz.shop
 0.0.0.0 www.pufutolonozo.info
@@ -103562,6 +103992,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.pulsardexlink-tech.com
 0.0.0.0 www.pulsbiznesu.app
 0.0.0.0 www.pulse-finviogp-com.pages.dev
+0.0.0.0 www.pulseaether.top
 0.0.0.0 www.pulseiqanalytics.shop
 0.0.0.0 www.pulsetrader-ai.com
 0.0.0.0 www.pulsetrader.digital
@@ -103664,11 +104095,13 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.qazmeryth-ai.com
 0.0.0.0 www.qazmeryth.cloud
 0.0.0.0 www.qazmeryth.pro
+0.0.0.0 www.qazuhiuzuma.autos
 0.0.0.0 www.qazvexoruli.com
 0.0.0.0 www.qd26qurzoh1g.s3.us-east-1.amazonaws.com
 0.0.0.0 www.qdhaimei.com
 0.0.0.0 www.qdorvale.com
 0.0.0.0 www.qdp-re.fit
+0.0.0.0 www.qegygiehuke.autos
 0.0.0.0 www.qelmarion.shop
 0.0.0.0 www.qelmora-vant.live
 0.0.0.0 www.qelmoravant.pro
@@ -103871,6 +104304,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.quantum-elite.cfd
 0.0.0.0 www.quantum-f7a26.web.app
 0.0.0.0 www.quantum-kapitode.it
+0.0.0.0 www.quantum-matrix-click.pages.dev
 0.0.0.0 www.quantum-popkingfamily.digital
 0.0.0.0 www.quantum-rise.pro
 0.0.0.0 www.quantum-trade-ai.net
@@ -103889,6 +104323,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.quantumaisystem-tech.digital
 0.0.0.0 www.quantumaitech.digital
 0.0.0.0 www.quantumaitechnology.pro
+0.0.0.0 www.quantumautotrading.com
 0.0.0.0 www.quantumbase.shop
 0.0.0.0 www.quantumchiplet.digital
 0.0.0.0 www.quantumcode.info
@@ -104002,6 +104437,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.quvanel.digital
 0.0.0.0 www.quvanel.org
 0.0.0.0 www.quvanel.sbs
+0.0.0.0 www.quviteimace.autos
 0.0.0.0 www.qw6hjh.sbs
 0.0.0.0 www.qweqs.sbs
 0.0.0.0 www.qxbroker.com
@@ -104026,6 +104462,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.r339oge4und-c03be.surge.sh
 0.0.0.0 www.r.hokaefactory.com
 0.0.0.0 www.r.v2i8b.com
+0.0.0.0 www.rabbacapro.casa
 0.0.0.0 www.rabbetflounce.shop
 0.0.0.0 www.rabbetyoke.shop
 0.0.0.0 www.rabbrsteno.casa
@@ -104150,6 +104587,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.rastozlat.app
 0.0.0.0 www.rastuxorresena.digital
 0.0.0.0 www.rattasopir.casa
+0.0.0.0 www.rattlrigal.casa
 0.0.0.0 www.raudacuotalencia.net
 0.0.0.0 www.raulccantu.shop
 0.0.0.0 www.rausavkastikken-ai.com
@@ -104248,6 +104686,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.redituanza.top
 0.0.0.0 www.redmintengine-com.pages.dev
 0.0.0.0 www.redmontvaultex-system-cyou.pages.dev
+0.0.0.0 www.redmontvaultex-xyz.pages.dev
 0.0.0.0 www.redpoints.io
 0.0.0.0 www.reebok-deal.shop
 0.0.0.0 www.reedbfench.shop
@@ -104377,6 +104816,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.rentedalhage.com
 0.0.0.0 www.rentektoplatform.pro
 0.0.0.0 www.rentelucavieplatform.click
+0.0.0.0 www.rentemond-xyz.pages.dev
 0.0.0.0 www.renteri-chance.digital
 0.0.0.0 www.renterichance.digital
 0.0.0.0 www.rentevikgullaheim.net
@@ -104533,11 +104973,13 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.ricofondaolma.digital
 0.0.0.0 www.ricomnonca.casa
 0.0.0.0 www.riconartic.casa
+0.0.0.0 www.ricondicar.casa
 0.0.0.0 www.riconnacre.casa
 0.0.0.0 www.riddistaff.casa
 0.0.0.0 www.riddlemestary.pro
 0.0.0.0 www.ridefkenlo.casa
 0.0.0.0 www.ridgelinebondvale-digital.pages.dev
+0.0.0.0 www.rielepachy.casa
 0.0.0.0 www.rifiariass.casa
 0.0.0.0 www.rifrorimbr.casa
 0.0.0.0 www.rifruplast.casa
@@ -104615,6 +105057,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.rispavinel.casa
 0.0.0.0 www.risqatypokeh.info
 0.0.0.0 www.ristericon.casa
+0.0.0.0 www.ristrgnaoku.casa
 0.0.0.0 www.ristuprepa.casa
 0.0.0.0 www.ritarasses.casa
 0.0.0.0 www.ritmocripto24.com
@@ -104627,6 +105070,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.rituaslnl.sopharmacybg.com
 0.0.0.0 www.riurlsepar.casa
 0.0.0.0 www.rivadrivenza.pro
+0.0.0.0 www.rivafthna.shop
 0.0.0.0 www.rivaledent.casa
 0.0.0.0 www.rivaprosivo.click
 0.0.0.0 www.rivaprosivo.pro
@@ -104636,6 +105080,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.rivenautop.casa
 0.0.0.0 www.rivencairos-uk.com
 0.0.0.0 www.rivencairos.digital
+0.0.0.0 www.rivenigrom.casa
 0.0.0.0 www.rivereroga.casa
 0.0.0.0 www.rivernbeta.top
 0.0.0.0 www.riversinvestmentinc-click.pages.dev
@@ -104829,6 +105274,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.rustigveredatie.net
 0.0.0.0 www.rustozare.net
 0.0.0.0 www.ruvantodrax.com
+0.0.0.0 www.ruvemuyfyso.autos
 0.0.0.0 www.ruvexaneli.com
 0.0.0.0 www.ruvexaneli.pro
 0.0.0.0 www.ruvexanelisystem.digital
@@ -104968,6 +105414,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.samsung-akcja.e-kei.pl
 0.0.0.0 www.samuraibangalore.com
 0.0.0.0 www.sandor-friderikusz.net
+0.0.0.0 www.sanicdiscr.casa
 0.0.0.0 www.sanicoutti.casa
 0.0.0.0 www.sanindesid.casa
 0.0.0.0 www.sanniosignale.pro
@@ -104975,6 +105422,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.santenergy.pt
 0.0.0.0 www.santik.shop
 0.0.0.0 www.santitraba.casa
+0.0.0.0 www.santixai-click.pages.dev
 0.0.0.0 www.santone.shop
 0.0.0.0 www.sanzew.top
 0.0.0.0 www.sanzornica.pro
@@ -105025,13 +105473,17 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.sayinammem.casa
 0.0.0.0 www.sazavprofitnik-digital.pages.dev
 0.0.0.0 www.sazperi.digital
+0.0.0.0 www.sazuviebony.autos
 0.0.0.0 www.sbaglricon.casa
 0.0.0.0 www.sbaiachann.casa
+0.0.0.0 www.sbancvalor.casa
 0.0.0.0 www.sbaranegli.casa
+0.0.0.0 www.sbardcanto.casa
 0.0.0.0 www.sbavaprede.casa
 0.0.0.0 www.sbbees5435.sbs
 0.0.0.0 www.sbbsbs.sbs
 0.0.0.0 www.sbbsbssbsbs.sbs
+0.0.0.0 www.sbeccgrecq.casa
 0.0.0.0 www.sbendsbilu.casa
 0.0.0.0 www.sberrripra.casa
 0.0.0.0 www.sbietindir.casa
@@ -105070,6 +105522,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.schwarz-apex.pro
 0.0.0.0 www.schwarzapex.com
 0.0.0.0 www.schwarzapexapp.com
+0.0.0.0 www.sciabmando.casa
 0.0.0.0 www.sciopdiano.casa
 0.0.0.0 www.scleraggra.casa
 0.0.0.0 www.scoglioinvestione.org
@@ -105087,6 +105540,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.scozzconna.casa
 0.0.0.0 www.scredbassi.casa
 0.0.0.0 www.scricporte.casa
+0.0.0.0 www.scrivmarty.casa
 0.0.0.0 www.scudo-capitivo.com
 0.0.0.0 www.scudo-capitivo.sbs
 0.0.0.0 www.scufferpolska.com
@@ -105264,6 +105718,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.serwis-onet.neocities.org
 0.0.0.0 www.serwislogowaniainteria.vercel.app
 0.0.0.0 www.serwiszone.click
+0.0.0.0 www.sesakuyzesy.autos
 0.0.0.0 www.sestrading.shop
 0.0.0.0 www.setforconfigplease.com
 0.0.0.0 www.seto-riyalarum.cc
@@ -105278,6 +105733,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.sevumaronosavel.com
 0.0.0.0 www.sevumaronosavel.shop
 0.0.0.0 www.sexprzyjaciolka.com
+0.0.0.0 www.sezobaafica.autos
 0.0.0.0 www.sfebbprill.casa
 0.0.0.0 www.sfera-ia.click
 0.0.0.0 www.sferzspett.casa
@@ -105286,6 +105742,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.sfornwusnu.casa
 0.0.0.0 www.sfpbskop.shop
 0.0.0.0 www.sfragimbas.casa
+0.0.0.0 www.sfrecastro.casa
 0.0.0.0 www.sfreninfer.casa
 0.0.0.0 www.sfromiledra-ai.org
 0.0.0.0 www.sfrucdicor.casa
@@ -105293,6 +105750,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.sfxd.otakutrafficgroup.bond
 0.0.0.0 www.sgangdasym.casa
 0.0.0.0 www.sgomedimen.casa
+0.0.0.0 www.sgranbozzo.casa
 0.0.0.0 www.sgraturedi.casa
 0.0.0.0 www.sgravriacc.casa
 0.0.0.0 www.sguardo-rendione.org
@@ -105332,6 +105790,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.shinvoro.click
 0.0.0.0 www.shipgratis.eu
 0.0.0.0 www.shirem.com
+0.0.0.0 www.shisancore-pro.pages.dev
 0.0.0.0 www.shisancore.digital
 0.0.0.0 www.shivachin.com
 0.0.0.0 www.shockaggiu.casa
@@ -105398,6 +105857,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.siliodkawkarmane.shop
 0.0.0.0 www.siliodkaztarelki.shop
 0.0.0.0 www.silkafterdark.vip
+0.0.0.0 www.silkbronze.top
 0.0.0.0 www.sillagevalsonde.net
 0.0.0.0 www.silnainvestmin.digital
 0.0.0.0 www.silny-fondex.online
@@ -105510,6 +105970,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.skyvibe.click
 0.0.0.0 www.skywarisch.casa
 0.0.0.0 www.skyway.capital
+0.0.0.0 www.slateamber.top
 0.0.0.0 www.slattwhilk.casa
 0.0.0.0 www.sledz-pl.cc
 0.0.0.0 www.sledz-pl.live
@@ -105860,11 +106321,13 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.speraodelka.casa
 0.0.0.0 www.speratrilo.casa
 0.0.0.0 www.sperosupra.casa
+0.0.0.0 www.spiccredim.casa
 0.0.0.0 www.spiccrispr.casa
 0.0.0.0 www.spiceconse.casa
 0.0.0.0 www.spickstrav.casa
 0.0.0.0 www.spiderinternational.digital
 0.0.0.0 www.spiegassop.casa
+0.0.0.0 www.spiegcatto.casa
 0.0.0.0 www.spiegreleg.casa
 0.0.0.0 www.spike-cormaxpro.com
 0.0.0.0 www.spike-daypro2u.com
@@ -105945,6 +106408,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.square-king-e335.mathildegregorio486t5b2-499.workers.dev
 0.0.0.0 www.square-silence-0618.sonnielamb06voe-39b.workers.dev
 0.0.0.0 www.square-space-ssl.kilwalolo.co.uk
+0.0.0.0 www.square-ssl-space.olilodik.co.uk
 0.0.0.0 www.squareglobal.org
 0.0.0.0 www.squarurlat.casa
 0.0.0.0 www.squinabbot.casa
@@ -106065,6 +106529,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.stawicki.vi293s-wtchdsnplus.pl
 0.0.0.0 www.stckfxequity.shop
 0.0.0.0 www.steadfast-mintera.live
+0.0.0.0 www.steadfastinvestment.net
 0.0.0.0 www.steadfastinvestment.pro
 0.0.0.0 www.steadfastmintera.click
 0.0.0.0 www.steadvestor.co
@@ -106092,6 +106557,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.stentmulti.casa
 0.0.0.0 www.stenzinsvik.digital
 0.0.0.0 www.stepmaker.top
+0.0.0.0 www.sterecatas.casa
 0.0.0.0 www.sterk-evolux.digital
 0.0.0.0 www.sterk-kalvix-engine-com.pages.dev
 0.0.0.0 www.sterk-pandwelvatie.pro
@@ -106106,6 +106572,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.sterkpandwelvatie-invst.live
 0.0.0.0 www.sterkpandwelvatie.net
 0.0.0.0 www.sterkpandwelvatie.vip
+0.0.0.0 www.sterlingcapitalhp.net
 0.0.0.0 www.sterlingcapitalhp.shop
 0.0.0.0 www.sterlingcrestmarkets.shop
 0.0.0.0 www.sterlingdigital-investments.digital
@@ -106171,6 +106638,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.strangefullthiggngs.com
 0.0.0.0 www.straospedi.casa
 0.0.0.0 www.strategies-info-9a65.s2267.workers.dev
+0.0.0.0 www.stratx-ai.com
 0.0.0.0 www.straum-capitnica.com
 0.0.0.0 www.strauss26.shop
 0.0.0.0 www.strauss-workwear.top
@@ -106233,6 +106701,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.sudenavo-es.com
 0.0.0.0 www.sufragonza-ar.com
 0.0.0.0 www.sufragonza.org
+0.0.0.0 www.suhygoyjibi.autos
 0.0.0.0 www.suishinportex.digital
 0.0.0.0 www.suitcasestore.shop
 0.0.0.0 www.sukhumvithomes.com
@@ -106291,6 +106760,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.sustaviumjetneinteligencijezazaradu.cfd
 0.0.0.0 www.suteburutore.pro
 0.0.0.0 www.svagausola.casa
+0.0.0.0 www.svanswild.com
 0.0.0.0 www.svapteirisengine.digital
 0.0.0.0 www.svenelacin.casa
 0.0.0.0 www.sventshodga.casa
@@ -106720,6 +107190,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.tervuqia.digital
 0.0.0.0 www.tervuqia.shop
 0.0.0.0 www.tervyn.shop
+0.0.0.0 www.terynvellor.club
 0.0.0.0 www.terynvellor.shop
 0.0.0.0 www.terzake.shop
 0.0.0.0 www.terzariapp.casa
@@ -106737,6 +107208,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.tesorvenzait.net
 0.0.0.0 www.testachatsstart2invest.shop
 0.0.0.0 www.testo.5v.pl
+0.0.0.0 www.testportai.pl
 0.0.0.0 www.testshablon.pro
 0.0.0.0 www.testshop.fwch.pl
 0.0.0.0 www.testudisin.casa
@@ -107118,6 +107590,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.tourpariz.net
 0.0.0.0 www.tovarix-sbs.net
 0.0.0.0 www.tovendaxium.tech
+0.0.0.0 www.tovireoqoco.autos
 0.0.0.0 www.towar1.lat
 0.0.0.0 www.towar.lat
 0.0.0.0 www.towerinvestix.cyou
@@ -107409,6 +107882,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.truly0-illum26.cfd
 0.0.0.0 www.truly0-impedit74.cfd
 0.0.0.0 www.truly0-impedit86.cfd
+0.0.0.0 www.truly0-in48.cfd
 0.0.0.0 www.truly0-in63.cfd
 0.0.0.0 www.truly0-ipsa24.cfd
 0.0.0.0 www.truly0-ipsa39.cfd
@@ -107418,6 +107892,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.truly0-nostrum69.cfd
 0.0.0.0 www.truly0-nulla72.cfd
 0.0.0.0 www.truly0-odio40.cfd
+0.0.0.0 www.truly0-odit55.cfd
 0.0.0.0 www.truly0-odit83.cfd
 0.0.0.0 www.truly0-perferendis10.cfd
 0.0.0.0 www.truly0-placeat65.cfd
@@ -107440,6 +107915,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.truly0-sit68.cfd
 0.0.0.0 www.truly0-temporibus61.cfd
 0.0.0.0 www.truly0-tenetur97.cfd
+0.0.0.0 www.truly0-ut34.cfd
 0.0.0.0 www.truly0-ut61.cfd
 0.0.0.0 www.truly0-voluptate32.cfd
 0.0.0.0 www.truly0-voluptatem49.cfd
@@ -107463,6 +107939,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.truly1-dolor56.cfd
 0.0.0.0 www.truly1-dolorem62.cfd
 0.0.0.0 www.truly1-dolorum28.cfd
+0.0.0.0 www.truly1-dolorum31.cfd
 0.0.0.0 www.truly1-ea23.cfd
 0.0.0.0 www.truly1-ea47.cfd
 0.0.0.0 www.truly1-earum14.cfd
@@ -107572,15 +108049,18 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.truly2-hic76.cfd
 0.0.0.0 www.truly2-illum61.cfd
 0.0.0.0 www.truly2-impedit23.cfd
+0.0.0.0 www.truly2-in40.cfd
 0.0.0.0 www.truly2-ipsam40.cfd
 0.0.0.0 www.truly2-itaque17.cfd
 0.0.0.0 www.truly2-itaque51.cfd
+0.0.0.0 www.truly2-laboriosam71.cfd
 0.0.0.0 www.truly2-laudantium53.cfd
 0.0.0.0 www.truly2-molestiae26.cfd
 0.0.0.0 www.truly2-molestiae43.cfd
 0.0.0.0 www.truly2-nemo44.cfd
 0.0.0.0 www.truly2-neque0.cfd
 0.0.0.0 www.truly2-nesciunt80.cfd
+0.0.0.0 www.truly2-nisi3.cfd
 0.0.0.0 www.truly2-odit29.cfd
 0.0.0.0 www.truly2-omnis98.cfd
 0.0.0.0 www.truly2-provident1.cfd
@@ -107649,6 +108129,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.truly3-magnam74.cfd
 0.0.0.0 www.truly3-molestiae75.cfd
 0.0.0.0 www.truly3-necessitatibus23.cfd
+0.0.0.0 www.truly3-nesciunt74.cfd
 0.0.0.0 www.truly3-nihil31.cfd
 0.0.0.0 www.truly3-non32.cfd
 0.0.0.0 www.truly3-odio23.cfd
@@ -107674,6 +108155,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.truly3-ut65.cfd
 0.0.0.0 www.truly3-velit52.cfd
 0.0.0.0 www.truly3-veniam11.cfd
+0.0.0.0 www.truly3-voluptas34.cfd
 0.0.0.0 www.truly3-voluptas54.cfd
 0.0.0.0 www.truly3-voluptas99.cfd
 0.0.0.0 www.truly3-voluptatibus98.cfd
@@ -107733,6 +108215,8 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.truly4-quo26.cfd
 0.0.0.0 www.truly4-quos33.cfd
 0.0.0.0 www.truly4-repellat73.cfd
+0.0.0.0 www.truly4-rerum68.cfd
+0.0.0.0 www.truly4-sed33.cfd
 0.0.0.0 www.truly4-sed35.cfd
 0.0.0.0 www.truly4-sed59.cfd
 0.0.0.0 www.truly4-sint45.cfd
@@ -107791,6 +108275,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.truly5-fugit45.cfd
 0.0.0.0 www.truly5-ipsa63.cfd
 0.0.0.0 www.truly5-iste9.cfd
+0.0.0.0 www.truly5-iure72.cfd
 0.0.0.0 www.truly5-laborum72.cfd
 0.0.0.0 www.truly5-mollitia20.cfd
 0.0.0.0 www.truly5-necessitatibus44.cfd
@@ -107805,6 +108290,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.truly5-praesentium82.cfd
 0.0.0.0 www.truly5-provident30.cfd
 0.0.0.0 www.truly5-quae57.cfd
+0.0.0.0 www.truly5-quae95.cfd
 0.0.0.0 www.truly5-quaerat53.cfd
 0.0.0.0 www.truly5-qui35.cfd
 0.0.0.0 www.truly5-qui60.cfd
@@ -107834,7 +108320,11 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.truly6-accusantium52.cfd
 0.0.0.0 www.truly6-adipisci26.cfd
 0.0.0.0 www.truly6-adipisci96.cfd
+0.0.0.0 www.truly6-amet29.cfd
+0.0.0.0 www.truly6-aperiam31.cfd
 0.0.0.0 www.truly6-asperiores66.cfd
+0.0.0.0 www.truly6-aut11.cfd
+0.0.0.0 www.truly6-aut16.cfd
 0.0.0.0 www.truly6-aut36.cfd
 0.0.0.0 www.truly6-aut98.cfd
 0.0.0.0 www.truly6-consectetur2.cfd
@@ -107862,6 +108352,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.truly6-est36.cfd
 0.0.0.0 www.truly6-et12.cfd
 0.0.0.0 www.truly6-et18.cfd
+0.0.0.0 www.truly6-et89.cfd
 0.0.0.0 www.truly6-eum32.cfd
 0.0.0.0 www.truly6-eum67.cfd
 0.0.0.0 www.truly6-excepturi19.cfd
@@ -107884,6 +108375,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.truly6-nemo13.cfd
 0.0.0.0 www.truly6-neque36.cfd
 0.0.0.0 www.truly6-neque44.cfd
+0.0.0.0 www.truly6-nesciunt55.cfd
 0.0.0.0 www.truly6-nostrum91.cfd
 0.0.0.0 www.truly6-occaecati41.cfd
 0.0.0.0 www.truly6-omnis80.cfd
@@ -107926,7 +108418,10 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.truly7-dicta61.cfd
 0.0.0.0 www.truly7-dolore8.cfd
 0.0.0.0 www.truly7-dolore33.cfd
+0.0.0.0 www.truly7-dolorem1.cfd
 0.0.0.0 www.truly7-doloribus18.cfd
+0.0.0.0 www.truly7-eligendi64.cfd
+0.0.0.0 www.truly7-enim63.cfd
 0.0.0.0 www.truly7-esse96.cfd
 0.0.0.0 www.truly7-est13.cfd
 0.0.0.0 www.truly7-et42.cfd
@@ -107934,6 +108429,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.truly7-et88.cfd
 0.0.0.0 www.truly7-eum85.cfd
 0.0.0.0 www.truly7-eveniet87.cfd
+0.0.0.0 www.truly7-eveniet90.cfd
 0.0.0.0 www.truly7-expedita69.cfd
 0.0.0.0 www.truly7-fugit26.cfd
 0.0.0.0 www.truly7-harum8.cfd
@@ -107945,6 +108441,8 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.truly7-laborum50.cfd
 0.0.0.0 www.truly7-laudantium66.cfd
 0.0.0.0 www.truly7-libero73.cfd
+0.0.0.0 www.truly7-maxime26.cfd
+0.0.0.0 www.truly7-maxime48.cfd
 0.0.0.0 www.truly7-maxime50.cfd
 0.0.0.0 www.truly7-molestiae31.cfd
 0.0.0.0 www.truly7-necessitatibus30.cfd
@@ -107964,6 +108462,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.truly7-qui48.cfd
 0.0.0.0 www.truly7-quia25.cfd
 0.0.0.0 www.truly7-quia46.cfd
+0.0.0.0 www.truly7-quia57.cfd
 0.0.0.0 www.truly7-quia69.cfd
 0.0.0.0 www.truly7-quod11.cfd
 0.0.0.0 www.truly7-quod87.cfd
@@ -107990,6 +108489,8 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.truly8-accusamus6.cfd
 0.0.0.0 www.truly8-ad24.cfd
 0.0.0.0 www.truly8-adipisci15.cfd
+0.0.0.0 www.truly8-aliquam30.cfd
+0.0.0.0 www.truly8-amet52.cfd
 0.0.0.0 www.truly8-aperiam27.cfd
 0.0.0.0 www.truly8-aspernatur57.cfd
 0.0.0.0 www.truly8-at3.cfd
@@ -108019,6 +108520,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.truly8-eveniet9.cfd
 0.0.0.0 www.truly8-excepturi15.cfd
 0.0.0.0 www.truly8-expedita47.cfd
+0.0.0.0 www.truly8-hic62.cfd
 0.0.0.0 www.truly8-illum97.cfd
 0.0.0.0 www.truly8-impedit84.cfd
 0.0.0.0 www.truly8-in97.cfd
@@ -108058,6 +108560,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.truly8-ullam67.cfd
 0.0.0.0 www.truly8-ut17.cfd
 0.0.0.0 www.truly8-ut23.cfd
+0.0.0.0 www.truly8-voluptas16.cfd
 0.0.0.0 www.truly8-voluptatem2.cfd
 0.0.0.0 www.truly8-voluptatibus15.cfd
 0.0.0.0 www.truly9-ab72.cfd
@@ -108079,6 +108582,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.truly9-ea68.cfd
 0.0.0.0 www.truly9-eius37.cfd
 0.0.0.0 www.truly9-eligendi16.cfd
+0.0.0.0 www.truly9-eligendi57.cfd
 0.0.0.0 www.truly9-eligendi63.cfd
 0.0.0.0 www.truly9-est75.cfd
 0.0.0.0 www.truly9-et50.cfd
@@ -108374,6 +108878,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.uniontradeplatform.pro
 0.0.0.0 www.uniqeroyals.com
 0.0.0.0 www.uniqlopoland.com
+0.0.0.0 www.uniqlopolska.com.pl
 0.0.0.0 www.unitedproductsllc.net
 0.0.0.0 www.unitorna-ai-ch.com
 0.0.0.0 www.unitorna-ai.net
@@ -108692,6 +109197,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.vantotrading.click
 0.0.0.0 www.vantotradingsystem.digital
 0.0.0.0 www.vantruvia-ia.com
+0.0.0.0 www.vanuzeutehi.autos
 0.0.0.0 www.varde-ai-apps.com
 0.0.0.0 www.varde-avkastdommet.com
 0.0.0.0 www.varde-avkastdommet.org
@@ -108899,6 +109405,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.verditer-himation.shop
 0.0.0.0 www.verditer-keystone.shop
 0.0.0.0 www.verditer-pantofle.shop
+0.0.0.0 www.verditer-purlin.shop
 0.0.0.0 www.verditer-viperine.shop
 0.0.0.0 www.verdivikbrygge-no.com
 0.0.0.0 www.veridien-apps.com
@@ -108944,6 +109451,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.veronavectorgpt.net
 0.0.0.0 www.veronavectorgpt.org
 0.0.0.0 www.verosfesti.casa
+0.0.0.0 www.verriarche.casa
 0.0.0.0 www.verruilisel.xyz
 0.0.0.0 www.versorendoria.shop
 0.0.0.0 www.vertex-invest-ai.com
@@ -109380,6 +109888,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.vinted.pl-oferta-kupteraz6654.sbs
 0.0.0.0 www.vinted.pl-oferta-playstation-5-slim.cfd
 0.0.0.0 www.vinted.pl-oferta-zakupteraz56125.shop
+0.0.0.0 www.vinted.pl-offerta-59215-47011-23317-30858.sbs
 0.0.0.0 www.vinted.pl-offerta-72082-80280-80281-13312.sbs
 0.0.0.0 www.vinted.pl-offerta-82930-82783-98723.sbs
 0.0.0.0 www.vinted.pl-offerta-83083-80389-90223.sbs
@@ -109531,6 +110040,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.vividofianzadura.shop
 0.0.0.0 www.vivo-ai.digital
 0.0.0.0 www.vivofeliz.net
+0.0.0.0 www.vivofondatura.shop
 0.0.0.0 www.vivofoot-online.top
 0.0.0.0 www.vivolucranciapro.com
 0.0.0.0 www.vizionootk.casa
@@ -109825,6 +110335,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.weavebalancex-click.pages.dev
 0.0.0.0 www.web-ught3n1kob9z.netlify.app
 0.0.0.0 www.web-visualwhisper.lovable.app
+0.0.0.0 www.webappmanagers.kbit-tech.es
 0.0.0.0 www.webgates.online
 0.0.0.0 www.webmail-autho.lidasta.com
 0.0.0.0 www.webmail-autho.pddfo.com
@@ -109911,6 +110422,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.whelkbucas.casa
 0.0.0.0 www.whiskeywealthclub.com
 0.0.0.0 www.white-truth-c988.purple-band-a5f9.workers.dev
+0.0.0.0 www.whitecross-ai.com
 0.0.0.0 www.whiterock-inmuebles.com
 0.0.0.0 www.whiterock.com.pe
 0.0.0.0 www.whitewashed.shop
@@ -109980,6 +110492,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.wolqima.vip
 0.0.0.0 www.wolyncalyfilm.wordpress.com
 0.0.0.0 www.woncii.pranoxelivantomu.life
+0.0.0.0 www.wontealbit.casa
 0.0.0.0 www.woodcra5ftnest.shop
 0.0.0.0 www.woodcraftcornerfurnish.shop
 0.0.0.0 www.woodcraftcornerorks.shop
@@ -110082,6 +110595,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.wtsvzy.click
 0.0.0.0 www.wtsvzzk.cc
 0.0.0.0 www.wttsvzk.cc
+0.0.0.0 www.wucijuapudu.autos
 0.0.0.0 www.ww9xmn.cfd
 0.0.0.0 www.ww-aktualizacja-gove-pl.com
 0.0.0.0 www.ww-aktualizacja-online-pl.com
@@ -110136,6 +110650,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.xanhaven.eu.cc
 0.0.0.0 www.xapotrade-shop.pages.dev
 0.0.0.0 www.xaqzevoruli.com
+0.0.0.0 www.xarqelzuvino.site
 0.0.0.0 www.xarylo.shop
 0.0.0.0 www.xavikdren.net
 0.0.0.0 www.xavikdrensolution.digital
@@ -110151,15 +110666,18 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.xelumi.shop
 0.0.0.0 www.xeniadentil.shop
 0.0.0.0 www.xenkrupomai-shop.pages.dev
+0.0.0.0 www.xenograppa.casa
 0.0.0.0 www.xenqoria-ai.net
 0.0.0.0 www.xenqoria-it.net
 0.0.0.0 www.xentoriqai.com
+0.0.0.0 www.xenujaiqyva.autos
 0.0.0.0 www.xezalimorux.net
 0.0.0.0 www.xfdgtsr.bond
 0.0.0.0 www.xiangyiguan.net
 0.0.0.0 www.xiexinfu.com
 0.0.0.0 www.xindahengfeng.shop
 0.0.0.0 www.xinvestmarketsoftware.digital
+0.0.0.0 www.xisitaahexy.autos
 0.0.0.0 www.xn--dpczt-vqa3k.com
 0.0.0.0 www.xn--dpoczt-uta.com
 0.0.0.0 www.xnordiqo-digital.pages.dev
@@ -110410,6 +110928,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.zekerbrug.digital
 0.0.0.0 www.zekertradecore.shop
 0.0.0.0 www.zekervermburg.shop
+0.0.0.0 www.zekymyoloto.autos
 0.0.0.0 www.zelancia-ai.pro
 0.0.0.0 www.zelancia-ai.sbs
 0.0.0.0 www.zelancia-ia.com
@@ -110463,6 +110982,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.zenitfondivo-italy.com
 0.0.0.0 www.zenith-array.digital
 0.0.0.0 www.zenithaccessnetwork.pro
+0.0.0.0 www.zenithjasper.top
 0.0.0.0 www.zenithkapivex.digital
 0.0.0.0 www.zenithport.shop
 0.0.0.0 www.zenithrandenca.digital
@@ -110476,6 +110996,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.zentoravesa.net
 0.0.0.0 www.zentorkraft.pro
 0.0.0.0 www.zentrixium.click
+0.0.0.0 www.zentrixopiniones.pro
 0.0.0.0 www.zentrixresena.com
 0.0.0.0 www.zentrixresena.pro
 0.0.0.0 www.zenturakisolution.com
@@ -110507,6 +111028,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.zeta-patrimencia.co
 0.0.0.0 www.zetahaybano.pro
 0.0.0.0 www.zetaprofitron-software.com
+0.0.0.0 www.zeveluywawo.autos
 0.0.0.0 www.zexcrfs.bond
 0.0.0.0 www.zexironblink-ai-soft.com
 0.0.0.0 www.zfakinfo23.pl
@@ -110648,17 +111170,21 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.zubralvexum.shop
 0.0.0.0 www.zubralvexumaisolution.digital
 0.0.0.0 www.zuccaciyex.digital
+0.0.0.0 www.zuguzuowici.autos
 0.0.0.0 www.zullacapital.digital
+0.0.0.0 www.zulqero.shop
 0.0.0.0 www.zumetliultramax.net
 0.0.0.0 www.zumodi.com
 0.0.0.0 www.zunderquast.com
 0.0.0.0 www.zunveraldoat.com
 0.0.0.0 www.zunveraldoengine.digital
+0.0.0.0 www.zuqufuimiku.autos
 0.0.0.0 www.zurelochain-digital.pages.dev
 0.0.0.0 www.zurelochain-shop.pages.dev
 0.0.0.0 www.zurevanto.pro
 0.0.0.0 www.zuskanat1veeth.org
 0.0.0.0 www.zuvandelo.shop
+0.0.0.0 www.zuvinaawepu.autos
 0.0.0.0 www.zuvtrade.com
 0.0.0.0 www.zuxenyojiwa.autos
 0.0.0.0 www.zvaklurenatrxai.click
@@ -110673,7 +111199,9 @@ ff02::3 ip6-allblackhole
 0.0.0.0 www.zxcrtsn.cfd
 0.0.0.0 www.zxcrtsv.cfd
 0.0.0.0 www.zxsfvdk.bond
+0.0.0.0 www.zydopuycexi.autos
 0.0.0.0 www.zyfrona-click.pages.dev
+0.0.0.0 www.zygiqyowire.autos
 0.0.0.0 www.zygosdisfo.casa
 0.0.0.0 www.zygozienexe.autos
 0.0.0.0 www.zynex-ai.sbs
@@ -110728,6 +111256,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 xanhaven.eu.cc
 0.0.0.0 xapotrade-shop.pages.dev
 0.0.0.0 xaqzevoruli.com
+0.0.0.0 xarqelzuvino.site
 0.0.0.0 xarylo.shop
 0.0.0.0 xavikdren.net
 0.0.0.0 xavikdrensolution.digital
@@ -110743,15 +111272,18 @@ ff02::3 ip6-allblackhole
 0.0.0.0 xelumi.shop
 0.0.0.0 xeniadentil.shop
 0.0.0.0 xenkrupomai-shop.pages.dev
+0.0.0.0 xenograppa.casa
 0.0.0.0 xenqoria-ai.net
 0.0.0.0 xenqoria-it.net
 0.0.0.0 xentoriqai.com
+0.0.0.0 xenujaiqyva.autos
 0.0.0.0 xezalimorux.net
 0.0.0.0 xfdgtsr.bond
 0.0.0.0 xiangyiguan.net
 0.0.0.0 xiexinfu.com
 0.0.0.0 xindahengfeng.shop
 0.0.0.0 xinvestmarketsoftware.digital
+0.0.0.0 xisitaahexy.autos
 0.0.0.0 xn--dpczt-vqa3k.com
 0.0.0.0 xn--dpoczt-uta.com
 0.0.0.0 xnordiqo-digital.pages.dev
@@ -111002,6 +111534,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 zekerbrug.digital
 0.0.0.0 zekertradecore.shop
 0.0.0.0 zekervermburg.shop
+0.0.0.0 zekymyoloto.autos
 0.0.0.0 zelancia-ai.pro
 0.0.0.0 zelancia-ai.sbs
 0.0.0.0 zelancia-ia.com
@@ -111055,6 +111588,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 zenitfondivo-italy.com
 0.0.0.0 zenith-array.digital
 0.0.0.0 zenithaccessnetwork.pro
+0.0.0.0 zenithjasper.top
 0.0.0.0 zenithkapivex.digital
 0.0.0.0 zenithport.shop
 0.0.0.0 zenithrandenca.digital
@@ -111068,6 +111602,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 zentoravesa.net
 0.0.0.0 zentorkraft.pro
 0.0.0.0 zentrixium.click
+0.0.0.0 zentrixopiniones.pro
 0.0.0.0 zentrixresena.com
 0.0.0.0 zentrixresena.pro
 0.0.0.0 zenturakisolution.com
@@ -111099,6 +111634,7 @@ ff02::3 ip6-allblackhole
 0.0.0.0 zeta-patrimencia.co
 0.0.0.0 zetahaybano.pro
 0.0.0.0 zetaprofitron-software.com
+0.0.0.0 zeveluywawo.autos
 0.0.0.0 zexcrfs.bond
 0.0.0.0 zexironblink-ai-soft.com
 0.0.0.0 zfakinfo23.pl
@@ -111240,17 +111776,21 @@ ff02::3 ip6-allblackhole
 0.0.0.0 zubralvexum.shop
 0.0.0.0 zubralvexumaisolution.digital
 0.0.0.0 zuccaciyex.digital
+0.0.0.0 zuguzuowici.autos
 0.0.0.0 zullacapital.digital
+0.0.0.0 zulqero.shop
 0.0.0.0 zumetliultramax.net
 0.0.0.0 zumodi.com
 0.0.0.0 zunderquast.com
 0.0.0.0 zunveraldoat.com
 0.0.0.0 zunveraldoengine.digital
+0.0.0.0 zuqufuimiku.autos
 0.0.0.0 zurelochain-digital.pages.dev
 0.0.0.0 zurelochain-shop.pages.dev
 0.0.0.0 zurevanto.pro
 0.0.0.0 zuskanat1veeth.org
 0.0.0.0 zuvandelo.shop
+0.0.0.0 zuvinaawepu.autos
 0.0.0.0 zuvtrade.com
 0.0.0.0 zuxenyojiwa.autos
 0.0.0.0 zvaklurenatrxai.click
@@ -111265,7 +111805,9 @@ ff02::3 ip6-allblackhole
 0.0.0.0 zxcrtsn.cfd
 0.0.0.0 zxcrtsv.cfd
 0.0.0.0 zxsfvdk.bond
+0.0.0.0 zydopuycexi.autos
 0.0.0.0 zyfrona-click.pages.dev
+0.0.0.0 zygiqyowire.autos
 0.0.0.0 zygosdisfo.casa
 0.0.0.0 zygozienexe.autos
 0.0.0.0 zynex-ai.sbs
